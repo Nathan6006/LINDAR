@@ -1,0 +1,132 @@
+{
+ "corpus_sha256": {
+  "vitro": "06442aa9518040f42dcb82d34034d7e640fe9a2448ff9a5e935092617e92e37f",
+  "vivo": "874b5150c20027b0022b96d5c5939232bf90d1ac5ef3c351470a3a942baf04fe"
+ },
+ "shared_lipid": {
+  "n_in_vitro_experiments": 70,
+  "n_pairs": 16,
+  "cross_lab": {
+   "pairs": 6,
+   "comparisons": 178,
+   "median_rho": 0.5179797805405901
+  },
+  "same_lab": {
+   "pairs": 10,
+   "comparisons": 826,
+   "median_rho": 0.4287893971384729
+  },
+  "mannwhitney_U": 31.0,
+  "mannwhitney_P": 0.9577922077922078,
+  "cross_lab_two_largest_pairs_share": 0.848314606741573,
+  "cross_lab_same_cell_pairs": [
+   [
+    "KH_2019",
+    "KW_2014",
+    "HeLa"
+   ]
+  ]
+ },
+ "noise": {
+  "within_run_well_sets": {
+   "KS_2024 | IGROV1 firefly-luc mRNA": {
+    "formulations": 140,
+    "replicate_columns": 3,
+    "mean_rho": 0.9640074752158291,
+    "min_rho": 0.9582077214028777,
+    "max_rho": 0.9682637920516336
+   },
+   "MP_2025 | HeLa_FLuc: FLuc luminescence relative to mean C12-200": {
+    "formulations": 24,
+    "replicate_columns": 12,
+    "mean_rho": 0.633744437380801,
+    "min_rho": 0.15384615384615385,
+    "max_rho": 0.9860139860139862
+   },
+   "XH_2024b | HepG2 firefly-luc mRNA, 15 ng per 5,000 cells, 24 h": {
+    "formulations": 100,
+    "replicate_columns": 2,
+    "mean_rho": 0.9899909990999098,
+    "min_rho": 0.9899909990999098,
+    "max_rho": 0.9899909990999098
+   }
+  },
+  "within_run_mean_rho": 0.8625809705655133,
+  "within_run_min": 0.633744437380801,
+  "within_run_max": 0.9899909990999098,
+  "between_run_AC_2025": {
+   "n_repeated_compositions": 91,
+   "by_cell_line": {
+    "B16F10": {
+     "n_pairs": 91,
+     "rho": 0.6950469820035038
+    },
+    "DC2.4": {
+     "n_pairs": 91,
+     "rho": 0.7953336518553912
+    }
+   },
+   "mean_rho": 0.7451903169294475
+  },
+  "experiments_with_replicate_level_data": [
+   "DZ_2021",
+   "KS_2024",
+   "MP_2025",
+   "MP_2025_2",
+   "RG_2023",
+   "SX_2025",
+   "XH_2024b"
+  ],
+  "replicate_experiments_entering_a_shared_pair": [
+   "XH_2024b"
+  ]
+ },
+ "in_vitro_vs_in_vivo": {
+  "both_arm_publications_raw": 20,
+  "assay_cargo_pairs": 45,
+  "publications": 15,
+  "pairs_with_rho": 45,
+  "publications_with_rho": 15,
+  "per_publication_median_rho": {
+   "papers": 15,
+   "median": 0.13391304347826086,
+   "range": [
+    -0.3353469782078747,
+    0.6416273820655262
+   ],
+   "positive": 10,
+   "leave_one_publication_out_range": [
+    0.11726548451453647,
+    0.16772300789876118
+   ]
+  },
+  "concordant_share_orderable": {
+   "papers": 15,
+   "median": 0.5777777777777777,
+   "range": [
+    0.33035714285714285,
+    0.8628571428571429
+   ],
+   "positive": 15,
+   "leave_one_publication_out_range": [
+    0.5714975845410628,
+    0.5792558613659531
+   ]
+  },
+  "selected_rank_gap": {
+   "papers": 10,
+   "median": 0.35021067665430067,
+   "range": [
+    0.03191489361702121,
+    0.5774193548387097
+   ],
+   "positive": 10,
+   "leave_one_publication_out_range": [
+    0.3201692524682652,
+    0.3802521008403361
+   ]
+  },
+  "largest_publication_pair_share": 0.6,
+  "largest_publication_item_membership_share": 0.42463958060288337
+ }
+}

@@ -1,0 +1,8 @@
+RAND7: test folds cover 52543 of 52543 rows exactly once; rows never tested 0; rows tested more than once 0; non-finite scores 0
+EXP7: test folds cover 52543 of 52543 rows exactly once; rows never tested 0; rows tested more than once 0; non-finite scores 0
+LAB7: test folds cover 52543 of 52543 rows exactly once; rows never tested 0; rows tested more than once 0; non-finite scores 0
+experiment 58 not admissible (the ladder's rule, independent of the rung): n=286, hits=286, RAND7 scores constant=False
+admissible experiments 69 of 70; hits scored in every split 6197 (rel_eval==3 rows of those experiments); hits dropped for any split-dependent reason: 0 (the hit set and the experiment set do not depend on the split; the rule uses RAND7 only to test that scores are non-constant)
+consistency: all-hits paired difference EXP7 - RAND7 = -0.150529; ladder7_results macro difference -0.150529
+consistency: all-hits paired difference LAB7 - RAND7 = -0.151925; ladder7_results macro difference -0.151925
+RAND7 training share: 0.714; EXP7 fold shares 0.648, 0.741, 0.741, 0.741, 0.741, 0.741, 0.741; LAB7 fold shares 0.466, 0.738, 0.692, 0.853, 0.864, 0.864, 0.807

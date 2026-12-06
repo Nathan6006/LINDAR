@@ -1,0 +1,25 @@
+# Environment for the corpus and the analyses in results/.
+#
+# rdkit is pinned at 2025.9.6: the descriptor columns stored in data/ were computed with it. Under rdkit 2025.3.6 the
+# canonical SMILES and the count-Morgan fingerprints of all 22,208 ionizable lipids are bit-identical, and so are the
+# stored descriptors except Hydrogen.Bond.Acceptors, which differs for 552 lipids (the acceptor definition changed
+# between the two releases). Fingerprint-, cluster- and ladder-based results therefore do not depend on which of the
+# two is installed; anything that recomputes Hydrogen.Bond.Acceptors does.
+matplotlib==3.10.7
+numpy==2.3.3
+openpyxl==3.1.5
+pandas==2.3.2
+pyarrow==25.0.0
+rdkit==2025.9.6
+scikit-learn==1.7.2
+scipy==1.16.2
+tabulate==0.9.0
+umap-learn==0.5.12      # only for Figure 1 panel b, and only if the cached embedding in results/figures/outputs/cache is stale
+xgboost==3.1.2
+
+# Deep-model arms (LiON, AGILE) and the MolGpKa pKa predictor were run with these versions. Nothing in results/ retrains them:
+# their per-fold predictions are cached in results/shared/scores/ and their pKa predictions in results/shared/inputs/.
+# Install them only to regenerate those caches.
+torch==2.8.0
+torch_geometric==2.8.0.post1
+chemprop==2.2.1

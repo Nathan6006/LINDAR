@@ -1,0 +1,253 @@
+{
+ "n_rows": 58918,
+ "n_unique_lipids": 22208,
+ "n_unique_lipids_by_arm": {
+  "vitro": 20743,
+  "vivo": 2178
+ },
+ "n_lipids_in_both_arms": 713,
+ "n_records_exp_lipid": 23539,
+ "n_experiments": 100,
+ "pca_var_ratio_pc1_pc2": [
+  0.12181691080331802,
+  0.08180224895477295
+ ],
+ "pca_eta2_experiment_pc1_pc2": [
+  0.7763859523801419,
+  0.6544190565816025
+ ],
+ "dist": {
+  "n_pairs": 3999844,
+  "within_median": 0.5128205418586731,
+  "between_median": 0.7046979665756226,
+  "diff": 0.19187742471694946,
+  "n_within_pairs": 146977,
+  "perm_null_mean_diff": 2.802985906600952e-05,
+  "perm_null_max_diff": 0.002564072608947754,
+  "P_perm": 0.000999000999000999,
+  "n_perm": 1000,
+  "between_median_excluding_identical_lipid_pairs": 0.7046979665756226,
+  "within_median_excluding_identical": 0.5128205418586731,
+  "macro_per_experiment": {
+   "n_experiments": 52,
+   "median_between_minus_within": 0.2095622420310974,
+   "frac_positive": 0.9807692307692307
+  }
+ },
+ "blocks_heads": {
+  "rows_with_data": 12800,
+  "experiments_with_data": 34,
+  "distinct": 418,
+  "in_one_experiment": 291,
+  "pct_in_one_experiment": 69.61722488038278
+ },
+ "blocks_tails": {
+  "rows_with_data": 12463,
+  "experiments_with_data": 32,
+  "distinct": 260,
+  "in_one_experiment": 202,
+  "pct_in_one_experiment": 77.6923076923077
+ },
+ "blocks_heads_by_arm": {},
+ "overlap_exact": {
+  "n_groups": 22208,
+  "rows": 58918,
+  "shared_across_experiments": {
+   "n_groups": 1232,
+   "pct_groups": 5.547550432276657,
+   "rows": 20392,
+   "pct_rows": 34.61081503106012
+  },
+  "shared_across_publications": {
+   "n_groups": 1083,
+   "pct_groups": 4.876621037463977,
+   "rows": 19984,
+   "pct_rows": 33.918327166570485
+  },
+  "shared_across_labs": {
+   "n_groups": 178,
+   "pct_groups": 0.8015129682997119,
+   "rows": 13983,
+   "pct_rows": 23.732984826368853
+  },
+  "labs_hist": {
+   "1": 22030,
+   "2": 171,
+   "3": 3,
+   "5": 1,
+   "8": 1,
+   "13": 1,
+   "16": 1
+  }
+ },
+ "overlap_conn": {
+  "n_groups": 22103,
+  "rows": 58918,
+  "shared_across_experiments": {
+   "n_groups": 1258,
+   "pct_groups": 5.6915350857349685,
+   "rows": 20474,
+   "pct_rows": 34.74999151362911
+  },
+  "shared_across_publications": {
+   "n_groups": 1109,
+   "pct_groups": 5.017418449984165,
+   "rows": 20066,
+   "pct_rows": 34.057503649139484
+  },
+  "shared_across_labs": {
+   "n_groups": 178,
+   "pct_groups": 0.8053205447224359,
+   "rows": 13983,
+   "pct_rows": 23.732984826368853
+  },
+  "labs_hist": {
+   "1": 21925,
+   "2": 171,
+   "3": 3,
+   "5": 1,
+   "8": 1,
+   "13": 1,
+   "16": 1
+  }
+ },
+ "overlap_exact_by_arm": {
+  "vitro": {
+   "n_groups": 20743,
+   "rows": 52543,
+   "shared_across_experiments": {
+    "n_groups": 969,
+    "pct_groups": 4.671455430747722,
+    "rows": 15384,
+    "pct_rows": 29.278876348895192
+   },
+   "shared_across_publications": {
+    "n_groups": 882,
+    "pct_groups": 4.252036831702261,
+    "rows": 15209,
+    "pct_rows": 28.945815808004873
+   },
+   "shared_across_labs": {
+    "n_groups": 172,
+    "pct_groups": 0.8291953912163139,
+    "rows": 13659,
+    "pct_rows": 25.99585101726205
+   },
+   "labs_hist": {
+    "1": 20571,
+    "2": 165,
+    "3": 4,
+    "5": 2,
+    "7": 1
+   }
+  },
+  "vivo": {
+   "n_groups": 2178,
+   "rows": 6375,
+   "shared_across_experiments": {
+    "n_groups": 78,
+    "pct_groups": 3.581267217630854,
+    "rows": 632,
+    "pct_rows": 9.913725490196079
+   },
+   "shared_across_publications": {
+    "n_groups": 23,
+    "pct_groups": 1.0560146923783287,
+    "rows": 280,
+    "pct_rows": 4.392156862745098
+   },
+   "shared_across_labs": {
+    "n_groups": 20,
+    "pct_groups": 0.9182736455463728,
+    "rows": 269,
+    "pct_rows": 4.219607843137255
+   },
+   "labs_hist": {
+    "1": 2158,
+    "2": 15,
+    "3": 2,
+    "4": 1,
+    "8": 1,
+    "11": 1
+   }
+  }
+ },
+ "top_shared_lipids": [
+  {
+   "IL_name": "DLin-MC3-DMA",
+   "n_labs": 16,
+   "rows": 8505
+  },
+  {
+   "IL_name": "SM-102",
+   "n_labs": 13,
+   "rows": 2812
+  },
+  {
+   "IL_name": "ALC-0315",
+   "n_labs": 8,
+   "rows": 582
+  },
+  {
+   "IL_name": "CKK-E12",
+   "n_labs": 5,
+   "rows": 558
+  },
+  {
+   "IL_name": "C12-200",
+   "n_labs": 3,
+   "rows": 1092
+  },
+  {
+   "IL_name": "A306_O10",
+   "n_labs": 3,
+   "rows": 7
+  },
+  {
+   "IL_name": "A306_O14",
+   "n_labs": 3,
+   "rows": 5
+  },
+  {
+   "IL_name": "109_N14",
+   "n_labs": 2,
+   "rows": 2
+  },
+  {
+   "IL_name": "28_O10",
+   "n_labs": 2,
+   "rows": 4
+  },
+  {
+   "IL_name": "80_O10",
+   "n_labs": 2,
+   "rows": 4
+  },
+  {
+   "IL_name": "109_O10",
+   "n_labs": 2,
+   "rows": 3
+  },
+  {
+   "IL_name": "109_O14",
+   "n_labs": 2,
+   "rows": 3
+  }
+ ],
+ "lnpdb_transfection": {
+  "rows": 18767,
+  "unique_lipids": 12569,
+  "exact_shared_across_experiments": {
+   "n": 280,
+   "rows": 3533
+  },
+  "exact_shared_across_publications": {
+   "n": 280,
+   "rows": 3533
+  },
+  "conn_shared_across_experiments": {
+   "n": 284,
+   "rows": 3545
+  }
+ }
+}

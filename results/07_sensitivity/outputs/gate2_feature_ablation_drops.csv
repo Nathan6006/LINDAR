@@ -1,0 +1,115 @@
+comparison,rung,rung_label,rep,other,metric,difference,lo,hi,excludes_zero,n_experiments
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan,cap10,0.00915589511701406,-0.02998097084028908,0.04948670856674181,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan,hitpct,-0.0046008720634093826,-0.0218726716836595,0.009393878567983677,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan,rho,-0.0020286756080477053,-0.023124676113622046,0.01696182473627189,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_nc,cap10,0.014512924027660776,-0.04461927126940177,0.07091844563922771,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_nc,hitpct,0.01294672645420486,-0.00499079488999709,0.03476469242542302,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_nc,rho,0.026411067930910942,-0.001897139923578791,0.06243233318365417,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_nc2,cap10,0.06740862042470998,-0.0014698317086219352,0.15383710234224507,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_nc2,hitpct,0.055554035782302565,0.01106989750488154,0.12076329578017722,1,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_nc2,rho,0.0988998012115245,0.02838798162046149,0.21550185326260968,1,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_h,cap10,0.03932444449013018,-0.019932189783853548,0.10499129551388815,0,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_h,hitpct,0.022093424412157715,0.0003150032148760184,0.04799074965217501,1,69
+paper's representation minus the ablation,RAND7,random,morgan_gc,morgan_h,rho,0.05491725047766717,0.011516838472740805,0.11900117015259679,1,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_gc,morgan_gc,cap10,0.02330224159726902,-0.041774874946587916,0.09945968710478381,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_gc,morgan_gc,hitpct,0.014708629755609411,-0.021935919718274976,0.059974311372347905,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_gc,morgan_gc,rho,0.04008522013483537,-0.004118037750711421,0.10459503192475147,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan,morgan,cap10,0.0141266543987577,-0.036232076018418984,0.07427373456761928,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan,cap10,-1.969208149725892e-05,-0.021210190397786564,0.02328374085202436,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan,morgan,hitpct,0.022503589853500577,-0.005766586730512732,0.06599989449518713,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan,hitpct,0.0031940880344817875,-0.006742797438203817,0.013948003556833006,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan,morgan,rho,0.052193398611318005,0.00010514118871896185,0.12893778567702485,1,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan,rho,0.010079502868434929,-0.006280650558488411,0.03043839628428199,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_nc,morgan_nc,cap10,0.019880968507042948,-0.04267144986261966,0.08877024440997994,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan_nc,cap10,0.011091650937434703,-0.012373789693262265,0.03777240946380051,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_nc,morgan_nc,hitpct,0.010270311921607777,-0.02956546531454598,0.0543802597148357,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan_nc,hitpct,0.008508408620203228,-0.00840562340112988,0.02831602982914794,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_nc,morgan_nc,rho,0.031754473379661315,-0.023092882540867447,0.09723236548704192,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan_nc,rho,0.018080321175736883,-0.012631121017316152,0.05258989149450049,0,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_h,morgan_h,cap10,0.03835776193137828,-0.02344455544607634,0.11104852727749036,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan_h,cap10,0.054379964824239437,0.01407063141950404,0.1121890120970875,1,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_h,morgan_h,hitpct,0.02610465115949981,-0.010298359621381278,0.07165025497506382,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan_h,hitpct,0.03348944581604811,0.009766446912866123,0.06664922652991782,1,69
+"fall from random, within a representation",MOL7,exact molecule,morgan_h,morgan_h,rho,0.04767326712308414,-0.011402361546268482,0.12115318025488334,0,69
+paper's representation minus the ablation,MOL7,exact molecule,morgan_gc,morgan_h,rho,0.06250529746591593,0.023545175039513082,0.12009433790443785,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_gc,morgan_gc,cap10,0.08281813541908184,0.01807183597705302,0.16635509732500292,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_gc,morgan_gc,hitpct,0.06554758769420133,0.021053466214692895,0.132784742002311,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_gc,morgan_gc,rho,0.12651980507189706,0.05900698604340878,0.23144485298231346,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan,morgan,cap10,0.09597027324434365,0.03841053065094908,0.18123325200940976,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan,cap10,0.02230803294227588,7.861021133918336e-05,0.053122502157642276,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan,morgan,hitpct,0.05703021901726921,0.019654393126082813,0.11344719130293839,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan,hitpct,-0.013118240740341503,-0.02690176447475327,-0.0027854312419446927,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan,morgan,rho,0.1383479045715483,0.06306244245910977,0.25194010441072184,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan,rho,0.009799423891603503,-0.02376034244663665,0.04934655677220452,0,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_nc,morgan_nc,cap10,0.08182026006542652,0.003972228949107081,0.1885001963766639,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_nc,cap10,0.013515048674005478,-0.004782971792902702,0.03826880601698678,0,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_nc,morgan_nc,hitpct,0.048833015295172325,0.004252235103165513,0.10896700799979575,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_nc,hitpct,-0.0037678459448241353,-0.020624565913915312,0.015488299862735146,0,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_nc,morgan_nc,rho,0.11522669979717816,0.04090209289147063,0.22235082116980553,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_nc,rho,0.015117962656191999,-0.00974962956204777,0.048308472544612124,0,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_nc2,morgan_nc2,cap10,0.08421546314765017,0.022597107443443357,0.18337299725806644,1,60
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_nc2,cap10,0.04395095811122015,0.013747899409112837,0.0858787291638294,1,60
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_nc2,morgan_nc2,hitpct,0.06318898973344926,0.02252170804870811,0.12315797711009395,1,60
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_nc2,hitpct,0.0224735517293918,-0.004716884043779396,0.05654557007519166,0,60
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_nc2,morgan_nc2,rho,0.1492896988268174,0.07599642226972236,0.2667573101819674,1,60
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_nc2,rho,0.06525646938774654,0.01777343657791551,0.13815568681519,1,60
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_h,morgan_h,cap10,0.12348108300351109,0.041060333308938844,0.24929401550065297,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_h,cap10,0.07998739207455943,0.023033101763017646,0.1663613756213523,1,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_h,morgan_h,hitpct,0.06922154667085369,0.025678266343903175,0.13736703918181228,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_h,hitpct,0.02576738338881009,-0.005876843521444945,0.06619814811400657,0,69
+"fall from random, within a representation",BUT70_7,Butina 0.7,morgan_h,morgan_h,rho,0.13698231300995495,0.06124573847414141,0.24981731375400637,1,69
+paper's representation minus the ablation,BUT70_7,Butina 0.7,morgan_gc,morgan_h,rho,0.06537975841572502,-0.009275283450018804,0.16206108162046964,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_gc,morgan_gc,cap10,0.1699972281725403,0.08860239821888316,0.28912587026497283,1,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_gc,morgan_gc,hitpct,0.15052887411790059,0.08495292024521675,0.25349256166161155,1,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_gc,morgan_gc,rho,0.28715664232548305,0.15481808649944723,0.4975958151266759,1,69
+"fall from random, within a representation",EXP7,whole experiment,morgan,morgan,cap10,0.14677772213905044,0.05467808348031106,0.27887992985855387,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan,cap10,-0.014063610916475792,-0.05028690212858378,0.012710335185048877,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan,morgan,hitpct,0.1276657915946755,0.06562907445813468,0.22354649948657154,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan,hitpct,-0.027463954586634517,-0.05528911837787279,-0.00866654928413201,1,69
+"fall from random, within a representation",EXP7,whole experiment,morgan,morgan,rho,0.2675108473200536,0.13699298034295412,0.47425982272083406,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan,rho,-0.021674470613477135,-0.05046000579407796,0.0026999664029992375,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_nc,morgan_nc,cap10,0.1784836538372021,0.09412427524373344,0.32001255691074426,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_nc,cap10,0.022999349692322573,-0.004993124243637514,0.06696430023767828,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_nc,morgan_nc,hitpct,0.1339966448311384,0.07669643896450316,0.2272384688389884,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_nc,hitpct,-0.0035855028325573425,-0.021032873701155686,0.013989033575506148,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_nc,morgan_nc,rho,0.2628510415555606,0.14015915781639587,0.4591852842878304,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_nc,rho,0.0021054671609885426,-0.02165915592048668,0.026420975145218864,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_nc2,morgan_nc2,cap10,0.15799755534772203,0.07489412190736228,0.29469597585642104,1,60
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_nc2,cap10,0.01871973076092571,-0.012314242245550803,0.06696770330843116,0,60
+"fall from random, within a representation",EXP7,whole experiment,morgan_nc2,morgan_nc2,hitpct,0.130962086320581,0.06657589215426093,0.23810533756081992,1,60
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_nc2,hitpct,-0.0012397570373685358,-0.02161149360474254,0.017476807750677077,0,60
+"fall from random, within a representation",EXP7,whole experiment,morgan_nc2,morgan_nc2,rho,0.2886356941621127,0.14971644542495344,0.5225292724173018,1,60
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_nc2,rho,0.01986764133772411,-0.01204136061499582,0.06144858690153858,0,60
+"fall from random, within a representation",EXP7,whole experiment,morgan_h,morgan_h,cap10,0.13294669984080743,0.06363887606232307,0.23729600349725394,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_h,cap10,0.002273916158397306,-0.023085038803173155,0.029382230173187397,0,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_h,morgan_h,hitpct,0.10190840205823243,0.0540559803522893,0.17592370097323357,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_h,hitpct,-0.026527047647510467,-0.06085684093644373,-0.00020518806604314489,1,69
+"fall from random, within a representation",EXP7,whole experiment,morgan_h,morgan_h,rho,0.21304092791660256,0.11432400263797968,0.36749112997000266,1,69
+paper's representation minus the ablation,EXP7,whole experiment,morgan_gc,morgan_h,rho,-0.019198463931213293,-0.06096042121199809,0.019147745048022878,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_gc,morgan_gc,cap10,0.18930247978408282,0.09388877733653511,0.3316855739082544,1,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_gc,morgan_gc,hitpct,0.15192487399401966,0.07267324966795426,0.27422056264908756,1,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_gc,morgan_gc,rho,0.29115625988217353,0.13964150490843594,0.5196706449786972,1,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan,morgan,cap10,0.16105196855799545,0.060923775686592276,0.3059705719324347,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan,cap10,-0.01909461610907329,-0.06492668643262821,0.01431784094891244,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan,morgan,hitpct,0.13408339200589425,0.06665338417117522,0.23684689434622272,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan,hitpct,-0.022442354051534778,-0.04845462891012355,-0.00478319454630607,1,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan,morgan,rho,0.2931185689077266,0.14848388197580883,0.5179264133520937,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan,rho,-6.63665824947719e-05,-0.03957621734391169,0.037212709994478746,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_nc,morgan_nc,cap10,0.1809196269826089,0.08995173662044571,0.3281117638937698,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_nc,cap10,0.00613007122618687,-0.02788923027190099,0.04751517460834979,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_nc,morgan_nc,hitpct,0.1343196009862159,0.06459049575830486,0.24422238601174018,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_nc,hitpct,-0.004658546553598877,-0.032791613857392765,0.021874619320121545,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_nc,morgan_nc,rho,0.2622297958014098,0.12223966970738254,0.47884904173349835,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_nc,rho,-0.0025153961498528333,-0.05169095671318124,0.04456732160334283,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_nc2,morgan_nc2,cap10,0.1889742118291594,0.0960347416825918,0.34298315220460573,1,60
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_nc2,cap10,0.022572050695863134,-0.011134653840663662,0.07007488014156138,0,60
+"fall from random, within a representation",LAB7,whole laboratory,morgan_nc2,morgan_nc2,hitpct,0.14396517569862866,0.07138432241751029,0.2621507280332208,1,60
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_nc2,hitpct,-0.0011376365686269142,-0.033422582422760264,0.027876578226475487,0,60
+"fall from random, within a representation",LAB7,whole laboratory,morgan_nc2,morgan_nc2,rho,0.30795299556225153,0.15163812498323898,0.5649011405991512,1,60
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_nc2,rho,0.02210820877340343,-0.028789819683694515,0.07688534903838656,0,60
+"fall from random, within a representation",LAB7,whole laboratory,morgan_h,morgan_h,cap10,0.15926184762026335,0.0712176234977171,0.2962688215107777,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_h,cap10,0.009283812326310743,-0.03164785053099444,0.05868687920130922,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_h,morgan_h,hitpct,0.11714257691272482,0.05423743498029517,0.21346285776500468,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_h,hitpct,-0.012688872669137109,-0.05455507680767703,0.025314408973007504,0,69
+"fall from random, within a representation",LAB7,whole laboratory,morgan_h,morgan_h,rho,0.23287883645718596,0.11346996022721388,0.41363208476853947,1,69
+paper's representation minus the ablation,LAB7,whole laboratory,morgan_gc,morgan_h,rho,-0.0033601729473205283,-0.06664718388496821,0.05087790020411087,0,69

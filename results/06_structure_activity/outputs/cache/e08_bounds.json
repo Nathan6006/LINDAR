@@ -1,0 +1,67 @@
+{
+ "census": {
+  "vitro_lipids": 20743,
+  "vivo_lipids": 2178,
+  "shared_exact": 713,
+  "shared_share_of_vitro": 0.0343730415079786,
+  "shared_share_of_vivo": 0.3273645546372819,
+  "vitro_labs": 27,
+  "vivo_labs": 25,
+  "labs_with_both": 13,
+  "pubs_with_both": 20,
+  "vitro_blocks": 101,
+  "vivo_blocks": 115,
+  "vitro_items_in_pubs_with_vivo": 5907,
+  "vitro_items_total": 24258
+ },
+ "pair_bounds": {
+  "pairs": 30,
+  "publications": 17,
+  "median_selected_share": 0.3,
+  "median_known_share": 0.053418803418803416,
+  "median_lower": 0.046092796092796096,
+  "median_upper": 0.9926739926739927,
+  "median_selection_gap_pct": 0.3802521008403361,
+  "pubs_gap_pos": 12,
+  "pubs_with_unmatched": 13,
+  "pubs_selected_share_lt_10pct": 8
+ },
+ "range_restriction_sim": [
+  {
+   "true_rho": 0.0,
+   "expected_obs_rho_median_over_pairs": 0.0014958478902058134,
+   "expected_obs_rho_mean": 0.00724289673253665,
+   "pairs": 30
+  },
+  {
+   "true_rho": 0.2,
+   "expected_obs_rho_median_over_pairs": 0.16772878926124443,
+   "expected_obs_rho_mean": 0.16378116517961638,
+   "pairs": 30
+  },
+  {
+   "true_rho": 0.4,
+   "expected_obs_rho_median_over_pairs": 0.37607716844558947,
+   "expected_obs_rho_mean": 0.34301731071372693,
+   "pairs": 30
+  },
+  {
+   "true_rho": 0.6,
+   "expected_obs_rho_median_over_pairs": 0.5465263157894737,
+   "expected_obs_rho_mean": 0.5071004830607132,
+   "pairs": 30
+  },
+  {
+   "true_rho": 0.8,
+   "expected_obs_rho_median_over_pairs": 0.7421387921022067,
+   "expected_obs_rho_mean": 0.7029875115210273,
+   "pairs": 30
+  },
+  {
+   "true_rho": 0.95,
+   "expected_obs_rho_median_over_pairs": 0.9201061219482274,
+   "expected_obs_rho_mean": 0.8908783690397636,
+   "pairs": 30
+  }
+ ]
+}

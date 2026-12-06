@@ -1,0 +1,38 @@
+check,axis,bin,rung,rung_label,metric,value,lo,hi,n_experiments,n_labs,n_rows
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",< 6,RAND7,random,rho,0.25391883582713254,0.07952701138299713,0.5407466156413614,13,6,12662
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",< 6,MOL7,exact molecule,rho,0.29163597674546804,0.0797220828261016,0.6348058500477695,13,6,12662
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",< 6,BUT70_7,Butina 0.7,rho,0.19005401881426637,-0.0018596145574874142,0.496228830305124,13,6,12662
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",< 6,EXP7,whole experiment,rho,0.11022543591274815,0.013716141871164643,0.31472918437471153,13,6,12662
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",< 6,LAB7,whole laboratory,rho,0.016964203294570997,-0.15268311240425142,0.27629827433292037,13,6,12662
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",6 to 7,RAND7,random,rho,0.4026616395875526,0.20238668744204466,0.7911166080329926,17,8,1449
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",6 to 7,MOL7,exact molecule,rho,0.35145704294471586,0.16404330320742222,0.7042277571677941,17,8,1449
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",6 to 7,BUT70_7,Butina 0.7,rho,0.24428309902106396,0.06790589903164798,0.5444980782541833,17,8,1449
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",6 to 7,EXP7,whole experiment,rho,0.049724829233772104,-0.1073235275605239,0.26374764837684433,17,8,1449
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",6 to 7,LAB7,whole laboratory,rho,-0.024964585853508706,-0.2161981453235192,0.18305178674111677,17,8,1449
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",7 to 8,RAND7,random,rho,0.3178688978803515,0.10225659020647442,0.7292535251927369,25,9,2184
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",7 to 8,MOL7,exact molecule,rho,0.3517834962488595,0.15251208841978736,0.7401055821076293,25,9,2184
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",7 to 8,BUT70_7,Butina 0.7,rho,0.27102923278243124,0.11126169513331688,0.5583902539208376,25,9,2184
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",7 to 8,EXP7,whole experiment,rho,0.10439391006190571,-0.004010822790885937,0.26089239690815896,25,9,2184
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",7 to 8,LAB7,whole laboratory,rho,-0.04350265410508042,-0.21751289688132575,0.12664697177323983,25,9,2184
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",8 to 9,RAND7,random,rho,0.4514461634083301,0.24884250557580184,0.8249692348068454,51,22,9147
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",8 to 9,MOL7,exact molecule,rho,0.41972436698944654,0.2192030798486759,0.7741216804677904,51,22,9147
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",8 to 9,BUT70_7,Butina 0.7,rho,0.3432967578613339,0.17515092410258065,0.6389809215030687,51,22,9147
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",8 to 9,EXP7,whole experiment,rho,0.1354415641298359,0.04063207600379881,0.2841451867634739,51,22,9147
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",8 to 9,LAB7,whole laboratory,rho,0.15943977550439928,0.054500860368177396,0.32002059977572456,51,22,9147
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",>= 9,RAND7,random,rho,0.46434834057475805,0.25589620673268254,0.8149469226645799,64,25,26672
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",>= 9,MOL7,exact molecule,rho,0.4256783859703716,0.23658066083111817,0.7479116506259041,64,25,26672
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",>= 9,BUT70_7,Butina 0.7,rho,0.3376781106664769,0.18053655954153378,0.6054757926362596,64,25,26672
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",>= 9,EXP7,whole experiment,rho,0.22691776243982464,0.1032818028024929,0.42773374077481274,64,25,26672
+A: within predicted pKa bin,"predicted pKa (MolGpKa, strongest basic site)",>= 9,LAB7,whole laboratory,rho,0.23169448151250088,0.11970437049830046,0.41832075872730623,64,25,26672
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),< 0.05,RAND7,random,rho,0.4976919838088577,0.2880477333682175,0.8394619708556209,70,27,52174
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),< 0.05,MOL7,exact molecule,rho,0.45867735388277514,0.2605184136820465,0.7825956793774447,70,27,52174
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),< 0.05,BUT70_7,Butina 0.7,rho,0.3721763011717694,0.20844617258497372,0.6379148288341024,70,27,49243
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.05 to 0.25,BUT70_7,Butina 0.7,rho,-0.032727414723310366,-0.5499999999999999,0.4845451705533792,2,2,2925
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),< 0.05,EXP7,whole experiment,rho,0.2263786565500404,0.12183517453763533,0.3968768371161598,69,27,47549
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.05 to 0.25,EXP7,whole experiment,rho,-0.004902073057604706,-0.15934328026597888,0.14021365657152976,7,5,4545
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.25 to 0.5,EXP7,whole experiment,rho,0.5845238095238096,0.48571428571428577,0.6833333333333333,2,2,23
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.5 to 1,EXP7,whole experiment,rho,-0.033904526030638094,-0.3178571428571428,0.2500480907958666,2,2,40
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),< 0.05,LAB7,whole laboratory,rho,0.20952336940357238,0.11258280815705553,0.3676399529959391,69,27,50378
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.05 to 0.25,LAB7,whole laboratory,rho,0.22939204919153655,0.01596989602974159,0.5230744617230509,8,5,1662
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.25 to 0.5,LAB7,whole laboratory,rho,-0.06208648157207711,-0.32559330894514404,0.13933386422891272,3,2,93
+B: by distance to the nearest training pKa,|pKa - nearest training pKa| (pKa units),0.5 to 1,LAB7,whole laboratory,rho,0.4396901361661879,0.39642857142857135,0.48295170090380446,2,2,40

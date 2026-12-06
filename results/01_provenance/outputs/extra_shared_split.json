@@ -1,0 +1,170 @@
+{
+ "vitro|experiment|S|random": {
+  "balanced_accuracy": 0.8928182120432011,
+  "n_records": 24441,
+  "n_shared_lipid_records": 1997,
+  "acc_unshared": 0.9681874888611656,
+  "acc_shared": 0.10465698547821732
+ },
+ "vitro|experiment|S|exact": {
+  "balanced_accuracy": 0.925846407061106,
+  "n_records": 24441,
+  "n_shared_lipid_records": 1997,
+  "acc_unshared": 0.9638656211014079,
+  "acc_shared": 0.4902353530295443
+ },
+ "vitro|experiment|S+F+GC|random": {
+  "balanced_accuracy": 0.9754178749018196,
+  "n_records": 24441,
+  "n_shared_lipid_records": 1997,
+  "acc_unshared": 0.9919800392086972,
+  "acc_shared": 0.9669504256384577
+ },
+ "vitro|experiment|S+F+GC|exact": {
+  "balanced_accuracy": 0.9781277567692959,
+  "n_records": 24441,
+  "n_shared_lipid_records": 1997,
+  "acc_unshared": 0.9920245945464267,
+  "acc_shared": 0.9729594391587381
+ },
+ "vitro|publication|S|random": {
+  "balanced_accuracy": 0.9009470310323209,
+  "n_records": 24446,
+  "n_shared_lipid_records": 1826,
+  "acc_unshared": 0.9773651635720602,
+  "acc_shared": 0.09529025191675794
+ },
+ "vitro|publication|S|exact": {
+  "balanced_accuracy": 0.9360266131446201,
+  "n_records": 24446,
+  "n_shared_lipid_records": 1826,
+  "acc_unshared": 0.9751547303271442,
+  "acc_shared": 0.49123767798466594
+ },
+ "vitro|publication|S+F+GC|random": {
+  "balanced_accuracy": 0.9740595661235103,
+  "n_records": 24446,
+  "n_shared_lipid_records": 1826,
+  "acc_unshared": 0.9923076923076923,
+  "acc_shared": 0.9644030668127054
+ },
+ "vitro|publication|S+F+GC|exact": {
+  "balanced_accuracy": 0.9765679418581181,
+  "n_records": 24446,
+  "n_shared_lipid_records": 1826,
+  "acc_unshared": 0.9913793103448276,
+  "acc_shared": 0.9698795180722891
+ },
+ "vitro|lab|S|random": {
+  "balanced_accuracy": 0.9582713302914905,
+  "n_records": 24952,
+  "n_shared_lipid_records": 373,
+  "acc_unshared": 0.99446682127019,
+  "acc_shared": 0.1903485254691689
+ },
+ "vitro|lab|S|exact": {
+  "balanced_accuracy": 0.9682059789886467,
+  "n_records": 24952,
+  "n_shared_lipid_records": 373,
+  "acc_unshared": 0.9744090483746287,
+  "acc_shared": 0.5308310991957105
+ },
+ "vitro|lab|S+F+GC|random": {
+  "balanced_accuracy": 0.9970003997638391,
+  "n_records": 24952,
+  "n_shared_lipid_records": 373,
+  "acc_unshared": 0.9999593148622808,
+  "acc_shared": 0.9865951742627346
+ },
+ "vitro|lab|S+F+GC|exact": {
+  "balanced_accuracy": 0.9878357696987015,
+  "n_records": 24952,
+  "n_shared_lipid_records": 373,
+  "acc_unshared": 0.9796167460026852,
+  "acc_shared": 0.935656836461126
+ },
+ "vivo|experiment|S|random": {
+  "balanced_accuracy": 0.8352868909276675,
+  "n_records": 2179,
+  "n_shared_lipid_records": 148,
+  "acc_unshared": 0.9527326440177253,
+  "acc_shared": 0.14189189189189189
+ },
+ "vivo|experiment|S|exact": {
+  "balanced_accuracy": 0.8664753167477107,
+  "n_records": 2179,
+  "n_shared_lipid_records": 148,
+  "acc_unshared": 0.9487936976858691,
+  "acc_shared": 0.6081081081081081
+ },
+ "vivo|experiment|S+F+GC|random": {
+  "balanced_accuracy": 0.9366926892678523,
+  "n_records": 2179,
+  "n_shared_lipid_records": 148,
+  "acc_unshared": 0.9640571147218119,
+  "acc_shared": 0.9662162162162162
+ },
+ "vivo|experiment|S+F+GC|exact": {
+  "balanced_accuracy": 0.9310965562921453,
+  "n_records": 2179,
+  "n_shared_lipid_records": 148,
+  "acc_unshared": 0.9586410635155096,
+  "acc_shared": 0.972972972972973
+ },
+ "vivo|publication|S|random": {
+  "balanced_accuracy": 0.8976472445158294,
+  "n_records": 2207,
+  "n_shared_lipid_records": 41,
+  "acc_unshared": 0.9579870729455217,
+  "acc_shared": 0.04878048780487805
+ },
+ "vivo|publication|S|exact": {
+  "balanced_accuracy": 0.9025126777920411,
+  "n_records": 2207,
+  "n_shared_lipid_records": 41,
+  "acc_unshared": 0.9566020313942751,
+  "acc_shared": 0.43902439024390244
+ },
+ "vivo|publication|S+F+GC|random": {
+  "balanced_accuracy": 0.9361407222046073,
+  "n_records": 2207,
+  "n_shared_lipid_records": 41,
+  "acc_unshared": 0.9676823638042474,
+  "acc_shared": 0.8292682926829268
+ },
+ "vivo|publication|S+F+GC|exact": {
+  "balanced_accuracy": 0.9329893731889412,
+  "n_records": 2207,
+  "n_shared_lipid_records": 41,
+  "acc_unshared": 0.9658356417359187,
+  "acc_shared": 0.8780487804878049
+ },
+ "vivo|lab|S|random": {
+  "balanced_accuracy": 0.9475437268485011,
+  "n_records": 2265,
+  "n_shared_lipid_records": 73,
+  "acc_unshared": 0.9876824817518248,
+  "acc_shared": 0.4931506849315068
+ },
+ "vivo|lab|S|exact": {
+  "balanced_accuracy": 0.9531167880445242,
+  "n_records": 2265,
+  "n_shared_lipid_records": 73,
+  "acc_unshared": 0.9835766423357665,
+  "acc_shared": 0.2876712328767123
+ },
+ "vivo|lab|S+F+GC|random": {
+  "balanced_accuracy": 0.992966319311704,
+  "n_records": 2265,
+  "n_shared_lipid_records": 73,
+  "acc_unshared": 0.9990875912408759,
+  "acc_shared": 0.9041095890410958
+ },
+ "vivo|lab|S+F+GC|exact": {
+  "balanced_accuracy": 0.9885722069398498,
+  "n_records": 2265,
+  "n_shared_lipid_records": 73,
+  "acc_unshared": 0.9954379562043796,
+  "acc_shared": 0.5068493150684932
+ }
+}

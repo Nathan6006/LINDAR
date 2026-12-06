@@ -1,0 +1,122 @@
+block,arm,metric,rung_or_step,value,lo95,hi95,n,note
+B/C ladder,mse,hitpct,RAND7,0.75414,0.72943,0.77731,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,hitpct,MOL7,0.73943,0.70333,0.77070,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,hitpct,BUT70_7,0.68859,0.65286,0.72346,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,hitpct,EXP7,0.60361,0.56926,0.63376,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,hitpct,LAB7,0.60221,0.56309,0.64882,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,cap10,RAND7,0.35497,0.31027,0.40101,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,cap10,MOL7,0.33167,0.27543,0.39053,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,cap10,BUT70_7,0.27215,0.21587,0.32741,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,cap10,EXP7,0.18497,0.15134,0.22286,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,cap10,LAB7,0.16567,0.12834,0.21283,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,rho,RAND7,0.50147,0.46456,0.53314,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,rho,MOL7,0.46139,0.40239,0.51648,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,rho,BUT70_7,0.37496,0.31446,0.42641,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,rho,EXP7,0.21432,0.14623,0.27880,69,"xgboost seed 7, 7 folds"
+B/C ladder,mse,rho,LAB7,0.21032,0.14090,0.28747,69,"xgboost seed 7, 7 folds"
+B drop from random (hit pct),mse,hitpct,MOL7,0.01471,-0.02149,0.05449,69,"paired over experiments, lab bootstrap"
+B drop from random (hit pct),mse,hitpct,BUT70_7,0.06555,0.02474,0.10467,69,"paired over experiments, lab bootstrap"
+B drop from random (hit pct),mse,hitpct,EXP7,0.15053,0.11428,0.18707,69,"paired over experiments, lab bootstrap"
+B drop from random (hit pct),mse,hitpct,LAB7,0.15192,0.09777,0.19971,69,"paired over experiments, lab bootstrap"
+"B step (hit pct, positive = lower at the later rung)",mse,hitpct,EXP7->LAB7,0.00140,-0.05273,0.04424,69,"paired over experiments, lab bootstrap"
+"B step (hit pct, positive = lower at the later rung)",mse,hitpct,BUT70_7->EXP7,0.08498,0.04731,0.12585,69,"paired over experiments, lab bootstrap"
+"B matrix: share of test rows, experiment seen",-,share,RAND7,1.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, laboratory seen",-,share,RAND7,1.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, same unique lipid seen",-,share,RAND7,0.63963,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, nearest similarity >= 0.80",-,share,RAND7,0.98180,,,52257,"live folds, rows of the 69 scored experiments"
+B matrix: median nearest-training similarity of test rows,-,median,RAND7,1.00000,,,52257,"live folds, rows of the 69 scored experiments"
+A strip: test rows whose experiment is in training,-,share,RAND7,1.00000,,,52257,"live folds, 69 scored experiments"
+A strip: test rows with training neighbour >= 0.80,-,share,RAND7,0.98180,,,52257,"live folds, 69 scored experiments"
+D hits: median nearest-training Tanimoto,-,median,RAND7,0.97998,0.95361,1.00000,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto >= 0.80,-,share,RAND7,0.97673,0.95634,0.99254,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto = 1 (identical fingerprint),-,share,RAND7,0.49242,0.36549,0.66474,6197,"experiment-equal weights, lab bootstrap"
+"D hits: share with nearest-training Tanimoto = 1, pooled over hits",-,share,RAND7,0.64354,,,6197,every hit weighted equally
+"B matrix: share of test rows, experiment seen",-,share,MOL7,0.83463,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, laboratory seen",-,share,MOL7,0.99621,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, same unique lipid seen",-,share,MOL7,0.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, nearest similarity >= 0.80",-,share,MOL7,0.72327,,,52257,"live folds, rows of the 69 scored experiments"
+B matrix: median nearest-training similarity of test rows,-,median,MOL7,0.88379,,,52257,"live folds, rows of the 69 scored experiments"
+A strip: test rows whose experiment is in training,-,share,MOL7,0.83463,,,52257,"live folds, 69 scored experiments"
+A strip: test rows with training neighbour >= 0.80,-,share,MOL7,0.72327,,,52257,"live folds, 69 scored experiments"
+D hits: median nearest-training Tanimoto,-,median,MOL7,0.92188,0.89502,0.94287,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto >= 0.80,-,share,MOL7,0.81713,0.66899,0.92233,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto = 1 (identical fingerprint),-,share,MOL7,0.11199,0.07126,0.16221,6197,"experiment-equal weights, lab bootstrap"
+"D hits: share with nearest-training Tanimoto = 1, pooled over hits",-,share,MOL7,0.10909,,,6197,every hit weighted equally
+"B matrix: share of test rows, experiment seen",-,share,BUT70_7,0.83286,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, laboratory seen",-,share,BUT70_7,0.99445,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, same unique lipid seen",-,share,BUT70_7,0.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, nearest similarity >= 0.80",-,share,BUT70_7,0.40006,,,52257,"live folds, rows of the 69 scored experiments"
+B matrix: median nearest-training similarity of test rows,-,median,BUT70_7,0.76123,,,52257,"live folds, rows of the 69 scored experiments"
+A strip: test rows whose experiment is in training,-,share,BUT70_7,0.83286,,,52257,"live folds, 69 scored experiments"
+A strip: test rows with training neighbour >= 0.80,-,share,BUT70_7,0.40006,,,52257,"live folds, 69 scored experiments"
+D hits: median nearest-training Tanimoto,-,median,BUT70_7,0.79150,0.74854,0.82960,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto >= 0.80,-,share,BUT70_7,0.48189,0.33042,0.60281,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto = 1 (identical fingerprint),-,share,BUT70_7,0.00000,0.00000,0.00000,6197,"experiment-equal weights, lab bootstrap"
+"D hits: share with nearest-training Tanimoto = 1, pooled over hits",-,share,BUT70_7,0.00000,,,6197,every hit weighted equally
+"B matrix: share of test rows, experiment seen",-,share,EXP7,0.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, laboratory seen",-,share,EXP7,0.87265,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, same unique lipid seen",-,share,EXP7,0.27223,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, nearest similarity >= 0.80",-,share,EXP7,0.38479,,,52257,"live folds, rows of the 69 scored experiments"
+B matrix: median nearest-training similarity of test rows,-,median,EXP7,0.69629,,,52257,"live folds, rows of the 69 scored experiments"
+A strip: test rows whose experiment is in training,-,share,EXP7,0.00000,,,52257,"live folds, 69 scored experiments"
+A strip: test rows with training neighbour >= 0.80,-,share,EXP7,0.38479,,,52257,"live folds, 69 scored experiments"
+D hits: median nearest-training Tanimoto,-,median,EXP7,0.73438,0.68506,0.79785,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto >= 0.80,-,share,EXP7,0.36586,0.25445,0.49322,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto = 1 (identical fingerprint),-,share,EXP7,0.21410,0.10068,0.36229,6197,"experiment-equal weights, lab bootstrap"
+"D hits: share with nearest-training Tanimoto = 1, pooled over hits",-,share,EXP7,0.28369,,,6197,every hit weighted equally
+"B matrix: share of test rows, experiment seen",-,share,LAB7,0.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, laboratory seen",-,share,LAB7,0.00000,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, same unique lipid seen",-,share,LAB7,0.26108,,,52257,"live folds, rows of the 69 scored experiments"
+"B matrix: share of test rows, nearest similarity >= 0.80",-,share,LAB7,0.29525,,,52257,"live folds, rows of the 69 scored experiments"
+B matrix: median nearest-training similarity of test rows,-,median,LAB7,0.66846,,,52257,"live folds, rows of the 69 scored experiments"
+A strip: test rows whose experiment is in training,-,share,LAB7,0.00000,,,52257,"live folds, 69 scored experiments"
+A strip: test rows with training neighbour >= 0.80,-,share,LAB7,0.29525,,,52257,"live folds, 69 scored experiments"
+D hits: median nearest-training Tanimoto,-,median,LAB7,0.68359,0.64307,0.73196,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto >= 0.80,-,share,LAB7,0.25163,0.14038,0.39688,6197,"experiment-equal weights, lab bootstrap"
+D hits: share with nearest-training Tanimoto = 1 (identical fingerprint),-,share,LAB7,0.18387,0.07273,0.34257,6197,"experiment-equal weights, lab bootstrap"
+"D hits: share with nearest-training Tanimoto = 1, pooled over hits",-,share,LAB7,0.24883,,,6197,every hit weighted equally
+F rho (primary): n=69,mse,rho,RAND7,0.50147,0.46456,0.53314,69,ladder7_results.csv
+F rho (primary): n=69,mse,rho,MOL7,0.46139,0.40239,0.51648,69,ladder7_results.csv
+F rho (primary): n=69,mse,rho,BUT70_7,0.37496,0.31446,0.42641,69,ladder7_results.csv
+F rho (primary): n=69,mse,rho,EXP7,0.21432,0.14623,0.27880,69,ladder7_results.csv
+F rho (primary): n=69,mse,rho,LAB7,0.21032,0.14090,0.28747,69,ladder7_results.csv
+F rho drop from random (positive = lower),mse,rho,MOL7,0.04009,-0.00463,0.09155,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),mse,rho,BUT70_7,0.12652,0.07682,0.17794,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),mse,rho,EXP7,0.28716,0.22428,0.35616,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),mse,rho,LAB7,0.29116,0.19799,0.36816,69,"paired over experiments, lab bootstrap"
+F rho experiment minus laboratory (positive = lower at laboratory),mse,rho,EXP7->LAB7,0.00400,-0.06434,0.05693,69,"paired over experiments, lab bootstrap"
+F rho (primary): n=69,pub_lion,rho,RAND7,0.48605,0.43539,0.52967,69,ladder7_results.csv
+F rho (primary): n=69,pub_lion,rho,MOL7,0.40766,0.31869,0.47592,69,ladder7_results.csv
+F rho (primary): n=69,pub_lion,rho,BUT70_7,0.24998,0.15566,0.31966,69,ladder7_results.csv
+F rho (primary): n=68,pub_lion,rho,EXP7,0.15003,0.09422,0.20266,68,ladder7_results.csv
+F rho (primary): n=69,pub_lion,rho,LAB7,0.08671,0.04139,0.14069,69,ladder7_results.csv
+F rho drop from random (positive = lower),pub_lion,rho,MOL7,0.07839,0.02154,0.15525,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),pub_lion,rho,BUT70_7,0.23607,0.17724,0.31391,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),pub_lion,rho,EXP7,0.34162,0.27167,0.41241,68,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),pub_lion,rho,LAB7,0.39934,0.32324,0.45093,69,"paired over experiments, lab bootstrap"
+F rho experiment minus laboratory (positive = lower at laboratory),pub_lion,rho,EXP7->LAB7,0.06697,-0.00391,0.11738,68,"paired over experiments, lab bootstrap"
+F rho (primary): n=69,pub_agile_mordred,rho,RAND7,0.45398,0.40504,0.49189,69,ladder7_results.csv
+F rho (primary): n=69,pub_agile_mordred,rho,MOL7,0.34396,0.25767,0.40723,69,ladder7_results.csv
+F rho (primary): n=69,pub_agile_mordred,rho,BUT70_7,0.29684,0.23148,0.35025,69,ladder7_results.csv
+F rho (primary): n=69,pub_agile_mordred,rho,EXP7,0.19622,0.13518,0.26787,69,ladder7_results.csv
+F rho (primary): n=69,pub_agile_mordred,rho,LAB7,0.16879,0.10505,0.24070,69,ladder7_results.csv
+F rho drop from random (positive = lower),pub_agile_mordred,rho,MOL7,0.11002,0.05875,0.18196,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),pub_agile_mordred,rho,BUT70_7,0.15714,0.11066,0.20188,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),pub_agile_mordred,rho,EXP7,0.25775,0.18283,0.31124,69,"paired over experiments, lab bootstrap"
+F rho drop from random (positive = lower),pub_agile_mordred,rho,LAB7,0.28519,0.21022,0.33566,69,"paired over experiments, lab bootstrap"
+F rho experiment minus laboratory (positive = lower at laboratory),pub_agile_mordred,rho,EXP7->LAB7,0.02743,-0.02241,0.07388,69,"paired over experiments, lab bootstrap"
+"E final: n=69, folds=7",mse,hitpct,RAND7,0.75414,0.72943,0.77731,69,ladder7_results.csv
+"E final: n=69, folds=7",mse,hitpct,MOL7,0.73943,0.70333,0.77070,69,ladder7_results.csv
+"E final: n=69, folds=7",mse,hitpct,BUT70_7,0.68859,0.65286,0.72346,69,ladder7_results.csv
+"E final: n=69, folds=7",mse,hitpct,EXP7,0.60361,0.56926,0.63376,69,ladder7_results.csv
+"E final: n=69, folds=7",mse,hitpct,LAB7,0.60221,0.56309,0.64882,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_lion,hitpct,RAND7,0.74402,0.71181,0.77540,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_lion,hitpct,MOL7,0.70895,0.66495,0.74144,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_lion,hitpct,BUT70_7,0.61442,0.57402,0.64715,69,ladder7_results.csv
+"E final: n=68, folds=7",pub_lion,hitpct,EXP7,0.58436,0.55528,0.61264,68,ladder7_results.csv
+"E final: n=69, folds=7",pub_lion,hitpct,LAB7,0.53736,0.50434,0.57855,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_agile_mordred,hitpct,RAND7,0.72258,0.69034,0.74941,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_agile_mordred,hitpct,MOL7,0.68422,0.63547,0.71813,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_agile_mordred,hitpct,BUT70_7,0.64787,0.61373,0.67801,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_agile_mordred,hitpct,EXP7,0.60032,0.56772,0.63666,69,ladder7_results.csv
+"E final: n=69, folds=7",pub_agile_mordred,hitpct,LAB7,0.60225,0.57456,0.63448,69,ladder7_results.csv

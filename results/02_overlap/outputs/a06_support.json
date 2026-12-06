@@ -1,0 +1,37 @@
+{
+ "exclusivity": {
+  "experiment": {
+   "lipids_in_more_than_one": 969,
+   "lipid_frac": 0.04671455430747722,
+   "rows_covered": 15384,
+   "row_frac": 0.2927887634889519
+  },
+  "lab": {
+   "lipids_in_more_than_one": 172,
+   "lipid_frac": 0.00829195391216314,
+   "rows_covered": 13659,
+   "row_frac": 0.2599585101726205
+  },
+  "PMID": {
+   "lipids_in_more_than_one": 882,
+   "lipid_frac": 0.04252036831702261,
+   "rows_covered": 15209,
+   "row_frac": 0.2894581580800487
+  }
+ },
+ "distinct_lipids": 20743,
+ "support_binary": {
+  "n_labs": 22,
+  "median_of_median_nn": 0.5582655966281891,
+  "median_frac_above_0.7": 0.08147366304784881,
+  "median_frac_identical": 0.0,
+  "distinct_vectors": 10084
+ },
+ "support_counts": {
+  "n_labs": 22,
+  "median_of_median_nn": 0.5582655966281891,
+  "median_frac_above_0.7": 0.08147366304784881,
+  "median_frac_identical": 0.0,
+  "distinct_vectors": 19538
+ }
+}

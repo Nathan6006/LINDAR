@@ -1,0 +1,7 @@
+pub_lion	morgan_gc	LOLO	7	26	first fit constant; refit with init seed 1007
+pub_lion	morgan_gc	LOLO	7	26	first fit constant; refit with init seed 1007
+pub_lion	morgan_gc	LOLO	7	26	first fit constant; refit with init seed 1007
+pub_lion_scr	morgan_gc	EXP7	7	0	first fit constant; refit with init seed 1007
+pub_lion_scr	morgan_gc	EXP7	7	2	first fit constant; refit with init seed 1007
+pub_lion_scr	morgan_gc	EXP7	7	0	scrambled control: constant scores accepted (null model, ties = chance)
+pub_lion_scr	morgan_gc	EXP7	7	2	scrambled control: constant scores accepted (null model, ties = chance)

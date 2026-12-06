@@ -1,0 +1,38 @@
+{
+ "experiment": {
+  "S": 28,
+  "n_records": 2179,
+  "observed_linear_ba": 0.8812703182864483,
+  "chance_1_over_S": 0.03571428571428571,
+  "null_mean": 0.03529310805322718,
+  "null_sd": 0.0031106487068644504,
+  "null_max": 0.04691376600226031,
+  "n_perm": 1000,
+  "P_empirical": 0.000999000999000999,
+  "seconds": 504
+ },
+ "publication": {
+  "S": 27,
+  "n_records": 2207,
+  "observed_linear_ba": 0.8982308962001772,
+  "chance_1_over_S": 0.037037037037037035,
+  "null_mean": 0.03667674142184376,
+  "null_sd": 0.003168968330707086,
+  "null_max": 0.05152514804868281,
+  "n_perm": 1000,
+  "P_empirical": 0.000999000999000999,
+  "seconds": 85
+ },
+ "lab": {
+  "S": 14,
+  "n_records": 2265,
+  "observed_linear_ba": 0.9223208995465463,
+  "chance_1_over_S": 0.07142857142857142,
+  "null_mean": 0.07103113873633518,
+  "null_sd": 0.004018479061500208,
+  "null_max": 0.0833838827936318,
+  "n_perm": 1000,
+  "P_empirical": 0.000999000999000999,
+  "seconds": 163
+ }
+}

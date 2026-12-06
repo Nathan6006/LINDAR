@@ -1,0 +1,84 @@
+{
+ "corpus_sha256": {
+  "vitro": "06442aa9518040f42dcb82d34034d7e640fe9a2448ff9a5e935092617e92e37f",
+  "vivo": "874b5150c20027b0022b96d5c5939232bf90d1ac5ef3c351470a3a942baf04fe"
+ },
+ "size": {
+  "rows": 58918,
+  "vitro": 52543,
+  "vivo": 6375,
+  "columns": 84,
+  "experiments": 100,
+  "publications": 91,
+  "labs": 39,
+  "unique_lipids": 22208,
+  "unique_lnps": 30854,
+  "experiment_arm_entries": 120
+ },
+ "labs": {
+  "top3_labs": [
+   "Li B",
+   "Anderson DG",
+   "Siegwart DJ"
+  ],
+  "top3_share_of_unique_lipids": 0.6565652017291066,
+  "labs_with_one_publication": 24
+ },
+ "experiments_per_publication": {
+  "median": 1.0,
+  "max": 3
+ },
+ "recent_2023_2026": {
+  "experiment_arm_entries": [
+   94,
+   120
+  ],
+  "unique_experiments": [
+   79,
+   100
+  ],
+  "year_range": [
+   2008,
+   2026
+  ]
+ },
+ "experiment_size": {
+  "min": 8,
+  "max": 11696,
+  "median_by_arm": {
+   "vitro": 256.0,
+   "vivo": 36.0
+  }
+ },
+ "cargo": {
+  "vitro": {
+   "mRNA_share": 0.8142283463068344,
+   "mRNA_share_by_Cargo_column_only": 0.8142283463068344,
+   "gene_editing_rows": 0
+  },
+  "vivo": {
+   "mRNA_share": 0.947764705882353,
+   "mRNA_share_by_Cargo_column_only": 0.9728627450980392,
+   "gene_editing_rows": 172
+  }
+ },
+ "in_vitro_HeLa_row_share": 0.21667967188778714,
+ "vs_lnpdb": {
+  "lnpdb_pmids_original": 42,
+  "lnpdb_rows_with_blank_pmid": 269,
+  "lnpdb_sources_incl_blank_pmid_vendor": 43,
+  "carried_over_publications": 42,
+  "new_publications": 49,
+  "new_measurements": 40491,
+  "new_lipids_not_in_carried_over_rows": 9810,
+  "new_lipids_not_in_Original_LNPDB_smiles": 9958
+ },
+ "value_normalization_unit": {
+  "vitro|experiment": 46945,
+  "vitro|experiment_x_model_type": 3054,
+  "vitro|source_file": 2544,
+  "vivo|experiment": 5974,
+  "vivo|experiment_x_model_target": 401
+ },
+ "rows_nondefault_normalization": 5999
+}

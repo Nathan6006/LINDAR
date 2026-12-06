@@ -1,0 +1,73 @@
+rung,rung_label,rep,rep_label,metric,value,lo,hi,chance,n_experiments,n_labs,n_rows_scored,seed
+RAND7,random,morgan_gc,structure + formulation + grouped context (the paper's),cap10,0.35497137692877956,0.3102679938219317,0.40100996116224574,0.1,69,26,52543,7
+RAND7,random,morgan_gc,structure + formulation + grouped context (the paper's),hitpct,0.7541375886321317,0.7294307811316607,0.77730710344474,0.5,69,26,52543,7
+RAND7,random,morgan_gc,structure + formulation + grouped context (the paper's),rho,0.501474856526346,0.46455570122865336,0.5331446327272092,0.0,69,26,52543,7
+RAND7,random,morgan,structure + formulation + raw cell-line and cargo one-hots,cap10,0.3458154818117656,0.2977750289158438,0.3886046931216746,0.1,69,26,52543,7
+RAND7,random,morgan,structure + formulation + raw cell-line and cargo one-hots,hitpct,0.7587384606955409,0.7390149374685272,0.7774745506981244,0.5,69,26,52543,7
+RAND7,random,morgan,structure + formulation + raw cell-line and cargo one-hots,rho,0.5035035321343938,0.4586201047597279,0.5405826735528638,0.0,69,26,52543,7
+RAND7,random,morgan_nc,"structure + formulation, no biological context",cap10,0.3404584529011188,0.29006721328954727,0.3885245682566671,0.1,69,26,52543,7
+RAND7,random,morgan_nc,"structure + formulation, no biological context",hitpct,0.7411908621779266,0.7089475178109688,0.7714432028147081,0.5,69,26,52543,7
+RAND7,random,morgan_nc,"structure + formulation, no biological context",rho,0.47506378859543497,0.42486168360555115,0.5160565872794084,0.0,69,26,52543,7
+RAND7,random,morgan_nc2,"structure only, no formulation and no biological context",cap10,0.28756275650406954,0.22135107105455318,0.3440783998965791,0.1,69,26,52543,7
+RAND7,random,morgan_nc2,"structure only, no formulation and no biological context",hitpct,0.6985835528498295,0.6396751316203101,0.7461244959855686,0.5,69,26,52543,7
+RAND7,random,morgan_nc2,"structure only, no formulation and no biological context",rho,0.40257505531482124,0.3030332862334194,0.48165259008314965,0.0,69,26,52543,7
+RAND7,random,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",cap10,0.3156469324386495,0.2628678693580957,0.37724477447181454,0.1,69,26,52543,7
+RAND7,random,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",hitpct,0.732044164219974,0.7024195436489173,0.7639255970303781,0.5,69,26,52543,7
+RAND7,random,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",rho,0.4465576060486786,0.3947923567892879,0.4963732364263763,0.0,69,26,52543,7
+MOL7,exact molecule,morgan_gc,structure + formulation + grouped context (the paper's),cap10,0.33166913533151043,0.2754262768680909,0.3905284788780583,0.1,69,26,52543,7
+MOL7,exact molecule,morgan_gc,structure + formulation + grouped context (the paper's),hitpct,0.7394289588765225,0.7033324363530958,0.7707036460865232,0.5,69,26,52543,7
+MOL7,exact molecule,morgan_gc,structure + formulation + grouped context (the paper's),rho,0.46138963639151054,0.4023850989354973,0.5164800499309142,0.0,69,26,52543,7
+MOL7,exact molecule,morgan,structure + formulation + raw cell-line and cargo one-hots,cap10,0.3316888274130077,0.2787012153075095,0.38787521910109546,0.1,69,26,52543,7
+MOL7,exact molecule,morgan,structure + formulation + raw cell-line and cargo one-hots,hitpct,0.7362348708420403,0.6953990758981327,0.7723196784907508,0.5,69,26,52543,7
+MOL7,exact molecule,morgan,structure + formulation + raw cell-line and cargo one-hots,rho,0.4513101335230754,0.3776704638369377,0.514378720193194,0.0,69,26,52543,7
+MOL7,exact molecule,morgan_nc,"structure + formulation, no biological context",cap10,0.32057748439407574,0.26911863142577647,0.3687254971066608,0.1,69,26,52543,7
+MOL7,exact molecule,morgan_nc,"structure + formulation, no biological context",hitpct,0.7309205502563191,0.6951783651598824,0.7619391730025332,0.5,69,26,52543,7
+MOL7,exact molecule,morgan_nc,"structure + formulation, no biological context",rho,0.4433093152157735,0.38275714198718974,0.49352192307571074,0.0,69,26,52543,7
+MOL7,exact molecule,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",cap10,0.2772891705072711,0.23005735515412704,0.32173635481525886,0.1,69,26,52543,7
+MOL7,exact molecule,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",hitpct,0.7059395130604741,0.6758628078712403,0.7313815476992321,0.5,69,26,52543,7
+MOL7,exact molecule,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",rho,0.3988843389255946,0.3366090679540959,0.4584746333959947,0.0,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_gc,structure + formulation + grouped context (the paper's),cap10,0.27215324150969766,0.21587213063160957,0.32741130681747094,0.1,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_gc,structure + formulation + grouped context (the paper's),hitpct,0.6885900009379304,0.6528640908117797,0.7234577120964565,0.5,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_gc,structure + formulation + grouped context (the paper's),rho,0.37495505145444896,0.3144615165123528,0.42641205145827027,0.0,69,26,52543,7
+BUT70_7,Butina 0.7,morgan,structure + formulation + raw cell-line and cargo one-hots,cap10,0.24984520856742182,0.19995087932829375,0.29800489580692446,0.1,69,26,52543,7
+BUT70_7,Butina 0.7,morgan,structure + formulation + raw cell-line and cargo one-hots,hitpct,0.701708241678272,0.6635622612999511,0.7387529419079353,0.5,69,26,52543,7
+BUT70_7,Butina 0.7,morgan,structure + formulation + raw cell-line and cargo one-hots,rho,0.3651556275628452,0.3080290929960716,0.41807872358504294,0.0,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_nc,"structure + formulation, no biological context",cap10,0.2586381928356923,0.20712745393897217,0.30998139486109866,0.1,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_nc,"structure + formulation, no biological context",hitpct,0.6923578468827546,0.6577147358946495,0.7250840221866359,0.5,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_nc,"structure + formulation, no biological context",rho,0.3598370887982568,0.28614969901179965,0.41392434400195216,0.0,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_nc2,"structure only, no formulation and no biological context",cap10,0.23442104929091792,0.18013493896482363,0.28205666604769364,0.1,60,23,52543,7
+BUT70_7,Butina 0.7,morgan_nc2,"structure only, no formulation and no biological context",hitpct,0.6743666314386826,0.6362999238285564,0.7070484757312016,0.5,60,23,52543,7
+BUT70_7,Butina 0.7,morgan_nc2,"structure only, no formulation and no biological context",rho,0.3249372981744759,0.2306993539198188,0.3909170679954502,0.0,60,23,52543,7
+BUT70_7,Butina 0.7,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",cap10,0.19216584943513831,0.14901282967200877,0.2318082213359457,0.1,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",hitpct,0.6628226175491202,0.6335597446328715,0.6939984360079987,0.5,69,26,52543,7
+BUT70_7,Butina 0.7,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",rho,0.30957529303872366,0.24846277093500949,0.36358208373064044,0.0,69,26,52543,7
+EXP7,whole experiment,morgan_gc,structure + formulation + grouped context (the paper's),cap10,0.18497414875623927,0.15134447195357456,0.22285794116047639,0.1,69,26,52543,7
+EXP7,whole experiment,morgan_gc,structure + formulation + grouped context (the paper's),hitpct,0.6036087145142311,0.5692591334562411,0.6337592680723941,0.5,69,26,52543,7
+EXP7,whole experiment,morgan_gc,structure + formulation + grouped context (the paper's),rho,0.21431821420086286,0.14622901655480358,0.27879557558313,0.0,69,26,52543,7
+EXP7,whole experiment,morgan,structure + formulation + raw cell-line and cargo one-hots,cap10,0.19903775967271517,0.16313848314885943,0.24505379607995453,0.1,69,26,52543,7
+EXP7,whole experiment,morgan,structure + formulation + raw cell-line and cargo one-hots,hitpct,0.6310726691008655,0.5955955664136182,0.6654188009450186,0.5,69,26,52543,7
+EXP7,whole experiment,morgan,structure + formulation + raw cell-line and cargo one-hots,rho,0.2359926848143399,0.1603057104236522,0.30952215346839057,0.0,69,26,52543,7
+EXP7,whole experiment,morgan_nc,"structure + formulation, no biological context",cap10,0.16197479906391662,0.13791940526292895,0.18557791602904522,0.1,69,26,52543,7
+EXP7,whole experiment,morgan_nc,"structure + formulation, no biological context",hitpct,0.6071942173467882,0.5706983126666713,0.6358724458881623,0.5,69,26,52543,7
+EXP7,whole experiment,morgan_nc,"structure + formulation, no biological context",rho,0.2122127470398743,0.15065445750484685,0.2655432511564594,0.0,69,26,52543,7
+EXP7,whole experiment,morgan_nc2,"structure only, no formulation and no biological context",cap10,0.16063895709084608,0.13088519056487977,0.18083900372377176,0.1,60,23,52543,7
+EXP7,whole experiment,morgan_nc2,"structure only, no formulation and no biological context",hitpct,0.6065935348515505,0.5761852711008034,0.6308701583509638,0.5,60,23,52543,7
+EXP7,whole experiment,morgan_nc2,"structure only, no formulation and no biological context",rho,0.18559130283918077,0.11183812619039786,0.246506626951867,0.0,60,23,52543,7
+EXP7,whole experiment,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",cap10,0.18270023259784193,0.14966400678107952,0.22219827331922898,0.1,69,26,52543,7
+EXP7,whole experiment,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",hitpct,0.6301357621617413,0.6044939556910335,0.65591040821535,0.5,69,26,52543,7
+EXP7,whole experiment,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",rho,0.23351667813207613,0.17880005160098897,0.29192521703292573,0.0,69,26,52543,7
+LAB7,whole laboratory,morgan_gc,structure + formulation + grouped context (the paper's),cap10,0.16566889714469668,0.12834482299046812,0.2128291420203257,0.1,69,26,52543,7
+LAB7,whole laboratory,morgan_gc,structure + formulation + grouped context (the paper's),hitpct,0.6022127146381119,0.5630914769937625,0.648820855507144,0.5,69,26,52543,7
+LAB7,whole laboratory,morgan_gc,structure + formulation + grouped context (the paper's),rho,0.21031859664417224,0.14089641780314788,0.2874723210081171,0.0,69,26,52543,7
+LAB7,whole laboratory,morgan,structure + formulation + raw cell-line and cargo one-hots,cap10,0.18476351325377005,0.13911477071382816,0.24655552126500724,0.1,69,26,52543,7
+LAB7,whole laboratory,morgan,structure + formulation + raw cell-line and cargo one-hots,hitpct,0.624655068689647,0.5878399311833091,0.6691562185257269,0.5,69,26,52543,7
+LAB7,whole laboratory,morgan,structure + formulation + raw cell-line and cargo one-hots,rho,0.21038496322666692,0.1544080889940367,0.2775915014009316,0.0,69,26,52543,7
+LAB7,whole laboratory,morgan_nc,"structure + formulation, no biological context",cap10,0.1595388259185099,0.1335479685985094,0.1894298172415792,0.1,69,26,52543,7
+LAB7,whole laboratory,morgan_nc,"structure + formulation, no biological context",hitpct,0.6068712611917108,0.5677210205295519,0.647192660843686,0.5,69,26,52543,7
+LAB7,whole laboratory,morgan_nc,"structure + formulation, no biological context",rho,0.2128339927940251,0.15384301829800168,0.2858151847635307,0.0,69,26,52543,7
+LAB7,whole laboratory,morgan_nc2,"structure only, no formulation and no biological context",cap10,0.1296623006094087,0.09391226928622642,0.15847888397400747,0.1,60,23,52543,7
+LAB7,whole laboratory,morgan_nc2,"structure only, no formulation and no biological context",hitpct,0.593590445473503,0.559174208384273,0.6247221058700821,0.5,60,23,52543,7
+LAB7,whole laboratory,morgan_nc2,"structure only, no formulation and no biological context",rho,0.1662740014390419,0.1112427810979716,0.22356428165299433,0.0,60,23,52543,7
+LAB7,whole laboratory,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",cap10,0.15638508481838603,0.12454578447820927,0.18647438393236393,0.1,69,26,52543,7
+LAB7,whole laboratory,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",hitpct,0.6149015873072493,0.5892621640891529,0.6483087265055509,0.5,69,26,52543,7
+LAB7,whole laboratory,morgan_h,"non-fingerprint columns only (formulation, context, computed descriptors)",rho,0.21367876959149276,0.15971707415488232,0.2834799525591387,0.0,69,26,52543,7

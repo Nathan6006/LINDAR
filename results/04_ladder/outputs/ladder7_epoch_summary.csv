@@ -1,0 +1,13 @@
+arm,rung,n_fits,median_best_epoch,min_best_epoch,max_best_epoch,n_epochs_min,n_epochs_max,share_best_epoch_le2,n_best_at_last_epoch
+pub_agile_mordred,BUT70_7,7,17.0,5,27,30,30,0.0,0
+pub_agile_mordred,EXP7,7,5.0,1,18,30,30,0.42857142857142855,0
+pub_agile_mordred,LAB7,7,2.0,1,14,30,30,0.8571428571428571,0
+pub_agile_mordred,MOL7,7,16.0,1,30,30,30,0.14285714285714285,2
+pub_agile_mordred,RAND7,7,30.0,29,30,30,30,0.0,6
+pub_agile_mordred_scr,EXP7,3,14.0,7,14,30,30,0.0,0
+pub_lion,BUT70_7,7,14.0,4,39,40,40,0.0,0
+pub_lion,EXP7,7,5.0,3,13,40,40,0.0,0
+pub_lion,LAB7,7,4.0,2,20,40,40,0.2857142857142857,0
+pub_lion,MOL7,7,32.0,15,40,40,40,0.0,1
+pub_lion,RAND7,7,37.0,29,40,40,40,0.0,3
+pub_lion_scr,EXP7,5,16.0,8,28,40,40,0.0,0

@@ -1,0 +1,20 @@
+PASS  weighted corr (unit weights) = scipy spearman, RAND7  max abs diff 8.92e-14
+PASS  weighted corr (unit weights) = scipy spearman, EXP7  max abs diff 9.49e-14
+PASS  weighted corr (unit weights) = scipy spearman, LAB7  max abs diff 9.81e-14
+PASS  macro hitpct RAND7 = ladder7_results  0.754138 vs 0.754138
+PASS  macro cap10 RAND7 = ladder7_results  0.354971 vs 0.354971
+PASS  macro rho RAND7 = ladder7_results  0.501475 vs 0.501475
+PASS  macro hitpct EXP7 = ladder7_results  0.603609 vs 0.603609
+PASS  macro cap10 EXP7 = ladder7_results  0.184974 vs 0.184974
+PASS  macro rho EXP7 = ladder7_results  0.214318 vs 0.214318
+PASS  macro hitpct LAB7 = ladder7_results  0.602213 vs 0.602213
+PASS  macro cap10 LAB7 = ladder7_results  0.165669 vs 0.165669
+PASS  macro rho LAB7 = ladder7_results  0.210319 vs 0.210319
+PASS  identity pool=[EXP7], hitpct  
+PASS  identity pool=[EXP7], cap10  
+PASS  identity pool=[EXP7], rho  
+PASS  identity pool=[LAB7], hitpct  
+PASS  identity pool=[LAB7], cap10  
+PASS  identity pool=[LAB7], rho  
+PASS  single-cell reduction (hit percentile)  target 0.603609/0.603609 pool 0.692320/0.692320
+PASS  coverage in [0,1]  

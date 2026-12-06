@@ -1,0 +1,22 @@
+mse         cap10   real_lab_drop                  +0.189 [+0.123,+0.244] n_exp 69
+mse         cap10   shuffled_lab_drop_mean_of_4    +0.165 [+0.115,+0.216] n_exp 69
+mse         cap10   real_minus_shuffled            +0.024 [-0.011,+0.052] n_exp 69
+mse         hitpct  real_lab_drop                  +0.152 [+0.098,+0.200] n_exp 69
+mse         hitpct  shuffled_lab_drop_mean_of_4    +0.122 [+0.087,+0.152] n_exp 69
+mse         hitpct  real_minus_shuffled            +0.030 [-0.003,+0.063] n_exp 69
+mse         rho     real_lab_drop                  +0.291 [+0.198,+0.368] n_exp 69
+mse         rho     shuffled_lab_drop_mean_of_4    +0.257 [+0.195,+0.311] n_exp 69
+mse         rho     real_minus_shuffled            +0.034 [-0.016,+0.081] n_exp 69
+lam_B=6000  cap10   real_lab_drop                  +0.152 [+0.084,+0.211] n_exp 69
+lam_B=6000  cap10   shuffled_lab_drop_mean_of_4    +0.110 [+0.050,+0.154] n_exp 69
+lam_B=6000  cap10   real_minus_shuffled            +0.043 [+0.002,+0.090] n_exp 69
+lam_B=6000  hitpct  real_lab_drop                  +0.100 [+0.067,+0.129] n_exp 69
+lam_B=6000  hitpct  shuffled_lab_drop_mean_of_4    +0.080 [+0.055,+0.102] n_exp 69
+lam_B=6000  hitpct  real_minus_shuffled            +0.019 [-0.003,+0.044] n_exp 69
+lam_B=6000  rho     real_lab_drop                  +0.146 [+0.109,+0.178] n_exp 69
+lam_B=6000  rho     shuffled_lab_drop_mean_of_4    +0.132 [+0.104,+0.160] n_exp 69
+lam_B=6000  rho     real_minus_shuffled            +0.014 [-0.021,+0.042] n_exp 69
+
+Limits: (1) the interval resamples the 26 real labs but treats the four shuffled-lab splits as fixed; the excess of the real-lab drop over each single shuffle varies across the four (MSE rho: +.058, +.004, +.018, +.058; sd .028, so the standard error of their mean is about .014, about 40% of the +.034 estimate).
+(2) The real lab rung trains on 47-86% of rows and its largest test fold is 41% of rows; the shuffled-lab splits train on 55-80% with largest test folds of 22-34% (inputs/ladder7_fold_fractions.csv), so a training-volume difference favours a larger real-lab drop.
+(3) XGBoost only, seed 7 only (shuffled folds exist for seed 7). A shuffled-lab split still holds out whole experiments, so it is a control for lab grouping, not for chemistry distance.

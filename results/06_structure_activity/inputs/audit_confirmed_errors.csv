@@ -1,0 +1,263 @@
+experiment_id,columns_affected,adv_verdict
+BL_2023b,Model; Model_type; Model_target; Route_of_administration (+ file placement),PARTLY
+BL_2023b,Dose_ug_nucleicacid,REPRODUCED
+BL_2023b,Mixing_method,REPRODUCED
+BL_2023b,Experiment_method; Experiment_batching; confidence; value_basis_caveat; curation_note,PARTLY
+SL_2021,IL_SMILES; IL_protonated_SMILES; formal_net_charge; physchem,REPRODUCED
+SL_2021,IL_head_SMILES,REPRODUCED
+SL_2021,IL_head_SMILES,REPRODUCED
+SL_2021,aqueous_organic_ratio,REPRODUCED
+YX_2024,IL_tail2_SMILES,REPRODUCED
+YX_2024,IL_SMILES; IL_tail1_SMILES (B5 double-bond geometry),REPRODUCED
+YX_2024,IL_tail1_SMILES,PARTLY
+YX_2024,IL_tail2_SMILES,REPRODUCED
+YX_2024,IL_protonated_SMILES,REPRODUCED
+KZ_2016,HL_molratio; CHL_molratio,REPRODUCED
+KZ_2016,IL_head_SMILES,REPRODUCED
+KZ_2016,IL_tail1_SMILES,REPRODUCED
+KZ_2016,Mixing_method,REPRODUCED
+KZ_2016,Mixing_method,REPRODUCED
+KZ_2016,aqueous_organic_ratio,REPRODUCED
+KZ_2016,aqueous_organic_ratio,REPRODUCED
+KZ_2016,PEG_name; PEG_SMILES,REPRODUCED
+KZ_2016,IL_to_nucleicacid_massratio,REPRODUCED
+KZ_2016,IL_name; IL_SMILES (+ attached value),REPRODUCED
+KZ_2016,Experiment_method,REPRODUCED
+JL_2024,IL_to_nucleicacid_chargeratio,REPRODUCED
+JL_2024,aqueous_organic_ratio,REPRODUCED
+LL_2026;LL_2026_2,aqueous_organic_ratio,REPRODUCED
+LL_2026_2,IL_name; IL_head_name; IL_tail1_name,PARTLY
+XH_2025,Experiment_method,REPRODUCED
+XH_2025,aqueous_organic_ratio,REPRODUCED
+KW_2014,IL_head_SMILES,REPRODUCED
+KW_2014,structure_assumed; confidence; curation_note,REPRODUCED
+KW_2014,aqueous_organic_ratio,REPRODUCED
+AA_2008,IL_molratio; CHL_name; CHL_SMILES; CHL_molratio; PEG_name; PEG_SMILES; PEG_molratio,REPRODUCED
+AA_2008,Dose_ug_nucleicacid,UNDECIDABLE
+AA_2008,IL_head_SMILES,REPRODUCED
+LR_2023,Experiment_value; Experiment_value_within_model; value_normalization_unit,REPRODUCED
+LR_2023,value_is_bound; value_basis_caveat,PARTLY
+LR_2023,Experiment_value / IL_name attachment,REPRODUCED
+LR_2023,IL_name / Experiment_value attachment (reversed labels),PARTLY
+LR_2023,row omission (133-2 bar),PARTLY
+LR_2023,Formulation_ID / formulation label,PARTLY
+LR_2023,IL_tail1_SMILES,REPRODUCED
+LR_2023,IL_tail1_SMILES,REPRODUCED
+LR_2023,aqueous_organic_ratio,REPRODUCED
+ZH_2023,IL_SMILES; physchem; IL_protonated_SMILES,REPRODUCED
+ZH_2023,IL_name; IL_SMILES,REPRODUCED
+ZH_2023,IL_name; IL_tail2_name; IL_tail2_SMILES,REPRODUCED
+ZH_2023,Experiment_value,PARTLY
+ZH_2023,aqueous_organic_ratio,REPRODUCED
+ZH_2023,IL_tail2_SMILES,REPRODUCED
+JC_2023,IL_tail2_SMILES,REPRODUCED
+JC_2023,aqueous_organic_ratio,UNDECIDABLE
+JC_2023,IL_tail1_SMILES (Z geometry),REPRODUCED
+KL_2010,Experiment_value,REPRODUCED
+KL_2010,Experiment_value; value_basis_caveat,REPRODUCED
+SL_2020,IL_protonated_SMILES,REPRODUCED
+SL_2020,IL_to_nucleicacid_massratio,REPRODUCED
+SL_2020,aqueous_organic_ratio,REPRODUCED
+SL_2020,IL_tail1_SMILES,REPRODUCED
+SY_2024,IL_linker_SMILES,REPRODUCED
+SY_2024,IL_to_nucleicacid_chargeratio,REPRODUCED
+SY_2024,Experiment_method,REPRODUCED
+SS_2018,Experiment_value; value_basis_caveat,REPRODUCED
+SS_2018,aqueous_organic_ratio,REPRODUCED
+SS_2018,"IL_name / structure of paper lipid 8 stored as ""SM-102""",PARTLY
+NC_2024,IL_head_SMILES,REPRODUCED
+NC_2024,IL_head_SMILES,REPRODUCED
+NC_2024,IL_head_SMILES; IL_SMILES; IL_name,PARTLY
+NC_2024,Dialysis_buffer,REPRODUCED
+NC_2024,aqueous_organic_ratio,REPRODUCED
+SX_2025,Model_type,REPRODUCED
+SX_2025,IL_SMILES; IL_protonated_SMILES; physchem (stereo),REPRODUCED
+SX_2025,IL_to_nucleicacid_massratio,REPRODUCED
+SX_2025,curation_note; structure_assumed/confidence flags,PARTLY
+SX_2025,Experiment_value; value_normalization_unit,REPRODUCED
+LX_2024,Mixing_method,REPRODUCED
+LX_2024,Dialysis_buffer; aqueous_organic_ratio,UNDECIDABLE
+LX_2024,IL_to_nucleicacid_massratio,REPRODUCED
+NG_2025_2,aqueous_organic_ratio,REPRODUCED
+JK_2026,CHL_name; CHL_SMILES,REPRODUCED
+JK_2026,Aqueous_buffer; aqueous_organic_ratio; Dialysis_buffer; Dose_ug_nucleicacid,REPRODUCED
+JK_2026,HL_SMILES; PEG_SMILES,REPRODUCED
+GS_2025,aqueous_organic_ratio,REPRODUCED
+GS_2025,HL_SMILES; PEG_SMILES,REPRODUCED
+XH_2024b,HL_name; HL_SMILES; CHL_name; CHL_SMILES; PEG_name; PEG_SMILES,REPRODUCED
+XH_2024b,IL_molratio; HL_molratio; CHL_molratio; PEG_molratio,REPRODUCED
+XH_2024b,IL_to_nucleicacid_massratio; Aqueous_buffer; aqueous_organic_ratio,REPRODUCED
+KS_2024,aqueous_organic_ratio,REPRODUCED
+KS_2024,IL_head_SMILES,REPRODUCED
+KS_2024,IL_head_SMILES,REPRODUCED
+YR_2024,IL_head_SMILES,REPRODUCED
+YR_2024,aqueous_organic_ratio,REPRODUCED
+YR_2024,IL_molratio; HL_molratio; CHL_molratio; PEG_molratio; IL_to_nucleicacid_massratio,REPRODUCED
+YR_2024,value_basis_caveat,REPRODUCED
+YL_2020,HL_SMILES,REPRODUCED
+SP_2020,CHL_name; CHL_SMILES,PARTLY
+SP_2020,value_is_bound; value_basis_caveat,REPRODUCED
+SP_2020,Experiment_value; value_normalization_unit,REPRODUCED
+SP_2020,aqueous_organic_ratio,REPRODUCED
+KK_2015,PEG_name; PEG_SMILES,REPRODUCED
+KK_2015,Mixing_method; Aqueous_buffer; aqueous_organic_ratio; Dialysis_buffer,PARTLY
+KK_2015,Model_type; Cargo_type,REPRODUCED
+JW_2024,IL_molratio; HL_molratio; CHL_molratio; PEG_molratio,PARTLY
+JW_2024,value_normalization_unit; Experiment_value_within_model,REPRODUCED
+JW_2024,IL_SMILES (structure inconsistent with stated synthesis),PARTLY
+JW_2024,IL_SMILES (structure inconsistent with stated synthesis),REPRODUCED
+JW_2024,IL_SMILES (structure inconsistent with stated synthesis),REPRODUCED
+JW_2024,IL_SMILES; IL_name,REPRODUCED
+JW_2024,aqueous_organic_ratio,PARTLY
+JW_2024,curation_note; Model_type; Dose_ug_nucleicacid,PARTLY
+BL_2023,Experiment_value,REPRODUCED
+BL_2023,IL_head_SMILES,REPRODUCED
+BL_2023,IL_tail1_SMILES,REPRODUCED
+BL_2023,IL_tail1_SMILES,REPRODUCED
+BL_2023,IL_head_name; IL_head_SMILES,REPRODUCED
+BL_2023,IL_head_SMILES,REPRODUCED
+BL_2023,aqueous_organic_ratio,REPRODUCED
+BL_2024,IL_tail2_name; IL_tail2_SMILES,REPRODUCED
+BL_2024,aqueous_organic_ratio,PARTLY
+WT_2026,PEG_molratio,REPRODUCED
+WT_2026,Mixing_method,REPRODUCED
+WT_2026,value_basis_caveat (or curation_note),REPRODUCED
+LC_2024;LC_2024_2,aqueous_organic_ratio,REPRODUCED
+LC_2024;LC_2024_2,HL_SMILES (18PG helper),REPRODUCED
+AC_2025,IL_to_nucleicacid_chargeratio,REPRODUCED
+AH_2026;AH_2026_2,aqueous_organic_ratio,REPRODUCED
+AH_2026;AH_2026_2,IL_SMILES (regiochemistry),PARTLY
+AH_2026;AH_2026_2,PEG_name; PEG_SMILES,REPRODUCED
+MZ_2026,PEG_name; PEG_SMILES,PARTLY
+MZ_2026,Mixing_method,REPRODUCED
+MZ_2026,aqueous_organic_ratio,REPRODUCED
+MZ_2026,value_basis_caveat,REPRODUCED
+MZ_2026,curation_note,REPRODUCED
+FG_2026,Mixing_method,REPRODUCED
+FG_2026,PEG_name; PEG_SMILES,PARTLY
+FG_2026,IL_SMILES (cis double bonds of tails 15/16),REPRODUCED
+FG_2026,value_basis_caveat; structure_assumed,PARTLY
+YX_2026,IL_SMILES; IL_protonated_SMILES; physchem; fragments,REPRODUCED
+YX_2026_2,Mixing_method,REPRODUCED
+YX_2026_2,value_basis_caveat,REPRODUCED
+YX_2026_2,PEG_name; PEG_SMILES,PARTLY
+YX_2026,PEG_name; PEG_SMILES,PARTLY
+JL_2026,HL_SMILES (DPYPE chain stereo),REPRODUCED
+JL_2026,Mixing_method,REPRODUCED
+KC_2025,HL_SMILES (DDAB),REPRODUCED
+KC_2025,Mixing_method; Aqueous_buffer; aqueous_organic_ratio,REPRODUCED
+KC_2025,row omission (4 bars),REPRODUCED
+QG_2026,Mixing_method; Aqueous_buffer; Dose_ug_nucleicacid,PARTLY
+QG_2026,"HL/CHL/PEG names, SMILES, mol ratios (Library 1)",REPRODUCED
+QG_2026,value_basis_caveat,REPRODUCED
+ZC_2023,IL_head_SMILES,REPRODUCED
+ZC_2023,aqueous_organic_ratio,REPRODUCED
+ZC_2023,Experiment_value,REPRODUCED
+ZC_2023,value_is_bound,REPRODUCED
+ZC_2023,IL_head_SMILES,REPRODUCED
+YY_2023,IL_head_SMILES,REPRODUCED
+YY_2023,IL_head_SMILES,REPRODUCED
+YY_2023,value_is_bound,PARTLY
+YY_2023,Experiment_method,REPRODUCED
+YY_2023,aqueous_organic_ratio,REPRODUCED
+YY_2023,Dialysis_buffer,REPRODUCED
+SW_2024,aqueous_organic_ratio,REPRODUCED
+SW_2024,Experiment_method,REPRODUCED
+SW_2024,value_is_bound,REPRODUCED
+SW_2024,row omission (CPA1 column),PARTLY
+SW_2025,IL_to_nucleicacid_massratio; Aqueous_buffer; aqueous_organic_ratio,REPRODUCED
+LS_2026,Mixing_method; Aqueous_buffer; aqueous_organic_ratio,REPRODUCED
+LS_2026,Dose_ug_nucleicacid,REPRODUCED
+LS_2026,Route_of_administration,PARTLY
+LL_2013,IL_molratio; HL_molratio; curation_note,REPRODUCED
+LL_2013,Cargo_type,REPRODUCED
+LL_2013,Aqueous_buffer; Mixing_method; aqueous_organic_ratio,REPRODUCED
+LL_2025,PEG_SMILES,REPRODUCED
+LL_2025,Dialysis_buffer,REPRODUCED
+LL_2025,Experiment_value,REPRODUCED
+GT_2023,HL/CHL/PEG names + ratios; Aqueous_buffer; Mixing_method; aqueous_organic_ratio; Dialysis_buffer; Dose_ug_nucleicacid,REPRODUCED
+GT_2023,Formulation_ID,REPRODUCED
+KJ_2026,aqueous_organic_ratio,REPRODUCED
+SB_2024,fifthcomponent_molratio (TDO),REPRODUCED
+SB_2024,CHL_molratio,REPRODUCED
+SB_2024,IL_to_nucleicacid_chargeratio,REPRODUCED
+SB_2024,CHL_SMILES (C20 epimer),REPRODUCED
+SB_2024,IL_head_SMILES; IL_linker_SMILES; IL_tail1_SMILES (MC3),REPRODUCED
+SB_2024,Dialysis_buffer,REPRODUCED
+SB_2024,aqueous_organic_ratio,REPRODUCED
+SB_2024,Experiment_method,REPRODUCED
+SB_2024,row omission (D050C),REPRODUCED
+SB_2024b;SB_2024b_2,aqueous_organic_ratio,REPRODUCED
+SB_2024b;SB_2024b_2,PEG_SMILES,REPRODUCED
+QW_2026,Experiment_value,REPRODUCED
+QW_2026,value_is_bound,PARTLY
+QW_2026,aqueous_organic_ratio,REPRODUCED
+QW_2026,PEG_SMILES,REPRODUCED
+QW_2026,IL_SMILES (B6-e10),REPRODUCED
+DP_2024,aqueous_organic_ratio,REPRODUCED
+JM_2016,aqueous_organic_ratio,REPRODUCED
+EH_2026,Aqueous_buffer; Mixing_method; Dialysis_buffer; IL_to_nucleicacid_massratio; aqueous_organic_ratio,REPRODUCED
+EH_2026,PEG_SMILES,REPRODUCED
+EH_2026,curation_note,REPRODUCED
+EH_2026,Experiment_value (brain),REPRODUCED
+EH_2026,fifthcomponent_SMILES,REPRODUCED
+EM_2025,aqueous_organic_ratio,REPRODUCED
+EM_2025,Experiment_value,REPRODUCED
+XD_2025,aqueous_organic_ratio,REPRODUCED
+KH_2019,aqueous_organic_ratio,REPRODUCED
+KH_2019,PEG_SMILES; PEG_name,REPRODUCED
+SD_2026,Aqueous_buffer; Dialysis_buffer; aqueous_organic_ratio,REPRODUCED
+SD_2026,IL_to_nucleicacid_massratio,PARTLY
+XZ_2020,CHL_name/HL_name/PEG_name (+SMILES),REPRODUCED
+XZ_2020,curation_note,REFUTED
+XZ_2020,aqueous_organic_ratio,REPRODUCED
+MY_2026,aqueous_organic_ratio,REPRODUCED
+MY_2026,"IL_name; IL_SMILES; HL; ratios (12 rows F08-F13, F20-F25)",REPRODUCED
+SL_2025,aqueous_organic_ratio,REPRODUCED
+SL_2025,HL_SMILES; PEG_SMILES,REPRODUCED
+SL_2025,curation_note,REPRODUCED
+AR_2023,PEG_name; PEG_SMILES,REPRODUCED
+AR_2023,aqueous_organic_ratio,REPRODUCED
+AR_2025,"HL/CHL/PEG name,SMILES,molratio; IL_molratio; IL_to_nucleicacid_massratio; Aqueous_buffer; Dialysis_buffer; Mixing_method; aqueous_organic_ratio; Dose_ug_nucleicacid",PARTLY
+LZ_2025,Experiment_value; value_basis_caveat,REPRODUCED
+RG_2023,Experiment_value,REPRODUCED
+RG_2023,Experiment_value; value_normalization_unit,REPRODUCED
+RG_2023,IL_tail1_SMILES,REPRODUCED
+RG_2023,IL_tail1_SMILES,UNDECIDABLE
+AP_2025,Dialysis_buffer,REPRODUCED
+AP_2025,Model_target,REPRODUCED
+AP_2025,value_basis_caveat,REPRODUCED
+LL_2012,CHL_molratio,PARTLY
+LL_2012,Experiment_value,REPRODUCED
+SC_2026_2,Aqueous_buffer; Mixing_method; aqueous_organic_ratio,REPRODUCED
+SC_2026;SC_2026_2,HL_SMILES; PEG_SMILES,REPRODUCED
+YZ_2022,PEG_molratio,REPRODUCED
+YZ_2023,PEG_molratio,REPRODUCED
+YZ_2022;YZ_2023,IL_to_nucleicacid_chargeratio,REPRODUCED
+YZ_2024,PEG_molratio,REPRODUCED
+YZ_2024,Dialysis_buffer,REPRODUCED
+YZ_2024,IL_to_nucleicacid_massratio,REPRODUCED
+YZ_2025,Dialysis_buffer; aqueous_organic_ratio,REPRODUCED
+YZ_2025,PEG_name; PEG_SMILES,REPRODUCED
+YZ_2025,Experiment_value,REPRODUCED
+YZ_2025,Experiment_value,REPRODUCED
+YZ_2025,IL_SMILES (SSCPF1/3/5/7),PARTLY
+XH_2024,Dose_ug_nucleicacid,REPRODUCED
+XH_2024,IL_linker_SMILES; IL_tail1_SMILES,REPRODUCED
+XH_2024,aqueous_organic_ratio,REPRODUCED
+XH_2024,Dialysis_buffer,REPRODUCED
+XH_2024,value_basis_caveat,REPRODUCED
+XH_2024c,IL_SMILES (stereo),REPRODUCED
+XH_2024c,IL_SMILES (stereo),PARTLY
+XH_2024c,IL_SMILES (stereo),UNDECIDABLE
+XH_2024c,aqueous_organic_ratio,REPRODUCED
+XH_2024c,value_basis_caveat,REPRODUCED
+LX_2024b,Mixing_method,REPRODUCED
+LX_2024b,PEG_name; PEG_SMILES,REPRODUCED
+LX_2024b,aqueous_organic_ratio,REPRODUCED
+LX_2025,Mixing_method,REPRODUCED
+LX_2025,PEG_name; PEG_SMILES,REPRODUCED
+LX_2025,aqueous_organic_ratio,REPRODUCED
+LX_2024b,IL_to_nucleicacid_massratio,REPRODUCED
+LX_2025,IL_to_nucleicacid_massratio,REPRODUCED
+LM_2019,IL_tail1_SMILES,REPRODUCED

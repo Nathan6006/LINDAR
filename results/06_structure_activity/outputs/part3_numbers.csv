@@ -1,0 +1,360 @@
+section,item,quantity,value,support,note
+0 census,vitro,rows,"52,543",,
+0 census,vitro,experiments,70,,
+0 census,vitro,labs,27,,
+0 census,vitro,lipids,"20,743",,
+0 census,vivo,rows,"6,375",,
+0 census,vivo,experiments,50,,
+0 census,vivo,labs,25,,
+0 census,vivo,lipids,"2,178",,
+0 census,both,total rows,"58,918",,
+0 census,both,distinct lab values in the union of both CSVs,39,,
+0 census,vitro,"lab share of (block,lipid) cells, top 3 (g_common.lipid_blocks 'all')",Li B 40%; Anderson DG 20%; Siegwart DJ 11%,"18 labs, 24,009 cells",
+0 census,vivo,"lab share of (block,lipid) cells, top 3 (g_common.lipid_blocks 'all')",Mitchell MJ 64%; Anderson DG 11%; Chen Y 6%,"12 labs, 5,622 cells",
+"A1/A2 noise, ceiling, lab-split",C05,sd_diff_vitro,+0.810,,
+"A1/A2 noise, ceiling, lab-split",C05,sd_diff_vivo,+1.129,,
+"A1/A2 noise, ceiling, lab-split",C05,n_cells_vitro,821,,COUNT
+"A1/A2 noise, ceiling, lab-split",C05,n_labs_vitro,14,,COUNT
+"A1/A2 noise, ceiling, lab-split",L01,ceiling,+0.736,,
+"A1/A2 noise, ceiling, lab-split",L01,frac_chem_rf,+0.311,,
+"A1/A2 noise, ceiling, lab-split",L01,frac_chemrec_rf,+0.323,,
+"A1/A2 noise, ceiling, lab-split",L01,frac_tailC,+0.226,,
+"A1/A2 noise, ceiling, lab-split",L01,n_labs,18,,COUNT
+"A1/A2 noise, ceiling, lab-split",L01,n_blocks,55,,COUNT
+"A1/A2 noise, ceiling, lab-split",B05,vitro_raw,+0.761,,
+"A1/A2 noise, ceiling, lab-split",B05,vitro_adj,+0.219,,
+"A1/A2 noise, ceiling, lab-split",B05,vivo_raw,+0.011,,
+"A1/A2 noise, ceiling, lab-split",B05,vivo_adj,+0.000,,
+"A1/A2 noise, ceiling, lab-split",F01,chemrec_rf,+0.232,,
+"A1/A2 noise, ceiling, lab-split",F01,chem_rf,+0.222,,
+"A1/A2 noise, ceiling, lab-split",F01,tail_C,+0.174,,
+"A1/A2 noise, ceiling, lab-split",F01,labs_pos_rf,17,,COUNT
+"A1/A2 noise, ceiling, lab-split",F01,n_labs,18,,COUNT
+"A3 overlap, power",I01,median_nn,+0.648,,
+"A3 overlap, power",I01,frac_ge_0.7,+0.331,,
+"A3 overlap, power",I01,frac_ge_0.8,+0.115,,
+"A3 overlap, power",I01,n_lipids,"22,208",,COUNT
+"A3 overlap, power",I01,n_lipids_ge2labs_exact,178,,COUNT
+"A3 overlap, power",I02,tau_median_vitro,+0.315,,
+"A3 overlap, power",I02,tau_median_vivo,+0.533,,
+"A3 overlap, power",I02,n_contrasts_vitro,19,,COUNT
+"A3 overlap, power",I02,n_contrasts_vivo,13,,COUNT
+"A3 overlap, power",I02,sd_replicate_diff_vitro,+0.810,,
+"A3 overlap, power",I02,n_blocks_vitro,55,,COUNT
+"A3 overlap, power",D03,n_cells_HL,202,,COUNT
+"A3 overlap, power",D03,n_labs_HL,7,,COUNT
+"A3 overlap, power",D03,n_cells_PEG,17,,COUNT
+"A3 overlap, power",D03,n_labs_PEG,3,,COUNT
+A4 persistence,G04,dP_vitro_vitro,+0.390,,
+A4 persistence,G04,n_labs,4,,COUNT
+A5 vitro-vivo,E01,median,+0.134,,
+A5 vitro-vivo,E01,pairs,45,,COUNT
+A5 vitro-vivo,E01,publications,15,,COUNT
+A5 vitro-vivo,E01,pubs_positive,10,,COUNT
+A5 vitro-vivo,E01,labs,9,,COUNT
+A5 vitro-vivo,E01,re_rho,+0.194,,
+A5 vitro-vivo,E01,median_clean,+0.327,,
+A5 vitro-vivo,E01,share_largest_pub,+0.600,,
+A5 vitro-vivo,E05,n_shared_exact,713,,COUNT
+A5 vitro-vivo,E05,n_labs_with_both,13,,COUNT
+A5 vitro-vivo,E05,n_pubs_with_both,20,,COUNT
+A5 vitro-vivo,E05,n_vitro_lipids,"20,743",,COUNT
+A5 vitro-vivo,E05,n_vivo_lipids,"2,178",,COUNT
+B1 amine count,B01,rho,+0.184,,
+B1 amine count,B01,rho_adj_heavy,+0.104,,
+B1 amine count,B01,rho_audit,+0.185,,
+B1 amine count,B01,n_labs,13,,COUNT
+B1 amine count,B01,labs_pos,11,,COUNT
+B1 amine count,B01,labs_neg,2,,COUNT
+B2 morpholine,Q01,est,-0.367,,
+B2 morpholine,Q01,n_labs,8,,COUNT
+B2 morpholine,Q01,labs_neg,7,,COUNT
+B2 morpholine,Q01,n_sc,347,,COUNT
+B2 morpholine,C01,mu,-0.369,,
+B2 morpholine,C01,ci_lo,-0.483,,
+B2 morpholine,C01,ci_hi,-0.255,,
+B2 morpholine,C01,k_labs,8,,COUNT
+B2 morpholine,C01,labs_neg,8,,COUNT
+B2 morpholine,C01,mu_clean,-0.185,,
+B2 morpholine,C01,k_labs_clean,4,,COUNT
+B2 morpholine,C01,mu_vivo,-0.053,,
+B2 morpholine,O02,rb,-0.187,,
+B2 morpholine,O02,n_labs,9,,COUNT
+B2 morpholine,O02,rb_neg,+9.000,,
+B2 morpholine,N02,est,-0.061,,
+B2 morpholine,N02,K,9,,COUNT
+B3 size floor,B02,rho,+0.194,,
+B3 size floor,B02,rho_adj_heavy,+0.053,,
+B3 size floor,B02,rho_adj_ntails,+0.029,,
+B3 size floor,B02,n_labs,18,,COUNT
+B3 size floor,B03,rho,+0.172,,
+B3 size floor,B03,rho_adj_heavy,+0.011,,
+B3 size floor,B03,n_labs,18,,COUNT
+B3 size floor,G01,lor,+1.272,,
+B3 size floor,G01,k,15,,COUNT
+B3 size floor,G01,pos,14,,COUNT
+B3 size floor,G01,neg,1,,COUNT
+B3 size floor,G02,lor,+1.443,,
+B3 size floor,G02,k,15,,COUNT
+B3 size floor,G02,pos,15,,COUNT
+B3 size floor,G02,neg,0,,COUNT
+B3 size floor,G03,lor,+1.277,,
+B3 size floor,G03,k,11,,COUNT
+B3 size floor,G03,pos,11,,COUNT
+B3 size floor,F03,lift_adj,+1.102,,
+B3 size floor,F03,labs_gt1_adj,16,,COUNT
+B3 size floor,F03,thr,+9.154,,
+B3 size floor,F05,lift,+0.455,,
+B3 size floor,F05,lift_adj,+0.703,,
+B3 size floor,C03,mu,-0.009,,
+B3 size floor,C03,k_labs,14,,COUNT
+B4 3-4 tails,R01,rho_3v2,+0.104,,
+B4 3-4 tails,R01,K,12,,COUNT
+B4 3-4 tails,R01,pos,9,,COUNT
+B4 3-4 tails,R01,rho_4v2,+0.136,,
+B4 3-4 tails,N01,est,+0.217,,
+B4 3-4 tails,N01,K,12,,COUNT
+B4 3-4 tails,F04,lift_adj,+1.119,,
+B4 3-4 tails,F04,labs_gt1_adj,9,,COUNT
+B4 3-4 tails,F04,labs_ev,13,,COUNT
+B5 N-methyl,F02,lift_adj,+1.205,,
+B5 N-methyl,F02,labs_gt1_adj,14,,COUNT
+B5 N-methyl,F02,labs_ev,17,,COUNT
+B5 N-methyl,F02,lift_raw,+1.184,,
+"B6 basicity, aromatics",H01,mu,+0.060,,
+"B6 basicity, aromatics",H01,k,17,,COUNT
+"B6 basicity, aromatics",H01,pos,14,,COUNT
+"B6 basicity, aromatics",H01,neg,3,,COUNT
+"B6 basicity, aromatics",H01,mu_clean,+0.063,,
+"B6 basicity, aromatics",H02,dz,-0.305,,
+"B6 basicity, aromatics",H02,k_dz,11,,COUNT
+"B6 basicity, aromatics",O01,rb,-0.242,,
+"B6 basicity, aromatics",O01,n_labs,8,,COUNT
+"B6 basicity, aromatics",O01,rb_neg,+8.000,,
+"B6 basicity, aromatics",O01,rb_pos,+0.000,,
+"B6 basicity, aromatics",O01,rb_q,+0.000,,
+"B6 basicity, aromatics",P01,beta,+0.101,,
+"B6 basicity, aromatics",P01,lo,+0.040,,
+"B6 basicity, aromatics",P01,hi,+0.162,,
+"B6 basicity, aromatics",P01,n_labs,18,,COUNT
+B7 PEG,D01,mu,-0.130,,
+B7 PEG,D01,n_labs,8,,COUNT
+B7 PEG,D01,labs_neg,6,,COUNT
+B7 PEG,D01,ci_lo,-0.254,,
+B7 PEG,D01,ci_hi,-0.005,,
+C1 DOPE/DSPC,D02,pooled,-0.504,,
+C1 DOPE/DSPC,D02,n_lipids_pooled,706,,COUNT
+C1 DOPE/DSPC,D02,within,+0.169,,
+C1 DOPE/DSPC,D02,n_labs_within,5,,COUNT
+C1 DOPE/DSPC,D02,within_clean,-0.059,,
+C2 amide->ester,C02,mu,-0.627,,
+C2 amide->ester,C02,k_labs,5,,COUNT
+C2 amide->ester,C02,mu_vivo,+0.287,,
+C3 polyamine,N03,est,+0.118,,
+C3 polyamine,N03,K,14,,COUNT
+C4 liver tail carbon,E02,rho_vivo_liver,+0.266,,
+C4 liver tail carbon,E02,labs_vivo,7,,COUNT
+C4 liver tail carbon,E02,labs_pos_vivo,6,,COUNT
+C4 liver tail carbon,E02,rho_vivo_liver_adj,+0.196,,
+C4 liver tail carbon,E02,rho_vitro,+0.194,,
+C5 spleen/liver head size,M02,rho_RE,+0.326,,
+C5 spleen/liver head size,M02,n_labs,5,,COUNT
+C5 spleen/liver head size,M02,pos,4,,COUNT
+C5 spleen/liver head size,M02,q_t,+0.430,,
+C5 spleen/liver head size,E04,rho,+0.326,,
+C5 spleen/liver head size,E04,n_labs,5,,COUNT
+C5 spleen/liver head size,E04,labs_pos,4,,COUNT
+C5 spleen/liver head size,E04,rho_size,+0.157,,
+C9 ApoE-KO,E06,hepatocyte_diff,-0.349,,
+C9 ApoE-KO,E06,rho_B6_vs_KO_max,+0.821,,
+other,B04,tail_C,+0.180,,
+other,B04,tail_C_adj,+0.108,,
+other,B04,LogP,+0.194,,
+other,B04,LogP_audit,+0.122,,
+other,B04,arms6,+0.168,,
+other,B04,n_labs,15,,COUNT
+other,C04,mu_pc,-0.055,,
+other,C04,k_labs,11,,COUNT
+other,C04,mu_clean,-0.056,,
+other,E03,rho_vivo,+0.210,,
+other,E03,labs_vivo,7,,COUNT
+other,E03,rho_vivo_adj,+0.098,,
+other,J01,rho_0.025_0.15_HeLa,+0.949,,
+other,J01,rho_0.15_0.25_HeLa,+0.991,,
+other,J01,coarsening_slope_AA2008,+0.707,,
+other,L02,ratio_hit10_template,+1.476,,
+other,L02,ratio_hit10_fixedG,+1.708,,
+other,L02,ratio_hit10_greedy,+1.498,,
+other,L02,ratio_hit10_diverse,+0.750,,
+other,L02,n_labs,16,,COUNT
+other,L03,p_top10_two_stage,+0.971,,
+other,L03,p_top10_one_shot_r1,+0.867,,
+other,M01,pc1_B6,+0.755,,
+other,M01,pc1_KO,+0.919,,
+other,R02,est_all,-0.036,,
+other,R02,K,12,,COUNT
+other,R02,labs_pos,5,,COUNT
+other,R02,labs_neg,7,,COUNT
+1c size itself,"Heavy.Atoms ('heavy' in the atlas): within-block rho, all labs [95% HKSJ CI]",rho,"+0.182 [+0.112,+0.252]","18 labs, 16+/2-",I2 0.96; LOLO range +0.156..+0.200; size adjustment not applicable (blank)
+1c size itself,Heavy.Atoms ('heavy' in the atlas): audit-clean cohort,rho (p),+0.174 (p=4.9e-05),9 labs,"atlas stores rho and p for cohorts, not the CI"
+1c size itself,Heavy.Atoms ('heavy' in the atlas): caveat-dropped cohort,rho (p),+0.194 (p=1.3e-06),9 labs,"atlas stores rho and p for cohorts, not the CI"
+1c size itself,"mass (ExactMolWt, the atlas's mass descriptor; the average Molecular.Weight is not an atlas feature): within-block rho, all labs [95% HKSJ CI]",rho,"+0.187 [+0.117,+0.254]","18 labs, 16+/2-",I2 0.95; LOLO range +0.161..+0.204; size adjustment not applicable (blank)
+1c size itself,"mass (ExactMolWt, the atlas's mass descriptor; the average Molecular.Weight is not an atlas feature): audit-clean cohort",rho (p),+0.181 (p=6.4e-07),9 labs,"atlas stores rho and p for cohorts, not the CI"
+1c size itself,"mass (ExactMolWt, the atlas's mass descriptor; the average Molecular.Weight is not an atlas feature): caveat-dropped cohort",rho (p),+0.196 (p=1.2e-07),9 labs,"atlas stores rho and p for cohorts, not the CI"
+1c B05 lab-split (b_common.lab_split; b01_labsplit_overall.csv),"vitro raw: of discovery hits, share validated / share sign kept",frac_validated / frac_sign_keep,0.761 / 0.938,"22693 hits, family 49",1000 random half/half lab splits; hit = BH q<0.05 over the atlas features in the discovery half; validated = same sign and held-out RE p<0.05; variant adj_heavy = atlas features size-adjusted for Heavy.Atoms
+1c B05 lab-split (b_common.lab_split; b01_labsplit_overall.csv),"vitro adj_heavy: of discovery hits, share validated / share sign kept",frac_validated / frac_sign_keep,0.219 / 0.809,"6875 hits, family 48",1000 random half/half lab splits; hit = BH q<0.05 over the atlas features in the discovery half; validated = same sign and held-out RE p<0.05; variant adj_heavy = atlas features size-adjusted for Heavy.Atoms
+1c B05 lab-split (b_common.lab_split; b01_labsplit_overall.csv),"vivo raw: of discovery hits, share validated / share sign kept",frac_validated / frac_sign_keep,0.011 / 0.739,"2646 hits, family 40",1000 random half/half lab splits; hit = BH q<0.05 over the atlas features in the discovery half; validated = same sign and held-out RE p<0.05; variant adj_heavy = atlas features size-adjusted for Heavy.Atoms
+1c B05 lab-split (b_common.lab_split; b01_labsplit_overall.csv),"vivo adj_heavy: of discovery hits, share validated / share sign kept",frac_validated / frac_sign_keep,0.000 / 0.402,"1240 hits, family 39",1000 random half/half lab splits; hit = BH q<0.05 over the atlas features in the discovery half; validated = same sign and held-out RE p<0.05; variant adj_heavy = atlas features size-adjusted for Heavy.Atoms
+1c scorecard lab-split (n02_labsplit_and_placebos.py; n02_labsplit_summary.csv),"vitro raw: of discovery hits, share sign kept / share replicated (p<0.05, same sign)",frac_hits_sign_kept / frac_hits_replicated_p05,0.907 / 0.172,"23 labs, 38 rules",500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction)
+1c scorecard lab-split (n02_labsplit_and_placebos.py; n02_labsplit_summary.csv),"vitro A1: of discovery hits, share sign kept / share replicated (p<0.05, same sign)",frac_hits_sign_kept / frac_hits_replicated_p05,0.724 / 0.006,"25 labs, 36 rules",500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction)
+1c scorecard lab-split (n02_labsplit_and_placebos.py; n02_labsplit_summary.csv),"vivo raw: of discovery hits, share sign kept / share replicated (p<0.05, same sign)",frac_hits_sign_kept / frac_hits_replicated_p05,0.600 / 0.000,"18 labs, 36 rules",500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction)
+1c scorecard lab-split (n02_labsplit_and_placebos.py; n02_labsplit_summary.csv),"vivo A1: of discovery hits, share sign kept / share replicated (p<0.05, same sign)",frac_hits_sign_kept / frac_hits_replicated_p05,0.447 / 0.000,"16 labs, 32 rules",500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction)
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade CONFIRMED,rules,4,of 42,"CONFIRMED = raw SUPPORTED, size-adjusted (A1) SUPPORTED or WEAK, and audit-clean cohort same sign (n04_build_report.py)"
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade SUPPORTED_NOADJ,rules,2,of 42,
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade RAW_ONLY,rules,5,of 42,
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade WEAK,rules,5,of 42,
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade WEAK_OPPOSITE,rules,1,of 42,
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade UNSUPPORTED,rules,16,of 42,
+"1c scorecard grade counts (n04_scorecard.csv, literature rules only; controls C1/P1-P3 excluded; 42 rows = 41 rules with N39 scored as N39a and N39b)",grade UNTESTABLE,rules,9,of 42,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)","direct morpholine minus piperidine, mean of lab means (same scaffold, same block)",dz (z units),-0.424,"4 labs, 1+/3-, 3 head pairs",pKa table inputs/h5_basicity_columns.csv.gz is precomputed and not extended to new structures
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)",mean consensus dpK of those pairs,dpK,-0.62,,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)","slope of dz on dpK, non-morpholine classes excluding aromatic/aniline changes (through the origin)",z per pK unit,0.193,15573 classes,all non-morpholine classes: 0.234
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)",predicted morpholine-minus-piperidine dz = slope (excl. aromatic) x mean dpK,dz,-0.119,,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)","R2 class-level dz~dpK, non-morpholine classes",R2,0.161,25252 classes,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)","R2 same, excluding aromatic/aniline changes",R2,0.023,15573 classes,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)",R2 non-morpholine classes with >=5 pairs,R2,0.168,,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)","R2 same, excluding aromatic changes",R2,0.025,,
+"1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)","R2 head-pair means over labs, >=2 labs",R2,0.066,318 classes,
+B1 amine count,atlas n_basic_N,within-block rho [CI],"+0.184 [+0.113,+0.253]","13 labs, 11+/2-",I2 0.94
+B1 amine count,atlas n_basic_N,"size-adjusted (heavy atoms) rho, p, labs",+0.104 p=0.021,13 labs,
+B1 amine count,atlas n_basic_N,"audit-clean rho, p, labs",+0.185 p=7.01e-06,8 labs,
+B1 amine count,atlas n_basic_N,"caveat-dropped rho, p, labs",+0.335 p=1.6e-07,9 labs,
+B1 amine count,atlas n_basic_N,leave-one-lab-out range,+0.171..+0.228,,atlas status REPLICATES
+B3 size floor,atlas tail_total_C,within-block rho [CI],"+0.194 [+0.120,+0.266]","18 labs, 16+/2-",I2 0.96
+B3 size floor,atlas tail_total_C,"size-adjusted (heavy atoms) rho, p, labs",+0.053 p=0.067,18 labs,
+B3 size floor,atlas tail_total_C,"audit-clean rho, p, labs",+0.148 p=0.00423,9 labs,
+B3 size floor,atlas tail_total_C,"caveat-dropped rho, p, labs",+0.172 p=0.000227,9 labs,
+B3 size floor,atlas tail_total_C,leave-one-lab-out range,+0.171..+0.214,,atlas status REPLICATES
+B3 size floor,atlas LogP,within-block rho [CI],"+0.172 [+0.096,+0.246]","18 labs, 14+/4-",I2 0.96
+B3 size floor,atlas LogP,"size-adjusted (heavy atoms) rho, p, labs",+0.011 p=0.703,18 labs,
+B3 size floor,atlas LogP,"audit-clean rho, p, labs",+0.132 p=0.0174,9 labs,
+B3 size floor,atlas LogP,"caveat-dropped rho, p, labs",+0.158 p=0.00194,9 labs,
+B3 size floor,atlas LogP,leave-one-lab-out range,+0.151..+0.185,,atlas status REPLICATES
+B3 size floor,atlas Rotatable.Bonds,within-block rho [CI],"+0.203 [+0.137,+0.267]","18 labs, 15+/3-",I2 0.95
+B3 size floor,atlas Rotatable.Bonds,"size-adjusted (heavy atoms) rho, p, labs",+0.103 p=0.000,18 labs,
+B3 size floor,atlas Rotatable.Bonds,"audit-clean rho, p, labs",+0.182 p=2.88e-09,9 labs,
+B3 size floor,atlas Rotatable.Bonds,"caveat-dropped rho, p, labs",+0.205 p=4.65e-10,9 labs,
+B3 size floor,atlas Rotatable.Bonds,leave-one-lab-out range,+0.180..+0.224,,atlas status REPLICATES
+B3 size floor,atlas n_tail_arms6,within-block rho [CI],"+0.163 [+0.079,+0.245]","15 labs, 11+/4-",I2 0.97
+B3 size floor,atlas n_tail_arms6,"size-adjusted (heavy atoms) rho, p, labs",+0.050 p=0.230,15 labs,
+B3 size floor,atlas n_tail_arms6,"audit-clean rho, p, labs",+0.129 p=0.0567,8 labs,
+B3 size floor,atlas n_tail_arms6,"caveat-dropped rho, p, labs",+0.129 p=0.0267,9 labs,
+B3 size floor,atlas n_tail_arms6,leave-one-lab-out range,+0.126..+0.183,,atlas status HETEROGENEOUS
+B3 size floor,atlas n_ester,within-block rho [CI],"+0.128 [+0.040,+0.213]","14 labs, 9+/5-",I2 0.95
+B3 size floor,atlas n_ester,"size-adjusted (heavy atoms) rho, p, labs",+0.015 p=0.638,14 labs,
+B3 size floor,atlas n_ester,"audit-clean rho, p, labs",+0.122 p=0.0481,8 labs,
+B3 size floor,atlas n_ester,"caveat-dropped rho, p, labs",+0.153 p=0.0117,9 labs,
+B3 size floor,atlas n_ester,leave-one-lab-out range,+0.086..+0.154,,atlas status HETEROGENEOUS
+B3 size floor,atlas Topological.Polar.Surface.Area,within-block rho [CI],"+0.117 [+0.042,+0.190]","17 labs, 11+/6-",I2 0.96
+B3 size floor,atlas Topological.Polar.Surface.Area,"size-adjusted (heavy atoms) rho, p, labs",+0.012 p=0.682,17 labs,
+B3 size floor,atlas Topological.Polar.Surface.Area,"audit-clean rho, p, labs",+0.155 p=0.000771,9 labs,
+B3 size floor,atlas Topological.Polar.Surface.Area,"caveat-dropped rho, p, labs",+0.195 p=0.00124,9 labs,
+B3 size floor,atlas Topological.Polar.Surface.Area,leave-one-lab-out range,+0.085..+0.135,,atlas status HETEROGENEOUS
+B2 morpholine,swap NMe2->morpholine [all],est z [HK CI],"-0.367 [-0.639,-0.096]","8 labs, 1+/7-, 347 scaffolds, 14 exps",I2 0.75; LOO -0.47..-0.32
+B2 morpholine,swap NMe2->morpholine [clean],est z [HK CI],"-0.311 [-1.231,+0.609]","4 labs, 1+/3-, 75 scaffolds, 5 exps",I2 0.82; LOO -0.55..-0.10
+B2 morpholine,swap NMe2->morpholine [nocaveat],est z [HK CI],"-0.664 [-0.940,-0.388]","4 labs, 0+/4-, 139 scaffolds, 5 exps",I2 0.00; LOO -0.69..-0.61
+B2 morpholine,swap NMe2->morpholine [chem],est z [HK CI],"-0.404 [-0.730,-0.078]","8 labs, 1+/7-, 287 scaffolds, 13 exps",I2 0.81; LOO -0.49..-0.32
+B4 3-4 tails,"3v2 [all, E0_raw]",rho [CI],"+0.189 [+0.101,+0.274]","12 labs, 12+/0-",LOLO +0.170..+0.209
+B4 3-4 tails,"4v2 [all, E0_raw]",rho [CI],"+0.262 [+0.052,+0.451]","10 labs, 8+/2-",LOLO +0.185..+0.288
+B4 3-4 tails,"3v2 [all, E1_size]",rho [CI],"+0.104 [+0.011,+0.196]","12 labs, 9+/3-",LOLO +0.082..+0.124
+B4 3-4 tails,"4v2 [all, E1_size]",rho [CI],"+0.136 [+0.015,+0.253]","10 labs, 8+/2-",LOLO +0.102..+0.155
+B4 3-4 tails,"3v2 [all, E5_cl60FE_size]",rho [CI],"+0.106 [+0.003,+0.206]","10 labs, 9+/1-",LOLO +0.071..+0.142
+B4 3-4 tails,"4v2 [all, E5_cl60FE_size]",rho [CI],"+0.252 [-0.077,+0.533]","5 labs, 5+/0-",LOLO +0.147..+0.298
+B4 3-4 tails,"3v2 [clean, E1_size]",rho [CI],"+0.071 [-0.128,+0.265]","7 labs, 5+/2-",LOLO +0.025..+0.115
+B4 3-4 tails,"4v2 [clean, E1_size]",rho [CI],"+0.129 [-0.030,+0.281]","7 labs, 6+/1-",LOLO +0.088..+0.158
+B4 3-4 tails,"3v2 [nocav, E1_size]",rho [CI],"-0.039 [-0.467,+0.404]","6 labs, 4+/2-",LOLO -0.130..+0.108
+B4 3-4 tails,"4v2 [nocav, E1_size]",rho [CI],"+0.086 [-0.160,+0.323]","6 labs, 3+/3-",LOLO +0.011..+0.129
+B4 3-4 tails,"F04 rule n_tails>=3 (scored directly by f04_ntails3_gapfill.py, validated on the on-grid n_tails>=4 row)",size-adjusted lift [bootstrap CI],"1.119 [0.997,1.291]","13 labs evaluable, 9>1/2<1",raw lift 1.360; sign-test p 0.065
+B3 size floor,G03 Rotatable.Bonds >= 22 (scored directly by g03_rb22_gapfill.py; on-grid rows reproduce),top-10% log OR,+1.277,"11 labs, 11+/0-",rule grid quantile is 21 on this corpus
+B3 size floor,G rule hydrophobic_C_nohet >= t (t 25.0),top-10% log OR,+1.272,"15 labs, 14+/1-",
+B3 size floor,G rule LogP >= t (t 9.49),top-10% log OR,+1.443,"15 labs, 15+/0-",
+B4 3-4 tails,scorecard N06: 3-4 tails beat 2,vitro est [CI] / verdict,"+0.217 [+0.066,+0.358] SUPPORTED",K=12,"size-adj +0.097 [+0.008,+0.184] WEAK; grade CONFIRMED"
+C3 polyamine,scorecard N17: Polyamine heads (>=2 basic N) beat mono-amine,vitro est [CI] / verdict,"+0.118 [+0.018,+0.215] SUPPORTED",K=14,"size-adj +0.068 [-0.013,+0.147] WEAK; grade CONFIRMED"
+C3 polyamine,scorecard N18: Piperazine heads help,vitro est [CI] / verdict,"+0.074 [+0.011,+0.136] SUPPORTED",K=14,"size-adj +0.060 [+0.002,+0.118] WEAK; grade CONFIRMED"
+B2 morpholine,scorecard N20: Morpholine heads are worse (low pKa),vitro est [CI] / verdict,"-0.061 [-0.109,-0.012] SUPPORTED",K=9,"size-adj -0.056 [-0.109,-0.003] WEAK; grade CONFIRMED"
+B4 3-4 tails,within-series N06 Butina 60,rho [CI] / verdict,"+0.127 [+0.031,+0.220] WEAK","K=11, 10+/1-",
+B4 3-4 tails,within-series N06 Butina 70,rho [CI] / verdict,"+0.091 [-0.024,+0.203] UNSUPPORTED","K=9, 6+/3-",
+C3 polyamine,within-series N17 Butina 60,rho [CI] / verdict,"+0.092 [+0.018,+0.164] WEAK","K=14, 11+/3-",
+C3 polyamine,within-series N17 Butina 70,rho [CI] / verdict,"+0.071 [-0.016,+0.157] WEAK","K=14, 11+/3-",
+C3 polyamine,within-series N18 Butina 60,rho [CI] / verdict,"+0.067 [+0.024,+0.111] WEAK","K=14, 11+/3-",
+C3 polyamine,within-series N18 Butina 70,rho [CI] / verdict,"+0.082 [+0.028,+0.135] WEAK","K=14, 12+/2-",
+B2 morpholine,within-series N20 Butina 60,rho [CI] / verdict,"-0.022 [-0.052,+0.007] WEAK","K=9, 2+/7-",
+B2 morpholine,within-series N20 Butina 70,rho [CI] / verdict,"+0.017 [-0.027,+0.061] UNSUPPORTED","K=9, 6+/3-",
+B1 amine count,"within-series n_basic_N [vitro, butina60] (b05)",rho [CI],"+0.102 [+0.039,+0.164]","15 labs, 10+/5-",q 0.015; I2 0.93
+B1 amine count,fraction of the like-for-like total kept within series [butina60],within / total_sub rho,0.64,,
+B1 amine count,"within-series n_basic_N [vitro, butina70] (b05)",rho [CI],"+0.116 [+0.057,+0.174]","15 labs, 12+/3-",q 0.002; I2 0.90
+B1 amine count,fraction of the like-for-like total kept within series [butina70],within / total_sub rho,0.73,,
+B1 amine count,"within-series n_basic_N [vivo, butina60] (b05)",rho [CI],"-0.033 [-0.181,+0.116]","9 labs, 5+/4-",q 0.800; I2 0.87
+B1 amine count,"within-series n_basic_N [vivo, butina70] (b05)",rho [CI],"-0.087 [-0.205,+0.033]","9 labs, 2+/7-",q 0.429; I2 0.81
+A2 bar (ROBUST) on the live numbers,B1 amine count,i  >=8 labs,PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,i  >=70% labs same sign,PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,i  CI excludes 0,PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,"ii size-adjusted same sign, p<0.05",PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,iv audit-clean same sign,PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,iv caveat-dropped same sign,PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,v  LOLO range same sign,PASS,,
+A2 bar (ROBUST) on the live numbers,B1 amine count,iii within-series CI excludes 0 (butina60),PASS,,b05all_within_between_family.py
+A2 bar (ROBUST) on the live numbers,B1 amine count,iii within-series CI excludes 0 (butina70),PASS,,b05all_within_between_family.py
+A2 bar (ROBUST) on the live numbers,B1 amine count,vi independent verifier,NOT RE-RUN,,"a manual verification, not part of this code"
+A2 bar (ROBUST) on the live numbers,atlas status_final labels,features in atlas,62,features in atlas,REPLICATES 15; SUGGESTIVE 7
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",ExactMolWt,REPLICATES,,"size-adj +0.075 p=0.006; surv_audit True, surv_caveat True; 16+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",Fraction.sp3.Carbons,SUGGESTIVE,,"size-adj +0.081 p=0.001; surv_audit False, surv_caveat False; 14+/4-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",Hydrogen.Bond.Acceptors,REPLICATES,,"size-adj +0.030 p=0.297; surv_audit True, surv_caveat True; 12+/4-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",LogP,REPLICATES,,"size-adj +0.011 p=0.703; surv_audit True, surv_caveat True; 14+/4-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",Molar.Refractivity,REPLICATES,,"size-adj +0.073 p=0.000; surv_audit True, surv_caveat True; 16+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",Nitrogen.Count,REPLICATES,,"size-adj +0.088 p=0.021; surv_audit True, surv_caveat True; 12+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",Num_carbon_in_tail,SUGGESTIVE,,"size-adj +0.030 p=0.096; surv_audit False, surv_caveat False; 14+/4-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",Rotatable.Bonds,REPLICATES,,"size-adj +0.103 p=0.000; surv_audit True, surv_caveat True; 15+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",heavy,REPLICATES,,"size-adj +nan p=nan; surv_audit True, surv_caveat True; 16+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",hydrophobic_C_nohet,REPLICATES,,"size-adj +0.028 p=0.296; surv_audit True, surv_caveat True; 15+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",n_aromatic_N,SUGGESTIVE,,"size-adj -0.081 p=0.048; surv_audit False, surv_caveat True; 1+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",n_basic_N,REPLICATES,,"size-adj +0.104 p=0.021; surv_audit True, surv_caveat True; 11+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",n_tails,REPLICATES,,"size-adj +0.112 p=0.001; surv_audit True, surv_caveat True; 10+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",n_tertiary_amine,REPLICATES,,"size-adj +0.138 p=0.001; surv_audit True, surv_caveat True; 10+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",n_thioether,SUGGESTIVE,,"size-adj -0.031 p=0.621; surv_audit True, surv_caveat True; 5+/0-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",num_protonatable_nitrogens,REPLICATES,,"size-adj +0.105 p=0.006; surv_audit True, surv_caveat True; 11+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",sp3.Carbons,REPLICATES,,"size-adj +0.088 p=0.000; surv_audit True, surv_caveat True; 15+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",spacer_total_C,REPLICATES,,"size-adj +0.060 p=0.021; surv_audit True, surv_caveat True; 15+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",tail_C_frac,SUGGESTIVE,,"size-adj +0.054 p=0.034; surv_audit False, surv_caveat False; 16+/2-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",tail_max_len,SUGGESTIVE,,"size-adj +0.034 p=0.079; surv_audit True, surv_caveat False; 15+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",tail_mean_len,SUGGESTIVE,,"size-adj +0.020 p=0.268; surv_audit False, surv_caveat False; 15+/3-"
+A2 bar (ROBUST) on the live numbers,"atlas label (atlas quantity, not a report grade)",tail_total_C,REPLICATES,,"size-adj +0.053 p=0.067; surv_audit True, surv_caveat True; 16+/2-"
+A2 bar (ROBUST) on the live numbers,B4 3-vs-2 size-adjusted (r04d E1_size),iv clean: CI excludes 0,FAIL,"K=7, 5+/2-","+0.071 [-0.128,+0.265]"
+A2 bar (ROBUST) on the live numbers,B4 3-vs-2 size-adjusted (r04d E1_size),iv nocav: CI excludes 0,FAIL,"K=6, 4+/2-","-0.039 [-0.467,+0.404]"
+B2 morpholine,"stream U within-series n_morpholine [headcore, adj=none, beta]",est [CI],"-0.278 [-0.518,-0.038]","7 labs, 1+/6-, 425 series",q 0.326; I2 0.69
+B2 morpholine,"stream U within-series n_morpholine [bu60, adj=none, rho]",est [CI],"-0.059 [-0.106,-0.011]","9 labs, 1+/8-, 95 series",q 0.227; I2 0.50
+B2 morpholine,"stream U within-series n_morpholine [bu60, adj=size, rho]",est [CI],"-0.075 [-0.140,-0.009]","9 labs, 1+/8-, 95 series",q 0.368; I2 0.66
+B1 amine count,"stream U within-series n_basic_N [bu60, adj=none, rho]",est [CI],"+0.106 [+0.032,+0.179]","15 labs, 10+/5-, 392 series",q 0.143; I2 0.94
+B1 amine count,"stream U within-series n_basic_N [bu60, adj=size, rho]",est [CI],"+0.098 [+0.014,+0.180]","15 labs, 9+/6-, 392 series",q 0.347; I2 0.95
+B1 amine count,"stream U within-series n_basic_N [bu60, adj=none, beta]",est [CI],"+0.101 [+0.010,+0.192]","15 labs, 11+/4-, 392 series",q 0.458; I2 0.93
+B1 amine count,"stream U within-series n_basic_N [bu70, adj=none, rho]",est [CI],"+0.121 [+0.036,+0.205]","15 labs, 12+/3-, 633 series",q 0.171; I2 0.90
+B2 morpholine,per-lab swap estimate: Anderson DG,est z,-0.529,"56 scaffolds, 4 exps",
+B2 morpholine,per-lab swap estimate: Koo H,est z,-0.081,"8 scaffolds, 1 exps",
+B2 morpholine,per-lab swap estimate: Levkin PA,est z,-0.708,"16 scaffolds, 1 exps",
+B2 morpholine,per-lab swap estimate: Li B,est z,-0.538,"178 scaffolds, 4 exps",
+B2 morpholine,per-lab swap estimate: Liu S,est z,-0.641,"7 scaffolds, 1 exps",
+B2 morpholine,per-lab swap estimate: Mitchell MJ,est z,-0.517,"15 scaffolds, 1 exps",
+B2 morpholine,per-lab swap estimate: Siegwart DJ,est z,-0.197,"36 scaffolds, 1 exps",
+B2 morpholine,per-lab swap estimate: Zha GF,est z,+0.014,"31 scaffolds, 1 exps",
+B2 morpholine,all cohort without lab Anderson DG,"est z [HK CI], I2","-0.343 [-0.664,-0.022] I2 0.77",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Koo H,"est z [HK CI], I2","-0.401 [-0.702,-0.099] I2 0.77",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Levkin PA,"est z [HK CI], I2","-0.334 [-0.631,-0.036] I2 0.77",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Li B,"est z [HK CI], I2","-0.323 [-0.620,-0.026] I2 0.61",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Liu S,"est z [HK CI], I2","-0.349 [-0.645,-0.053] I2 0.78",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Mitchell MJ,"est z [HK CI], I2","-0.351 [-0.659,-0.044] I2 0.78",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Siegwart DJ,"est z [HK CI], I2","-0.397 [-0.715,-0.079] I2 0.77",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,all cohort without lab Zha GF,"est z [HK CI], I2","-0.472 [-0.637,-0.307] I2 0.13",7 labs,"with all 8 labs: -0.367 [-0.639,-0.096] I2 0.75 (reproduces q04)"
+B2 morpholine,labs in cohort all,lab list,Anderson DG;Koo H;Levkin PA;Li B;Liu S;Mitchell MJ;Siegwart DJ;Zha GF,,
+B2 morpholine,labs in cohort chem,lab list,Anderson DG;Koo H;Levkin PA;Li B;Liu S;Mitchell MJ;Siegwart DJ;Zha GF,,
+B2 morpholine,labs in cohort nocaveat,lab list,Anderson DG;Li B;Liu S;Mitchell MJ,,
+B2 morpholine,labs in cohort clean,lab list,Anderson DG;Li B;Liu S;Siegwart DJ,,

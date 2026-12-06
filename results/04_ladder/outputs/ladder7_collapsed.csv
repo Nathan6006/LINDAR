@@ -1,0 +1,5 @@
+arm,rung,seed,fold,event
+pub_lion_scr,EXP7,7,0,first fit constant; refit with init seed 1007
+pub_lion_scr,EXP7,7,2,first fit constant; refit with init seed 1007
+pub_lion_scr,EXP7,7,0,"scrambled control: constant scores accepted (null model, ties = chance)"
+pub_lion_scr,EXP7,7,2,"scrambled control: constant scores accepted (null model, ties = chance)"

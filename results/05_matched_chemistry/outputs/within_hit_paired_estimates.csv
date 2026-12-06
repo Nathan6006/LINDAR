@@ -1,0 +1,13 @@
+target,subset,metric,rung_minus_random,lo,hi,excludes_zero,n_hits,n_experiments,note,arm,seed,n_draws,weighting
+EXP7,all hits,hit percentile,-0.15052887411790064,-0.18706558091014883,-0.11427778560003267,1,6197,69,,mse,7,1000,experiment-equal x lab bootstrap
+EXP7,hits with identical fingerprint in training under both splits,hit percentile,-0.09841965019776931,-0.16368851437759094,0.0006885401521668435,0,1704,29,,mse,7,1000,experiment-equal x lab bootstrap
+EXP7,hits with identical fingerprint under RAND7 only (not under the rung),hit percentile,-0.23020997388978015,-0.33836163847363604,-0.13135334411810787,1,2284,33,"context, not the identical-fingerprint subpopulation",mse,7,1000,experiment-equal x lab bootstrap
+EXP7,hits without an identical fingerprint under either split,hit percentile,-0.12937779339773467,-0.16092665714372953,-0.09483570951271372,1,2155,47,"context, not the identical-fingerprint subpopulation",mse,7,1000,experiment-equal x lab bootstrap
+LAB7,all hits,hit percentile,-0.15192487399401966,-0.1997123752201101,-0.09776711356112522,1,6197,69,,mse,7,1000,experiment-equal x lab bootstrap
+LAB7,hits with identical fingerprint in training under both splits,hit percentile,-0.11986838398449437,-0.20508758512176894,0.026925025902396853,0,1525,20,,mse,7,1000,experiment-equal x lab bootstrap
+LAB7,hits with identical fingerprint under RAND7 only (not under the rung),hit percentile,-0.16303478219689566,-0.28982513365282775,-0.05188642218861298,1,2463,39,"context, not the identical-fingerprint subpopulation",mse,7,1000,experiment-equal x lab bootstrap
+LAB7,hits without an identical fingerprint under either split,hit percentile,-0.15790945885596244,-0.20969562545953016,-0.10509909226247631,1,2192,47,"context, not the identical-fingerprint subpopulation",mse,7,1000,experiment-equal x lab bootstrap
+EXP7,all rows,rho (row-subset version),-0.28715664232548305,-0.3561552451628383,-0.22428322447807558,1,52257,69,n_hits column = rows,mse,7,1000,experiment-equal x lab bootstrap
+EXP7,rows with identical fingerprint in training under both splits,rho (row-subset version),-0.18833406348580006,-0.2679667034693419,-0.12252605919077734,1,14275,23,n_hits column = rows,mse,7,1000,experiment-equal x lab bootstrap
+LAB7,all rows,rho (row-subset version),-0.29115625988217353,-0.3681642027014183,-0.19798955856211206,1,52257,69,n_hits column = rows,mse,7,1000,experiment-equal x lab bootstrap
+LAB7,rows with identical fingerprint in training under both splits,rho (row-subset version),-0.16706659319104167,-0.29727702675426876,0.03673694949250089,0,13589,16,n_hits column = rows,mse,7,1000,experiment-equal x lab bootstrap

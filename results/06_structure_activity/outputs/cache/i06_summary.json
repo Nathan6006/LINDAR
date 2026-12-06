@@ -1,0 +1,56 @@
+{
+ "components": {
+  "vitro": {
+   "n_blocks": 55,
+   "n_lipid_blocks": 24061,
+   "sd_lipid_between_block_median": 1.0019138773452163,
+   "sd_lipid_between_block_q25": 1.0008594850174573,
+   "sd_lipid_between_block_q75": 1.0050378152138812,
+   "s2_obs_within_cl07": 0.8204798248138384,
+   "sd_within_cl07": 0.9058034139998802,
+   "n_within_cells": 1329,
+   "sd_measurement": 0.5728638621463464,
+   "sd_replicate_diff": 0.8101518432407943,
+   "nrep_obs": 1.0755995178920243,
+   "s2_true": 0.5153727667552903
+  },
+  "vivo": {
+   "n_blocks": 63,
+   "n_lipid_blocks": 5802,
+   "sd_lipid_between_block_median": 1.0007516043440425,
+   "sd_lipid_between_block_q25": 0.8108496556375401,
+   "sd_lipid_between_block_q75": 1.016812650451329,
+   "s2_obs_within_cl07": 0.8041761275270745,
+   "sd_within_cl07": 0.8967586785345735,
+   "n_within_cells": 521,
+   "sd_measurement": 0.7985325762773651,
+   "sd_replicate_diff": 1.1292955993681777,
+   "nrep_obs": 1.017063081695967,
+   "s2_true": 0.17721966154969537
+  }
+ },
+ "tau": {
+  "vitro": {
+   "n_contrasts": 19,
+   "tau_median": 0.31479144692484684,
+   "tau_q25": 0.27373982592668455,
+   "tau_q75": 0.3911052458729993,
+   "tau_max": 0.6752845554939532,
+   "tau_class_median": 0.3740361705106802,
+   "tau_feature_median": 0.2869888049399622,
+   "n_labs_median": 9.0,
+   "lab_delta_sd_median": 0.4245547926480017
+  },
+  "vivo": {
+   "n_contrasts": 13,
+   "tau_median": 0.5331215957379165,
+   "tau_q25": 0.4284997397295454,
+   "tau_q75": 0.6346701632232721,
+   "tau_max": 1.5652279786007608,
+   "tau_class_median": 0.5136195661032491,
+   "tau_feature_median": 0.5672982100207253,
+   "n_labs_median": 7.0,
+   "lab_delta_sd_median": 0.6146012109737172
+  }
+ }
+}

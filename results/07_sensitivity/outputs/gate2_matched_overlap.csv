@@ -1,0 +1,5 @@
+target,pool,cell_mode,n_cells_supported,target_rows_in_supported_cells,pool_rows_in_supported_cells,pool_effective_hits_after_scaling,scaling_efficiency,largest_cell_target_mass_share,herfindahl_of_cell_shares,effective_number_of_cells,cells_where_pool_hits_under_a_tenth_of_target,target_mass_in_those_cells,n_target_hits,n_pool_hits_total,n_pool_distinct_hits
+EXP7,all chemistry (with head/tail splits),whole-lipid nearest-training Tanimoto (one axis),25,52257,418056,5529.9,0.1115,0.2141,0.0951,10.52,0,0,6197,49576,30208
+EXP7,"whole-lipid chemistry (random, exact molecule, Butina 0.5/0.6/0.7)",whole-lipid nearest-training Tanimoto (one axis),25,52257,261285,3646.5,0.1177,0.2141,0.0951,10.52,1,0.0622,6197,30985,22100
+LAB7,all chemistry (with head/tail splits),whole-lipid nearest-training Tanimoto (one axis),25,52257,418056,5529.9,0.1115,0.2232,0.1092,9.16,0,0,6197,49576,30208
+LAB7,"whole-lipid chemistry (random, exact molecule, Butina 0.5/0.6/0.7)",whole-lipid nearest-training Tanimoto (one axis),25,52257,261285,3646.5,0.1177,0.2232,0.1092,9.16,1,0.0699,6197,30985,22100

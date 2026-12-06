@@ -1,0 +1,302 @@
+{
+ "experiment|S|random": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2048,
+  "balanced_accuracy": 0.8352868909276675,
+  "accuracy": 0.8976594768242313,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S+F|random": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2081,
+  "balanced_accuracy": 0.8876978106896407,
+  "accuracy": 0.9334557136301056,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S+GC|random": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2057,
+  "balanced_accuracy": 0.9319991434491743,
+  "accuracy": 0.960991280403855,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S+F+GC|random": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9366926892678523,
+  "accuracy": 0.9642037631941257,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S|exact": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2048,
+  "balanced_accuracy": 0.8664753167477107,
+  "accuracy": 0.9256539697108765,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S+F+GC|exact": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9310965562921453,
+  "accuracy": 0.9596145020651675,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S|butina60": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2048,
+  "balanced_accuracy": 0.7607954694412148,
+  "accuracy": 0.8682882055988986,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S+F+GC|butina60": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2090,
+  "balanced_accuracy": 0.8903888652053944,
+  "accuracy": 0.9398806792106471,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S|butina70": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2048,
+  "balanced_accuracy": 0.7614750354572755,
+  "accuracy": 0.8389169343735658,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "experiment|S+F+GC|butina70": {
+  "S": 28,
+  "n_records": 2179,
+  "n_features": 2090,
+  "balanced_accuracy": 0.8501365058875018,
+  "accuracy": 0.9054612207434602,
+  "chance_1_over_S": 0.03571428571428571,
+  "majority_class_rate": 0.1794401101422671,
+  "seconds": 2
+ },
+ "publication|S|random": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2048,
+  "balanced_accuracy": 0.8976472445158294,
+  "accuracy": 0.9410965111010421,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S+F|random": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2081,
+  "balanced_accuracy": 0.9334774930444907,
+  "accuracy": 0.9637516991391029,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S+GC|random": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2057,
+  "balanced_accuracy": 0.9297143835363735,
+  "accuracy": 0.9623923878568192,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S+F+GC|random": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9361407222046073,
+  "accuracy": 0.9651110104213865,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S|exact": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2048,
+  "balanced_accuracy": 0.9025126777920411,
+  "accuracy": 0.9469868599909379,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S+F+GC|exact": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9329893731889412,
+  "accuracy": 0.9642048028998641,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S|butina60": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2048,
+  "balanced_accuracy": 0.8100987113165343,
+  "accuracy": 0.8885364748527412,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S+F+GC|butina60": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9001294751572585,
+  "accuracy": 0.9456275487086543,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S|butina70": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2048,
+  "balanced_accuracy": 0.8126915229285695,
+  "accuracy": 0.8586316266425011,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "publication|S+F+GC|butina70": {
+  "S": 27,
+  "n_records": 2207,
+  "n_features": 2090,
+  "balanced_accuracy": 0.8860727262615506,
+  "accuracy": 0.9202537381060263,
+  "chance_1_over_S": 0.037037037037037035,
+  "majority_class_rate": 0.1771635704576348,
+  "seconds": 2
+ },
+ "lab|S|random": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2048,
+  "balanced_accuracy": 0.9475437268485011,
+  "accuracy": 0.9717439293598233,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 2
+ },
+ "lab|S+F|random": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2081,
+  "balanced_accuracy": 0.9924272357537525,
+  "accuracy": 0.9951434878587196,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 1
+ },
+ "lab|S+GC|random": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2057,
+  "balanced_accuracy": 0.9801273918965504,
+  "accuracy": 0.9924944812362031,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 1
+ },
+ "lab|S+F+GC|random": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2090,
+  "balanced_accuracy": 0.992966319311704,
+  "accuracy": 0.9960264900662251,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 1
+ },
+ "lab|S|exact": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2048,
+  "balanced_accuracy": 0.9531167880445242,
+  "accuracy": 0.9611479028697572,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 2
+ },
+ "lab|S+F+GC|exact": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9885722069398498,
+  "accuracy": 0.9796909492273731,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 1
+ },
+ "lab|S|butina60": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2048,
+  "balanced_accuracy": 0.9234618516138925,
+  "accuracy": 0.9253863134657837,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 2
+ },
+ "lab|S+F+GC|butina60": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2090,
+  "balanced_accuracy": 0.9899910490795139,
+  "accuracy": 0.9792494481236204,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 2
+ },
+ "lab|S|butina70": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2048,
+  "balanced_accuracy": 0.8264379388021005,
+  "accuracy": 0.866225165562914,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 2
+ },
+ "lab|S+F+GC|butina70": {
+  "S": 14,
+  "n_records": 2265,
+  "n_features": 2090,
+  "balanced_accuracy": 0.8784154571872486,
+  "accuracy": 0.8984547461368654,
+  "chance_1_over_S": 0.07142857142857142,
+  "majority_class_rate": 0.29492273730684326,
+  "seconds": 2
+ }
+}

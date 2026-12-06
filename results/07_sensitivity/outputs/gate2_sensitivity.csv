@@ -1,0 +1,721 @@
+rung,rung_label,arm,arm_label,unit,min_experiment_size,metric,value,lo,hi,chance,n_experiments,n_labs,n_units_scored,n_folds_used,seed
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.27592747204319984,0.22390980102165223,0.3335618517537108,0.1,69,26,52257,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.6750187438960389,0.6334559769214966,0.7110855066624591,0.5,69,26,52257,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.3434725200115761,0.27109494252652105,0.40597065913573566,0.0,69,26,52257,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.2733181147118301,0.22789230533444732,0.32314453463606896,0.1,66,26,52225,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.679737226745308,0.639789544988484,0.7130759944521448,0.5,66,26,52225,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.3617741379009974,0.30212751446590674,0.4169400380718682,0.0,66,26,52225,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.26272573501581914,0.2205927877064166,0.30452450337709797,0.1,62,24,52129,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6825533082796528,0.6461093912706259,0.716069661661665,0.5,62,24,52129,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.37315715806775845,0.3199175551602022,0.4263390820218229,0.0,62,24,52129,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.25039173516340557,0.20550158106275668,0.2919370371789877,0.1,57,22,51947,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6798982682141166,0.6357745447462735,0.7157665794255657,0.5,57,22,51947,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.3627652038485071,0.30084767495534803,0.4182496313629599,0.0,57,22,51947,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.26717873067587566,0.22549439092602705,0.30859027395489685,0.1,54,20,21431,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.689384418194796,0.6560302444197963,0.719369554075391,0.5,54,20,21431,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.36157692638652256,0.297501202779606,0.409508745557829,0.0,54,20,21431,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.27855302912994573,0.24151415614368163,0.32008287476260855,0.1,50,17,21387,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.6955503231655311,0.6656638699160413,0.7256371845041067,0.5,50,17,21387,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.3777338497282136,0.3233026335601932,0.425959663032827,0.0,50,17,21387,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.2774350637380399,0.24140130555935418,0.3197962339150087,0.1,49,17,21363,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.6978404658151679,0.6657277589785823,0.7304840350112836,0.5,49,17,21363,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.3805979833074052,0.32338970928559985,0.4330907953259792,0.0,49,17,21363,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.2695033656999397,0.22458534342164888,0.3148505452088005,0.1,45,16,21214,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.6987770899778474,0.6574273480056327,0.73674708800661,0.5,45,16,21214,7,7
+BUT50_7,Butina 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.3739824169018896,0.3083603684407715,0.4295291914482547,0.0,45,16,21214,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.24953559383353527,0.20840111287147514,0.2894520836256479,0.1,69,26,52257,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6954870439237739,0.6581092860454784,0.7311790528070956,0.5,69,26,52257,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.3962890619113923,0.3377906997204063,0.45588531238065005,0.0,69,26,52257,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.26087812082596873,0.22132202457431363,0.30494861887843944,0.1,66,26,52225,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.7082984384822925,0.6755673572696883,0.7436075026067797,0.5,66,26,52225,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.40682159414095115,0.3482249237309076,0.4683498340594184,0.0,66,26,52225,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.2543218705566764,0.21590456727204305,0.29340172566860295,0.1,62,24,52129,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.7028765336770878,0.6687988536243846,0.7367675754252674,0.5,62,24,52129,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.40899484417566273,0.3402949728844419,0.4770677022367407,0.0,62,24,52129,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.2535313913657416,0.20895964161504874,0.2940552952627462,0.1,57,22,51947,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.7022109717781825,0.6629044501762583,0.7392151068567624,0.5,57,22,51947,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.3964198686837261,0.3206157516963137,0.4566449163122893,0.0,57,22,51947,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.262256504367766,0.22406679957912762,0.3043564388856489,0.1,54,20,21431,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.7126181560804186,0.680715487367203,0.7455370347103554,0.5,54,20,21431,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.4075991107239837,0.3384842463022619,0.46710716829281806,0.0,54,20,21431,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.27323702471718725,0.23830952151253684,0.31817257829718315,0.1,50,17,21387,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.7130518509910945,0.6812680529078209,0.7497025377905802,0.5,50,17,21387,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.41387961073240265,0.349187798538388,0.47676079678809513,0.0,50,17,21387,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.2788132905277421,0.2388069339592401,0.3267184463395319,0.1,49,17,21363,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.7179667413741326,0.6821023007857768,0.7591577069604143,0.5,49,17,21363,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.4233199222202866,0.34925769740645524,0.49810624812011384,0.0,49,17,21363,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.27730039783391175,0.23471910052500566,0.331951130391137,0.1,45,16,21214,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.7219367038355473,0.6818989102269917,0.7685209919995191,0.5,45,16,21214,7,7
+BUT50_7,Butina 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.4155892577815436,0.33514306915627246,0.48873264118090787,0.0,45,16,21214,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.2533684364427418,0.21162333746321846,0.2986429522765487,0.1,69,26,52257,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.69093485684621,0.6611779992240999,0.7162471301427203,0.5,69,26,52257,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.37105654526793785,0.318932339248667,0.4202222063824688,0.0,69,26,52257,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.2497336684022604,0.2090665972926015,0.2953999363192695,0.1,66,26,52225,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.6977542098433518,0.6724170912393755,0.7231743123724738,0.5,66,26,52225,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.38999647971395374,0.3493358459403575,0.4390731867482858,0.0,66,26,52225,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.24649067926692242,0.21170475875531133,0.28262009958724255,0.1,62,24,52129,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6941535256516446,0.6668308740086032,0.7184231866424002,0.5,62,24,52129,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.38615673635370557,0.34607630207308165,0.43039704644534565,0.0,62,24,52129,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.2464752417757168,0.20446865275754475,0.28051563610567987,0.1,57,22,51947,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6967014821324222,0.6656456664410868,0.7226204496748339,0.5,57,22,51947,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.3786012703796304,0.3320684942035596,0.42843816820953273,0.0,57,22,51947,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.24638086172247545,0.2112158357107755,0.27921372248794835,0.1,54,20,21431,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6935863693983106,0.661424565901463,0.7207488600431203,0.5,54,20,21431,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.3701574039503393,0.3190079647853571,0.41891436697367523,0.0,54,20,21431,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.26609133066027346,0.24031666176126049,0.3033841132740523,0.1,50,17,21387,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.7056944910713875,0.6858108902594514,0.7314570498576228,0.5,50,17,21387,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.3862315347279049,0.3379380195602761,0.4407075266481589,0.0,50,17,21387,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.2715217659798709,0.24598427889207614,0.3050043810671728,0.1,49,17,21363,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.7081916575558377,0.6867742878925538,0.7342046565980681,0.5,49,17,21363,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.39067104253512924,0.3420472534714485,0.4434555599691859,0.0,49,17,21363,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.27232370073363715,0.23487552878219572,0.3055322816671335,0.1,45,16,21214,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.7135151143338451,0.6853697412366083,0.7440941332463669,0.5,45,16,21214,7,7
+BUT60_7,Butina 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.3882505647582895,0.3319166032343238,0.4482514385790871,0.0,45,16,21214,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.24604738925910083,0.2011047790202278,0.28240581740511883,0.1,69,26,52257,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6842307669350279,0.6448644044631248,0.719391438407075,0.5,69,26,52257,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.37184306336912426,0.3109704704935933,0.43091481203849324,0.0,69,26,52257,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.25723136149815085,0.21362195107318005,0.29354615886661806,0.1,66,26,52225,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.7034175648811105,0.671412042385353,0.7361434403292803,0.5,66,26,52225,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.3968111987206983,0.33999275411868907,0.4537634678623503,0.0,66,26,52225,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.2706011267560961,0.22786465105121528,0.3084406171443042,0.1,62,24,52129,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.7074164280872992,0.6784794343978308,0.7376006820892962,0.5,62,24,52129,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.40560242510197225,0.3474059759530949,0.46288397720270363,0.0,62,24,52129,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.26743748290429165,0.21915539857974292,0.31372327176664433,0.1,57,22,51947,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.7034125084919167,0.6736200935743963,0.7338642471931163,0.5,57,22,51947,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.38596801239954953,0.3238086635427592,0.44669835840118904,0.0,57,22,51947,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.26200765117880825,0.22241131580611523,0.29569558336712476,0.1,54,20,21431,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.7009809942665994,0.6724325572280456,0.7290045376590208,0.5,54,20,21431,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.3804449064719656,0.3161565772430186,0.4413883166597367,0.0,54,20,21431,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.2829682632731129,0.24856562890307318,0.32108041179084346,0.1,50,17,21387,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.7132109889594425,0.686731202033686,0.7425366865519731,0.5,50,17,21387,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.39364040574962955,0.32826060611932495,0.46187455206929023,0.0,50,17,21387,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.2887431257888908,0.2505280364578803,0.330362617611364,0.1,49,17,21363,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.7167118934960296,0.6872376384784095,0.7477806591443837,0.5,49,17,21363,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.40460201119083766,0.3316108507036077,0.4712115983096755,0.0,49,17,21363,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.2862610332664218,0.240488735851198,0.33408317195356013,0.1,45,16,21214,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.7136349540531921,0.6809698699307856,0.7493402868859161,0.5,45,16,21214,7,7
+BUT60_7,Butina 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.385974064893188,0.3124766882869238,0.46348987657914265,0.0,45,16,21214,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.27215324150969766,0.21587213063160957,0.32741130681747094,0.1,69,26,52257,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.6885900009379304,0.6528640908117797,0.7234577120964565,0.5,69,26,52257,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.37495505145444896,0.3144615165123528,0.42641205145827027,0.0,69,26,52257,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.26937232824498697,0.21577001387912545,0.320412161773645,0.1,66,26,52225,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.6867628246720237,0.6470072003575118,0.7242086566429855,0.5,66,26,52225,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.38872694487562126,0.3357522296749033,0.4350536799645708,0.0,66,26,52225,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.25126731716401834,0.19708977682680393,0.29586508902380515,0.1,62,24,52129,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6826770331932771,0.6430625294054093,0.7202164019414332,0.5,62,24,52129,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.3918165024101233,0.33156169744330866,0.44252644567164257,0.0,62,24,52129,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.2478697134064761,0.1938391589116007,0.29357204668604436,0.1,57,22,51947,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6858805837410771,0.6443929212969383,0.7226059257982197,0.5,57,22,51947,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.3793193371829348,0.3144818046691665,0.4342505870439251,0.0,57,22,51947,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.2711918379812344,0.20295633471937322,0.33725781708279123,0.1,54,20,21431,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6841587990452171,0.6347924698254486,0.7297535789362848,0.5,54,20,21431,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.3799812393872048,0.3105360989080335,0.42933532018857445,0.0,54,20,21431,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.2728871850197332,0.2185610220937259,0.3267512481008427,0.1,50,17,21387,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.6890430181203497,0.6420711729184633,0.7319449553870933,0.5,50,17,21387,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.3995533596430845,0.34294383085019886,0.4484859822929481,0.0,50,17,21387,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.27165359015619034,0.21791168504189165,0.3266038551212263,0.1,49,17,21363,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.6903500184901528,0.6420711729184633,0.7347499187443379,0.5,49,17,21363,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.4040340404521271,0.3437017711725643,0.45568306163707684,0.0,49,17,21363,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.2683931685404443,0.20771846925124357,0.32792849732463364,0.1,45,16,21214,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.695106008830679,0.6441845214854736,0.7449616076949827,0.5,45,16,21214,7,7
+BUT70_7,Butina 0.7,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.3938705524364555,0.32800820666266733,0.45136750759487865,0.0,45,16,21214,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.2602333355792885,0.2011570293173821,0.3156517346613673,0.1,69,26,52257,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6992002633029317,0.6606823511744826,0.7352821958471621,0.5,69,26,52257,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.40556220002685567,0.34964515471948754,0.4589801594529034,0.0,69,26,52257,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.2569106084086501,0.19961473558437562,0.31260302590464006,0.1,66,26,52225,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.7011611568139465,0.6656120479332882,0.7338802529420498,0.5,66,26,52225,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.41162709471797354,0.35269385671978287,0.46258965134136953,0.0,66,26,52225,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.24606613153178883,0.17638092666312266,0.3022588231042386,0.1,62,24,52129,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.6946067392129346,0.6542362508217628,0.728668030158262,0.5,62,24,52129,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.41687877905540394,0.3497188983337272,0.47124762678814736,0.0,62,24,52129,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.2524462015491972,0.1779258099019898,0.3163163772408404,0.1,57,22,51947,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.7026025679169983,0.6649555577436511,0.7371856039372741,0.5,57,22,51947,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.41337672768015293,0.35084601210793603,0.46633051960770694,0.0,57,22,51947,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.241978575767017,0.16883989069533703,0.303959240833642,0.1,54,20,21431,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.6875260012810017,0.6381568596727504,0.7287440906309001,0.5,54,20,21431,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.38155843648169524,0.28488826283497,0.44685481767177193,0.0,54,20,21431,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.2613368618283784,0.191988709407203,0.3227767658388287,0.1,50,17,21387,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.702740202595603,0.6598725774186401,0.7420995626306655,0.5,50,17,21387,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.4140038573209768,0.3502063116703951,0.4707174062023107,0.0,50,17,21387,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.2666702671718147,0.19275332187517752,0.338206975874638,0.1,49,17,21363,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.7051770774785066,0.660244952728716,0.7493889517149305,0.5,49,17,21363,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.42263037792291325,0.35297894086986226,0.48571759826497607,0.0,49,17,21363,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.2748187353648649,0.18536336946326012,0.359650660647015,0.1,45,16,21214,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.7155543761927681,0.6712595169008635,0.7614209470409028,0.5,45,16,21214,7,7
+BUT70_7,Butina 0.7,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.42418474496518727,0.35037170162841086,0.4886421503943748,0.0,45,16,21214,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,cap10,0.20639350252126926,0.15469037187163362,0.25222259480432313,0.1,69,26,52257,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,hitpct,0.6478730570733411,0.6137271182803116,0.6780109126419162,0.5,69,26,52257,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,rho,0.29683696794768477,0.23147693386135482,0.35024849436980493,0.0,69,26,52257,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,cap10,0.20062351021163,0.15088508858188057,0.24247105276772393,0.1,66,26,52225,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,hitpct,0.6494981409348015,0.6156391466772344,0.6782417963315976,0.5,66,26,52225,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,rho,0.31267897930293087,0.26877335500498967,0.3486020260956173,0.0,66,26,52225,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,cap10,0.1853411560317352,0.1365730667176155,0.21718846140270573,0.1,62,24,52129,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,hitpct,0.6450019039102847,0.6123748708878578,0.6708530781093819,0.5,62,24,52129,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,rho,0.3215807620643774,0.2751410682627671,0.3613674260592634,0.0,62,24,52129,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,cap10,0.20159915217486987,0.15895426887578443,0.23222559965619444,0.1,57,22,51947,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,hitpct,0.654968743503933,0.6226638300863966,0.6828924256635127,0.5,57,22,51947,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,rho,0.3145450656358477,0.25803536392779064,0.3603064994144527,0.0,57,22,51947,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,cap10,0.19471950537006194,0.1375825872024416,0.22856476551561322,0.1,54,20,21431,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,hitpct,0.6463392766886507,0.6004143029156889,0.6775521870346523,0.5,54,20,21431,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,rho,0.30420624208278313,0.2222074934862203,0.36069115023924986,0.0,54,20,21431,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,cap10,0.20029706579966688,0.1410312357327877,0.23544633596705128,0.1,50,17,21387,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,hitpct,0.6573342976116217,0.627856619369898,0.6847711457532424,0.5,50,17,21387,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,rho,0.3186406435473079,0.2720073673362923,0.3666373388046431,0.0,50,17,21387,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,cap10,0.1975820399316329,0.13987361803814075,0.23139630850846613,0.1,49,17,21363,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,hitpct,0.6577107345243305,0.627856619369898,0.6863707262246188,0.5,49,17,21363,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,rho,0.32739728489743036,0.2740878486429624,0.3717195618321118,0.0,49,17,21363,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,cap10,0.21514488792555583,0.1642351949876666,0.24812950548239707,0.1,45,16,21214,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,hitpct,0.6659152834488893,0.6320335680535231,0.6991290271754808,0.5,45,16,21214,7,7
+BUT70_7,Butina 0.7,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,rho,0.3211253500598057,0.2515754195628754,0.3738696449285321,0.0,45,16,21214,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,cap10,0.19995788177501186,0.14379323026334317,0.25027309951077253,0.1,69,26,52257,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,hitpct,0.6144180630960577,0.5740199073265658,0.6471491820155317,0.5,69,26,52257,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,rho,0.2499831215790535,0.15566397201614524,0.31965515641139136,0.0,69,26,52257,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,cap10,0.19389536124963364,0.13716791082204735,0.2435389681802458,0.1,66,26,52225,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,hitpct,0.6139026307023524,0.5736509730544948,0.6467181704045293,0.5,66,26,52225,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,rho,0.25198742366410004,0.1552639573238598,0.3208272183210852,0.0,66,26,52225,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,cap10,0.20640473939477127,0.1398814661558841,0.2572447574704874,0.1,62,24,52129,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,hitpct,0.6288109246783704,0.5862061024559461,0.6593913843298344,0.5,62,24,52129,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,rho,0.29811371518794033,0.22916291542372746,0.35346851992488953,0.0,62,24,52129,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,cap10,0.2186624650726752,0.15577058725976575,0.27202365194871186,0.1,57,22,51947,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,hitpct,0.6397683200704084,0.6003663156694875,0.6711565017344614,0.5,57,22,51947,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,rho,0.2990153426739782,0.22920843587093317,0.3565303788941463,0.0,57,22,51947,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,cap10,0.2208017735710095,0.15640192137288064,0.26909515527195293,0.1,54,20,21431,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,hitpct,0.6270180320126485,0.5766666088180528,0.6602374604474345,0.5,54,20,21431,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,rho,0.29077765087202007,0.20886534248436267,0.3525115563896948,0.0,54,20,21431,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,cap10,0.2284659154566903,0.17178378436473507,0.27839347566330563,0.1,50,17,21387,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,hitpct,0.6402249291191149,0.6044664503529524,0.6711242901934674,0.5,50,17,21387,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,rho,0.3099559468578656,0.24770793262235066,0.36519496763595666,0.0,50,17,21387,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,cap10,0.23312848515988804,0.17205515426485263,0.28764032908871456,0.1,49,17,21363,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,hitpct,0.6433701090784618,0.6051406145413597,0.6749861664776357,0.5,49,17,21363,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,rho,0.31676072660740495,0.250339987612234,0.36994625512237456,0.0,49,17,21363,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,cap10,0.24829546161854477,0.18039580265471794,0.31226895915421304,0.1,45,16,21214,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,hitpct,0.653676129786794,0.6118841981044971,0.6870353967806334,0.5,45,16,21214,7,7
+BUT70_7,Butina 0.7,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,rho,0.3182162996525971,0.24608381086014075,0.37749778919111376,0.0,45,16,21214,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.18497414875623927,0.15134447195357456,0.22285794116047639,0.1,69,26,52257,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.6036087145142311,0.5692591334562411,0.6337592680723941,0.5,69,26,52257,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.21431821420086286,0.14622901655480358,0.27879557558313,0.0,69,26,52257,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.17823054945728042,0.15082163583441682,0.2001733367896662,0.1,66,26,52225,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.609489000435677,0.5781471340355528,0.6345345634715754,0.5,66,26,52225,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.22114597379847523,0.1527237593955322,0.27799044403158946,0.0,66,26,52225,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.1744067139383953,0.14773182431564863,0.19789793589858756,0.1,62,24,52129,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6068783744183849,0.578889225903562,0.6321669973708394,0.5,62,24,52129,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.22304854619947362,0.15548469744240576,0.2832244290277162,0.0,62,24,52129,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.17245408650609076,0.14190051018162947,0.19633422668986097,0.1,57,22,51947,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6029646971052798,0.5681120793722988,0.6290152018762899,0.5,57,22,51947,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.20568771346877626,0.13523474547610773,0.2703025609137097,0.0,57,22,51947,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.20393273307505433,0.16828682597571992,0.2558695314752915,0.1,54,20,21431,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6241423396715704,0.5879892048541823,0.6646032557351758,0.5,54,20,21431,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.2291512414399778,0.1440947988992507,0.2953258079420008,0.0,54,20,21431,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.18024735172105863,0.15745212520954371,0.20159094642124747,0.1,50,17,21387,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.6127100904816597,0.5786775113823518,0.6425800716133072,0.5,50,17,21387,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.21946763503873715,0.13051349764543574,0.28871235110855215,0.0,50,17,21387,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.17712314801468568,0.15508340340881885,0.2001502192130452,0.1,49,17,21363,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.6118923825776572,0.5786084667803859,0.6421605664635001,0.5,49,17,21363,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.21725623806082317,0.12820174517943944,0.28784334660856037,0.0,49,17,21363,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.17286742783821332,0.14602924729702257,0.1989831560907648,0.1,45,16,21214,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.6124263961474052,0.5752491547498106,0.643447872385256,0.5,45,16,21214,7,7
+EXP7,whole experiment,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.20562570422350865,0.11627436277847894,0.28330367268422446,0.0,45,16,21214,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.18373667198722712,0.15189445559017198,0.22663269272189487,0.1,69,26,52257,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6226120707591251,0.5820439995399329,0.6630822327045152,0.5,69,26,52257,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.2320329135471086,0.16738803180867115,0.29145690000280794,0.0,69,26,52257,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.1769368237442223,0.15273880594946976,0.20245870723959306,0.1,66,26,52225,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.6321109665374324,0.5962865589133016,0.6675074340056832,0.5,66,26,52225,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.2431948966500114,0.1835980217197182,0.29632577797768295,0.0,66,26,52225,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.18109403817933342,0.15779723185045177,0.20465093526724837,0.1,62,24,52129,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.6260688425147577,0.5946086006170576,0.6598938408956478,0.5,62,24,52129,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.24038501767768192,0.17983724160735226,0.30052262192645,0.0,62,24,52129,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.17787616628473304,0.15646704697116848,0.20003834995853234,0.1,57,22,51947,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.6203928436353336,0.5937313851537984,0.6483342870403657,0.5,57,22,51947,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.2310257101162919,0.17337005860772498,0.2915203438351431,0.0,57,22,51947,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.20135903355898874,0.16398000145237715,0.26225399462982196,0.1,54,20,21431,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.6410400618141255,0.6024309912465955,0.691239720062287,0.5,54,20,21431,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.2274403767411547,0.14536724116453692,0.2932207606283253,0.0,54,20,21431,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.17746775624370786,0.1548443383775708,0.20372036473831012,0.1,50,17,21387,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.6270959940319829,0.5922459416879725,0.6687055954713642,0.5,50,17,21387,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.2317568190016592,0.15360957346159546,0.2916003661650423,0.0,50,17,21387,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.181089547187457,0.15846770595661203,0.20650912577146638,0.1,49,17,21363,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.627705662844427,0.5922081764710518,0.6695593619033398,0.5,49,17,21363,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.23201450031225207,0.15359244169799055,0.2937657738411421,0.0,49,17,21363,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.1766925686658482,0.15210633400171233,0.20380266693429974,0.1,45,16,21214,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.6257206269774632,0.5947344678860317,0.6664210080993932,0.5,45,16,21214,7,7
+EXP7,whole experiment,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.22172347184024682,0.14800675289393248,0.2922299395112075,0.0,45,16,21214,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,cap10,0.1505379086571307,0.11580817328238427,0.18637433499774558,0.1,69,26,52257,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,hitpct,0.6003205437027338,0.5677191235024898,0.636655043858152,0.5,69,26,52257,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,rho,0.19622465022163016,0.13518311736459568,0.26786558253946624,0.0,69,26,52257,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,cap10,0.14222902571730325,0.11124301496701908,0.17052687689346138,0.1,66,26,52225,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,hitpct,0.5878006786093319,0.5588235225692201,0.6138308548916411,0.5,66,26,52225,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,rho,0.19391502353551748,0.13539494157055365,0.2613012967003443,0.0,66,26,52225,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,cap10,0.13124380157003246,0.10291923883389219,0.1562087211915163,0.1,62,24,52129,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,hitpct,0.591341582605633,0.5655673934017929,0.6190573602189675,0.5,62,24,52129,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,rho,0.21195897185254964,0.16378217537130502,0.2839728349083056,0.0,62,24,52129,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,cap10,0.13690846252646807,0.11161782032595163,0.16402176591719034,0.1,57,22,51947,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,hitpct,0.5976501121849978,0.5732167691290115,0.6285351721401002,0.5,57,22,51947,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,rho,0.19448501590297265,0.13905324949410408,0.2784983988499265,0.0,57,22,51947,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,cap10,0.14222393086873605,0.11023604845806864,0.1701438364752726,0.1,54,20,21431,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,hitpct,0.6031178737463999,0.5743511890810684,0.6428467195901555,0.5,54,20,21431,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,rho,0.1959309678700367,0.11919919312414957,0.28719259568227234,0.0,54,20,21431,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,cap10,0.14360184533823492,0.11834795675325173,0.16665640065116835,0.1,50,17,21387,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,hitpct,0.5975491218279301,0.5725311226550053,0.6306591815248127,0.5,50,17,21387,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,rho,0.18961476930896368,0.12956984197596566,0.27122946215423827,0.0,50,17,21387,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,cap10,0.13972977415466148,0.1145173748624171,0.16430123859026943,0.1,49,17,21363,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,hitpct,0.6006737070806543,0.5757760663147193,0.6314867063709213,0.5,49,17,21363,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,rho,0.19575597578110757,0.13671547209047857,0.2732521796171964,0.0,49,17,21363,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,cap10,0.14474279111655733,0.11582468116030235,0.17982540034699385,0.1,45,16,21214,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,hitpct,0.6081186712367307,0.5836926639690159,0.6421773719073538,0.5,45,16,21214,7,7
+EXP7,whole experiment,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,rho,0.18192518965343005,0.11130219257669655,0.27354972876563743,0.0,45,16,21214,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,cap10,0.15243833914044433,0.11422491656977968,0.2044523777779403,0.1,68,26,51771,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,hitpct,0.5843624548870029,0.5552845598818579,0.6126425215015517,0.5,68,26,51771,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,rho,0.15002632465230709,0.09421855502652791,0.20265914884620884,0.0,68,26,51771,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,cap10,0.12870472402384944,0.10626794794591969,0.14943993388100865,0.1,65,26,51739,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,hitpct,0.5779763863712982,0.5527848165694162,0.5978352328830538,0.5,65,26,51739,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,rho,0.15698217924307176,0.10935043110188998,0.2017797692642347,0.0,65,26,51739,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,cap10,0.13714437805820023,0.11817330247843955,0.15637722335076434,0.1,61,24,51643,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,hitpct,0.5779104784952206,0.5578880979174403,0.5949238047145126,0.5,61,24,51643,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,rho,0.15708150590023875,0.11795798740863511,0.20016678372866825,0.0,61,24,51643,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,cap10,0.13748464990863477,0.1159520215701632,0.15491437562387672,0.1,56,22,51461,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,hitpct,0.5774161365626052,0.5576678414259586,0.5946663582864591,0.5,56,22,51461,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,rho,0.14969077675408618,0.10963446562608198,0.193654206715409,0.0,56,22,51461,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,cap10,0.16945258710110397,0.12823222930015432,0.23928773307587575,0.1,54,20,21431,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,hitpct,0.6035573083025831,0.5768052315753183,0.6431843592553124,0.5,54,20,21431,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,rho,0.16782363153114177,0.12762883772423467,0.21235028670102143,0.0,54,20,21431,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,cap10,0.13300879406919225,0.11219570239093572,0.15454802960654435,0.1,50,17,21387,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,hitpct,0.5831297717546684,0.5647823710549116,0.6001950480309582,0.5,50,17,21387,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,rho,0.16336607217018317,0.12918805781565326,0.201538553505746,0.0,50,17,21387,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,cap10,0.1357232592542778,0.11471930556753104,0.1558846460805649,0.1,49,17,21363,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,hitpct,0.5822752773006821,0.5647659221359245,0.5997734372535332,0.5,49,17,21363,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,rho,0.15969031321713453,0.12528342336429465,0.19891200347959914,0.0,49,17,21363,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,cap10,0.14223199341021361,0.1201912291277661,0.1644132778928061,0.1,45,16,21214,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,hitpct,0.5858219394142218,0.5712729390259983,0.6064911768362753,0.5,45,16,21214,7,7
+EXP7,whole experiment,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,rho,0.1499376608881011,0.10825897645430721,0.19904480790119317,0.0,45,16,21214,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.2313376974072604,0.181388862874549,0.281738310472153,0.1,69,26,52257,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.662589316252356,0.6231660621721258,0.7038659011975661,0.5,69,26,52257,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.32250651243690276,0.2602550107935051,0.38037192599184844,0.0,69,26,52257,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.23427728971365103,0.1869240808354044,0.28538645385970507,0.1,66,26,52225,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.6652276736026697,0.6279460152419423,0.7031306173619745,0.5,66,26,52225,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.324788367095061,0.2573025507715543,0.385450135765476,0.0,66,26,52225,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.22197259872743497,0.18139116722594417,0.2606373743106261,0.1,62,24,52129,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6654275474073819,0.6292265488999313,0.7041472423815016,0.5,62,24,52129,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.34292915167602495,0.2770889621894118,0.40941132456956864,0.0,62,24,52129,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.22974797288481233,0.1840399390237194,0.27337196026716815,0.1,57,22,51947,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6725088364010232,0.6317229166793762,0.7169428752753014,0.5,57,22,51947,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.34514089223802524,0.2783770268062337,0.40962199625443946,0.0,57,22,51947,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.21602722167979213,0.16126640974431664,0.2569213548634377,0.1,54,20,21431,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6693539963448758,0.6298887097855327,0.7058360306187949,0.5,54,20,21431,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.3400426866967618,0.27540590688071304,0.398183909168623,0.0,54,20,21431,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.2333093994141755,0.19175027917917192,0.2733041938747617,0.1,50,17,21387,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.6730841342342841,0.634677805819591,0.7122843962472784,0.5,50,17,21387,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.337792337169988,0.2700348241447538,0.39720298488416744,0.0,50,17,21387,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.23126809464031517,0.19175027917917192,0.2698327287336448,0.1,49,17,21363,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.6726482095361177,0.634677805819591,0.7123043873559869,0.5,49,17,21363,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.34189929451119794,0.270657571424286,0.4063411547745143,0.0,49,17,21363,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.24071414749723208,0.1896630929149946,0.2870896765619265,0.1,45,16,21214,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.6825326184730742,0.6387393730654616,0.7299768488138865,0.5,45,16,21214,7,7
+HEAD30_7,head-group cluster 0.3,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.3502484336993374,0.2771405100565915,0.4162952942228074,0.0,45,16,21214,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.2312443958896444,0.19087042871758617,0.27099646837714464,0.1,69,26,52257,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6624853151785817,0.6240012300578526,0.7051302032079965,0.5,69,26,52257,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.33684839195774874,0.26928229078408955,0.39972629829334344,0.0,69,26,52257,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.22660398964220402,0.18818255758551028,0.2661695156784289,0.1,66,26,52225,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.6625018653175528,0.6231993294404408,0.7068036564875412,0.5,66,26,52225,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.3359452789512854,0.264703900409843,0.3998054120020965,0.0,66,26,52225,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.237997795425572,0.1945485602224418,0.28536179337194284,0.1,62,24,52129,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.6560817347645634,0.6166522261262216,0.6955589724824053,0.5,62,24,52129,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.3349953482491063,0.264580199542164,0.4095699994695602,0.0,62,24,52129,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.24717888859155784,0.19815595504221284,0.3053273989048571,0.1,57,22,51947,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.66470304312061,0.6227156491174602,0.7106094331172466,0.5,57,22,51947,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.3388591676278795,0.2724333177004733,0.40617443568200956,0.0,57,22,51947,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.24767001221952512,0.1943837074774277,0.29919620120544477,0.1,54,20,21431,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.668504293352534,0.621134730263718,0.7147250898655804,0.5,54,20,21431,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.33513630907139436,0.25806570438821186,0.4066449940411019,0.0,54,20,21431,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.23748361319708713,0.19275459312568827,0.28052423791992054,0.1,50,17,21387,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.6678179701540702,0.6231546488941077,0.7133454117946939,0.5,50,17,21387,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.33126189911179127,0.24696684071996958,0.4028252827809939,0.0,50,17,21387,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.2423302175480481,0.19275459312568827,0.29324588654843925,0.1,49,17,21363,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.665857339159482,0.6231546488941077,0.7108830018593527,0.5,49,17,21363,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.3322725678603016,0.24696684071996958,0.40837584259579757,0.0,49,17,21363,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.2527595702189857,0.19529869472244885,0.3151020152868557,0.1,45,16,21214,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.6768812621411161,0.6265682758063249,0.73302499895013,0.5,45,16,21214,7,7
+HEAD30_7,head-group cluster 0.3,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.3410742530539956,0.25853766896602975,0.4195146179840199,0.0,45,16,21214,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.22992600484816472,0.1849298123315744,0.2846758570422225,0.1,69,26,52257,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.6755119816757097,0.6381021584282368,0.7129454799940937,0.5,69,26,52257,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.32655149130998123,0.26844412812245133,0.3812532376734012,0.0,69,26,52257,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.2252256717352025,0.18147471810666493,0.27493778931286234,0.1,66,26,52225,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.6812170717518784,0.6461803623743985,0.7163713489956125,0.5,66,26,52225,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.3334593737011396,0.27575394518895396,0.3833218510123936,0.0,66,26,52225,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.21233700539553815,0.1698596218676786,0.25061555268170527,0.1,62,24,52129,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6776322113870055,0.6442033691964134,0.7120151022459343,0.5,62,24,52129,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.3398601838734367,0.29004292384941127,0.38721915005136776,0.0,62,24,52129,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.23096305850040993,0.1946511748156357,0.27195904646712815,0.1,57,22,51947,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6778352215113698,0.6452787515049144,0.7127623006550966,0.5,57,22,51947,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.3349147441702813,0.2845880557910313,0.38362943012162115,0.0,57,22,51947,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.19857605362288477,0.15145438606177827,0.23898204835793307,0.1,54,20,21431,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6749452480774981,0.6318645652106989,0.7123830670016054,0.5,54,20,21431,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.3336983394687397,0.27827179108396527,0.38196209341591897,0.0,54,20,21431,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.21446213791271557,0.17086919253534458,0.2619873755534951,0.1,50,17,21387,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.6828651103479403,0.6423781877881158,0.7235268297283733,0.5,50,17,21387,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.334016765438515,0.275260076846583,0.3843251077991911,0.0,50,17,21387,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.21883891623746488,0.17178881833220466,0.2684005873695975,0.1,49,17,21363,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.6831956908312316,0.6423781877881158,0.7261746577663548,0.5,49,17,21363,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.334764223828121,0.2750586113067411,0.38577289243909163,0.0,49,17,21363,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.23829126434746176,0.1888585898920273,0.2917955820993487,0.1,45,16,21214,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.6852478753509348,0.6466701934655948,0.7298555497599749,0.5,45,16,21214,7,7
+HEAD50_7,head-group cluster 0.5,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.33448861665946644,0.2799522758129566,0.38426186190649003,0.0,45,16,21214,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.2157866507620734,0.17385529626867688,0.2543145791259015,0.1,69,26,52257,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6432560639360204,0.596093496653222,0.68295732091297,0.5,69,26,52257,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.3323578927603606,0.2873368345917347,0.3776796113353043,0.0,69,26,52257,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.2255951348876222,0.18742466400321167,0.26223043043018723,0.1,66,26,52225,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.657550072351845,0.6171161445622935,0.6936425621072226,0.5,66,26,52225,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.3370924967252774,0.2889489001283031,0.3860183545928168,0.0,66,26,52225,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.23692385326746881,0.19476999264730205,0.2827976862154105,0.1,62,24,52129,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.6693812598154051,0.6298505809240648,0.7088357541491492,0.5,62,24,52129,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.34679050626629315,0.2962367541306222,0.3968276552837004,0.0,62,24,52129,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.2425019690511649,0.20066663421877431,0.28775466029650343,0.1,57,22,51947,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.6670671652102249,0.6239936536013927,0.7061654516045288,0.5,57,22,51947,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.3388495142641582,0.28055446993981514,0.3891008352755216,0.0,57,22,51947,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.22395083337863267,0.17021463396819345,0.26677741637283636,0.1,54,20,21431,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.6670485190778719,0.6257307258152459,0.7106431322485255,0.5,54,20,21431,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.3323081089926519,0.27827652902075223,0.38579657864129996,0.0,54,20,21431,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.24186690004892328,0.19411480475880957,0.2893036403313023,0.1,50,17,21387,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.6762608854525866,0.6301164889149903,0.7214006626083956,0.5,50,17,21387,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.3351072099265163,0.2798826906631316,0.388294564731645,0.0,50,17,21387,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.2468029592335952,0.19411480475880957,0.3005300615938932,0.1,49,17,21363,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.6781573661080816,0.6302215489652624,0.7283909456418944,0.5,49,17,21363,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.34118304473424466,0.2810206483876959,0.3974228641291151,0.0,49,17,21363,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.25133359264695176,0.19928783382473053,0.30741243585737216,0.1,45,16,21214,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.6753118920827872,0.6217588229133779,0.730899219568865,0.5,45,16,21214,7,7
+HEAD50_7,head-group cluster 0.5,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.3392148641461847,0.2723929037521804,0.39956955510232417,0.0,45,16,21214,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.16566889714469668,0.12834482299046812,0.2128291420203257,0.1,69,26,52257,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.6022127146381119,0.5630914769937625,0.648820855507144,0.5,69,26,52257,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.21031859664417224,0.14089641780314788,0.2874723210081171,0.0,69,26,52257,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.15047202883309202,0.11583734424282865,0.19271647877376594,0.1,66,26,52225,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.5903986920252439,0.5494321483051132,0.6323775651299998,0.5,66,26,52225,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.1980227946481362,0.13018535051684066,0.2701275101109102,0.0,66,26,52225,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.1367928048868399,0.10497860571474273,0.16168775983406838,0.1,62,24,52129,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.5863921560268724,0.5431674245347086,0.6258221639642727,0.5,62,24,52129,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.19333019313068447,0.12132876502707393,0.27065807526270824,0.0,62,24,52129,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.14440620882428204,0.1193345313710233,0.16727448287443114,0.1,57,22,51947,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.5926114184152288,0.5525010897269631,0.6307866522341721,0.5,57,22,51947,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.18468502535212347,0.12165569032693263,0.25390559720642714,0.0,57,22,51947,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.15982798574284604,0.11851635400962379,0.20143476172179384,0.1,54,20,21431,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6039283267966498,0.5584826354744575,0.6504124950699571,0.5,54,20,21431,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.18291206027061946,0.09727474182544041,0.25761776511211154,0.0,54,20,21431,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.15261422460227375,0.11859698004459182,0.1799700032544547,0.1,50,17,21387,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.5981895626373516,0.5501290183410154,0.6421322833871635,0.5,50,17,21387,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.18596286849182533,0.10496687655466334,0.2626835445484154,0.0,50,17,21387,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.14892607952612966,0.11859698004459182,0.17237314296546064,0.1,49,17,21363,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.5965086240063677,0.5498016703728085,0.6399803246971753,0.5,49,17,21363,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.183369386659804,0.10445633833558185,0.2608550695125901,0.0,49,17,21363,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.15660839770623006,0.13364455312017634,0.17813013937450448,0.1,45,16,21214,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.601818010363962,0.5551752646184602,0.6405037403640276,0.5,45,16,21214,7,7
+LAB7,whole laboratory,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.18076216471003106,0.10248382108605571,0.2545445166699755,0.0,45,16,21214,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.17475977779210747,0.13086532113332472,0.22270501873237897,0.1,69,26,52257,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6150967901791874,0.5820397022831513,0.6528800691763803,0.5,69,26,52257,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.19592922546929661,0.1415257427752392,0.2636671647202821,0.0,69,26,52257,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.14482461617659723,0.11232628507336806,0.16996920880101998,0.1,66,26,52225,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.5983587654903626,0.57129642665028,0.6238349263345617,0.5,66,26,52225,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.1864439074232975,0.13558081830991547,0.24622160772073576,0.0,66,26,52225,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.13400684947831315,0.10100571575356689,0.15777768027025996,0.1,62,24,52129,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.5991056273021661,0.5767242116891179,0.6213910322458779,0.5,62,24,52129,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.19578577798456093,0.15234293150440184,0.2485490632903416,0.0,62,24,52129,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.14186320079707357,0.11453295961554076,0.16508930079146064,0.1,57,22,51947,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.5966935501842757,0.5728079498649054,0.6194230117913987,0.5,57,22,51947,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.1885170572374373,0.14535435395174556,0.24675007160897056,0.0,57,22,51947,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.13970776448645955,0.10108626832721815,0.1726598249354521,0.1,54,20,21431,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.6039959620608788,0.576219545210631,0.6428223406601878,0.5,54,20,21431,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.1865745707122724,0.13381118750846033,0.2645585751837325,0.0,54,20,21431,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.1408843856453763,0.10751473932402797,0.17058466536850575,0.1,50,17,21387,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.5934823056924157,0.5668610786636311,0.6289761203246031,0.5,50,17,21387,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.1717110335462697,0.11866176927571695,0.24447217399195006,0.0,50,17,21387,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.1369568561007241,0.1036398286092836,0.16777917453615576,0.1,49,17,21363,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.5968073414094944,0.568283528557183,0.6305872970695159,0.5,49,17,21363,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.18236707061065677,0.12752628902099672,0.25156675032765113,0.0,49,17,21363,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.14419252726029466,0.11354645835906786,0.17383522933269233,0.1,45,16,21214,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.5952517464026587,0.5684761540051909,0.6277934409531777,0.5,45,16,21214,7,7
+LAB7,whole laboratory,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.17640284862106853,0.1229358303578708,0.2476380100471863,0.0,45,16,21214,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,cap10,0.15458692426566958,0.1142051098197992,0.2094645148359294,0.1,69,26,52257,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,hitpct,0.6022502228189931,0.574563354797036,0.6344785454734215,0.5,69,26,52257,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,rho,0.16878966051718264,0.10504542011480393,0.24070453273728104,0.0,69,26,52257,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,cap10,0.1464620874898667,0.11030051529700945,0.19555823731246819,0.1,66,26,52225,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,hitpct,0.5934682081537407,0.567766060225713,0.6223606978673661,0.5,66,26,52225,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,rho,0.17193118452073303,0.10799937318090067,0.24578333223242502,0.0,66,26,52225,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,cap10,0.13574996410211618,0.10623034604574695,0.1720447046259754,0.1,62,24,52129,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,hitpct,0.5921373040202904,0.5710016913069484,0.6170736929864514,0.5,62,24,52129,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,rho,0.1758150145482551,0.11212379683147347,0.25688105507435266,0.0,62,24,52129,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,cap10,0.1476578556900211,0.11924922080980124,0.18163957875644748,0.1,57,22,51947,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,hitpct,0.6019409853249632,0.5822129979309538,0.6268642847533279,0.5,57,22,51947,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,rho,0.18374717701719687,0.1305781155250745,0.26071724515786154,0.0,57,22,51947,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,cap10,0.14032543090221655,0.10119231985208214,0.1927323295521672,0.1,54,20,21431,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,hitpct,0.5955855262764943,0.5704057927542824,0.6293631517623562,0.5,54,20,21431,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,rho,0.15234129029592916,0.09141649672908042,0.24197626985771334,0.0,54,20,21431,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,cap10,0.13155146537439388,0.10133092982263957,0.16827790338254237,0.1,50,17,21387,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,hitpct,0.5869444895907351,0.5664368464674213,0.6127741144743261,0.5,50,17,21387,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,rho,0.13551693850794846,0.07648923666719801,0.21754282631523306,0.0,50,17,21387,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,cap10,0.1274334680691094,0.0973996478824481,0.165621582442376,0.1,49,17,21363,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,hitpct,0.5853175063851038,0.5633106272850084,0.6127741144743261,0.5,49,17,21363,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,rho,0.13308294523881167,0.06941087254394425,0.2175164022476956,0.0,49,17,21363,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,cap10,0.13876088745303022,0.10951504729107547,0.17645772996471218,0.1,45,16,21214,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,hitpct,0.5924589487048593,0.57084389622569,0.6213119540776424,0.5,45,16,21214,7,7
+LAB7,whole laboratory,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,rho,0.14652120123316256,0.08256213772051532,0.2322657082382736,0.0,45,16,21214,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,cap10,0.13339864217507988,0.10139625143360619,0.1800866285739436,0.1,69,26,52257,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,hitpct,0.5373627509494436,0.5043403946797099,0.5785532793741713,0.5,69,26,52257,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,rho,0.08671423407483955,0.04138513660321025,0.1406883433219225,0.0,69,26,52257,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,cap10,0.12431070166788656,0.1006944398611373,0.15459638282315236,0.1,66,26,52225,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,hitpct,0.5289370908686332,0.5023563666379228,0.5613003958161501,0.5,66,26,52225,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,rho,0.06787271630962241,0.02293000716316486,0.12063336723991101,0.0,66,26,52225,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,cap10,0.12829848887226633,0.10481248070817155,0.16230442750462012,0.1,62,24,52129,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,hitpct,0.5327887669820217,0.5047616116923047,0.5693954686434683,0.5,62,24,52129,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,rho,0.07114822459625343,0.028216454724186116,0.1287972491434974,0.0,62,24,52129,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,cap10,0.12931882415345927,0.10820659064394095,0.1609943000080509,0.1,57,22,51947,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,hitpct,0.5310168727162933,0.498589519912243,0.5702399853473799,0.5,57,22,51947,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,rho,0.08013966466775392,0.03369203877677651,0.15292020192787684,0.0,57,22,51947,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,cap10,0.15970727349416222,0.11982776521238045,0.2317905758608516,0.1,54,20,21431,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,hitpct,0.5552534957429892,0.5196455130934506,0.6127663691287208,0.5,54,20,21431,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,rho,0.0648346665415333,0.018766908875631604,0.13154131374339043,0.0,54,20,21431,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,cap10,0.12248385537369516,0.09821505863175707,0.1558472305829694,0.1,50,17,21387,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,hitpct,0.5294465026751556,0.5045838622112386,0.5682324662828425,0.5,50,17,21387,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,rho,0.04397481981823593,0.0023219046913336952,0.08972640722312805,0.0,50,17,21387,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,cap10,0.11818080480309029,0.08920912543664486,0.1558472305829694,0.1,49,17,21363,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,hitpct,0.5252288576050339,0.49487352336906365,0.5671150850391387,0.5,49,17,21363,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,rho,0.038075459441855655,-0.005931912553348518,0.08812514190914443,0.0,49,17,21363,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,cap10,0.12424132078558721,0.10077432924670683,0.15807142606366736,0.1,45,16,21214,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,hitpct,0.5249282070622564,0.48638397556729895,0.5727706506762207,0.5,45,16,21214,7,7
+LAB7,whole laboratory,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,rho,0.03695948955322045,-0.012026023003985429,0.10553436131555982,0.0,45,16,21214,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.33166913533151043,0.2754262768680909,0.3905284788780583,0.1,69,26,52257,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.7394289588765225,0.7033324363530958,0.7707036460865232,0.5,69,26,52257,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.46138963639151054,0.4023850989354973,0.5164800499309142,0.0,69,26,52257,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.33159348996779126,0.2747828938281911,0.3872397544452104,0.1,66,26,52225,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.7368823413047941,0.6980572154224158,0.7689367986816377,0.5,66,26,52225,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.4680527302540998,0.4068399854453006,0.521727777613752,0.0,66,26,52225,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.3255672635141004,0.26503915065784217,0.3797820231083863,0.1,62,24,52129,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.7398383107557607,0.694585297992652,0.7781473039925728,0.5,62,24,52129,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.4778881568952862,0.4089076040877773,0.5343096850812342,0.0,62,24,52129,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.33307316382235486,0.27544605529446337,0.39366533835328804,0.1,57,22,51947,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.7426834730806859,0.6988147870517396,0.7801417079669472,0.5,57,22,51947,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.470906003359823,0.39632325555314246,0.53308751236341,0.0,57,22,51947,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.32036895379952274,0.27295926180434976,0.3649867174612811,0.1,54,20,21431,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.7432302191546106,0.7050760780957598,0.7717137325574678,0.5,54,20,21431,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.48638949800145004,0.4368919801507615,0.5276395943319325,0.0,54,20,21431,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.34599847010348456,0.30855953420149623,0.39996230828134594,0.1,50,17,21387,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.7580977275960703,0.7336677598420738,0.7855165241997991,0.5,50,17,21387,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.5029556694965778,0.45943760734056627,0.5486688440747788,0.0,50,17,21387,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.3530596633709026,0.3092977625568935,0.4055320323589232,0.1,49,17,21363,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.7650657084313641,0.733679357096453,0.7966069637594217,0.5,49,17,21363,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.5152963796992586,0.46408679895227234,0.5638007286751198,0.0,49,17,21363,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.36147978159646427,0.31603820266174165,0.42122426039456473,0.1,45,16,21214,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.7690232155075181,0.7384325000461655,0.8035519009502073,0.5,45,16,21214,7,7
+MOL7,exact molecule,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.5125267410520158,0.45710294752319125,0.5625743244032742,0.0,45,16,21214,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.3142486458517203,0.26832216794653246,0.35392660487515776,0.1,69,26,52257,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.7297828281444078,0.6956953738001974,0.7597587185755447,0.5,69,26,52257,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.47607378531206457,0.4170799238145999,0.5312661370753009,0.0,69,26,52257,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.31338116005710154,0.26615782284652945,0.3565941785157221,0.1,66,26,52225,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.732858356145462,0.6977692729255607,0.762332022736869,0.5,66,26,52225,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.478044536188724,0.4193346446646978,0.5342930387611786,0.0,66,26,52225,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.3263412348994952,0.2729777196022686,0.3694823757119003,0.1,62,24,52129,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.7407891819899722,0.702733760709474,0.7740356533957456,0.5,62,24,52129,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.48846066030974206,0.4162737272369353,0.5538368120021259,0.0,62,24,52129,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.3330378344520825,0.278110045285646,0.37977373335739245,0.1,57,22,51947,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.7454449615688602,0.7071172073004715,0.780901798483442,0.5,57,22,51947,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.48270765389934334,0.4084517011519914,0.5468237383703675,0.0,57,22,51947,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.33616566590974045,0.2884223047821057,0.3804789003995082,0.1,54,20,21431,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.7429140794706153,0.7061463198615705,0.7725229068467319,0.5,54,20,21431,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.4917727789215252,0.4279614064366301,0.5423851900606721,0.0,54,20,21431,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.36305891918251965,0.3273970426473964,0.41288154905368074,0.1,50,17,21387,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.7570290240100828,0.7295883861393505,0.7868710875402917,0.5,50,17,21387,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.5135528296734756,0.45927201213512464,0.5699834713515571,0.0,50,17,21387,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.3704682848801221,0.3298851416464315,0.41880955247737667,0.1,49,17,21363,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.7631248544320571,0.7295883861393505,0.7973426162058365,0.5,49,17,21363,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.5245303940767497,0.4598097627596525,0.5894333228228558,0.0,49,17,21363,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.3759913916842811,0.32790574168995174,0.4370046147063737,0.1,45,16,21214,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.7684210930455302,0.7318167879260837,0.8091083003418597,0.5,45,16,21214,7,7
+MOL7,exact molecule,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.5225106937857645,0.4529869250602843,0.589595456879115,0.0,45,16,21214,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,cap10,0.26557830147033384,0.21586933671507616,0.30719652250638585,0.1,69,26,52257,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,hitpct,0.6842190302754352,0.6354749144610884,0.7181343665156282,0.5,69,26,52257,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,rho,0.3439603007811389,0.257668279015724,0.40722629216538414,0.0,69,26,52257,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,cap10,0.26249852729474293,0.21235069128640974,0.30430419124199426,0.1,66,26,52225,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,hitpct,0.689975542670875,0.6469726196851339,0.7209762888003312,0.5,66,26,52225,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,rho,0.35861093707546227,0.2749434375381168,0.4162167384810571,0.0,66,26,52225,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,cap10,0.27540165808795225,0.21772976743806172,0.3198265543278401,0.1,62,24,52129,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,hitpct,0.702249950441756,0.6562954020493592,0.7332351835213131,0.5,62,24,52129,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,rho,0.3853143903721908,0.30713640755283456,0.4371436802262579,0.0,62,24,52129,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,cap10,0.2925421544114568,0.2349060004757316,0.339988561586329,0.1,57,22,51947,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,hitpct,0.7121650903398029,0.6656280199898219,0.7439210445425802,0.5,57,22,51947,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,rho,0.3896477372493991,0.3108569746256769,0.4433522711427314,0.0,57,22,51947,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,cap10,0.27706497510171796,0.2251025091616252,0.31708133854110154,0.1,54,20,21431,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,hitpct,0.7093096808535235,0.6528541086884809,0.7410349483855281,0.5,54,20,21431,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,rho,0.3946861528448138,0.31285646332429606,0.4469686391870056,0.0,54,20,21431,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,cap10,0.2992301731098554,0.2556551529229314,0.3404093728101426,0.1,50,17,21387,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,hitpct,0.7219180916854419,0.6845817902015822,0.7478394682273282,0.5,50,17,21387,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,rho,0.41441489122624503,0.34873591450374936,0.4611378658630244,0.0,50,17,21387,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,cap10,0.30533691133658714,0.25757715760866534,0.34797638612069565,0.1,49,17,21363,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,hitpct,0.7244629053479565,0.6857224595622491,0.7536389056657701,0.5,49,17,21363,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,rho,0.41928759974284097,0.3507922677938246,0.46711778270916815,0.0,49,17,21363,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,cap10,0.32358908123317265,0.2697358825020083,0.3715370240464386,0.1,45,16,21214,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,hitpct,0.7392298895490236,0.7039511994065549,0.7696875288489865,0.5,45,16,21214,7,7
+MOL7,exact molecule,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,rho,0.4317040957587423,0.36732815727529844,0.47879750443300095,0.0,45,16,21214,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,cap10,0.31632397007066665,0.25665455892268657,0.37269869791348825,0.1,69,26,52257,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,hitpct,0.7089508046693362,0.6649526656939595,0.7414353522930272,0.5,69,26,52257,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,rho,0.4076571595297725,0.31868790864523633,0.4759203050143473,0.0,69,26,52257,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,cap10,0.3155508171950909,0.25927189225137076,0.3724333168336755,0.1,66,26,52225,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,hitpct,0.7141097255427358,0.6715481708625023,0.7460547678631151,0.5,66,26,52225,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,rho,0.4146839445562095,0.32142798500144854,0.4811387361621103,0.0,66,26,52225,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,cap10,0.3197799021754193,0.25835950967816984,0.3695735686680152,0.1,62,24,52129,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,hitpct,0.7211968523997344,0.6768612200060089,0.7532334356016828,0.5,62,24,52129,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,rho,0.44908154983483106,0.35733227446088467,0.5136172777656324,0.0,62,24,52129,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,cap10,0.33321088774636254,0.26829634179744316,0.38636924493151686,0.1,57,22,51947,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,hitpct,0.726234582239765,0.6800031695554091,0.7592639295905169,0.5,57,22,51947,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,rho,0.4585869118499987,0.3684844625471776,0.5220308933706849,0.0,57,22,51947,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,cap10,0.34426780735674,0.2844402137254586,0.40096691463987094,0.1,54,20,21431,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,hitpct,0.730653386002197,0.6890873865833884,0.757752081397108,0.5,54,20,21431,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,rho,0.45346037038479314,0.3735711292478076,0.5117800458842823,0.0,54,20,21431,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,cap10,0.35180923194527913,0.3010811847596472,0.400841078124829,0.1,50,17,21387,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,hitpct,0.7416056568823727,0.7138401624392685,0.7653603995733668,0.5,50,17,21387,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,rho,0.48015678043515697,0.42059693238815776,0.536946391458154,0.0,50,17,21387,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,cap10,0.3589890121890603,0.3076896427199349,0.40639809024215073,0.1,49,17,21363,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,hitpct,0.7485205115579766,0.717054054510465,0.7754525266190685,0.5,49,17,21363,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,rho,0.4953684982257591,0.42810511009271307,0.5524205491484366,0.0,49,17,21363,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,cap10,0.37645470216142124,0.32015573876498216,0.42093852202084103,0.1,45,16,21214,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,hitpct,0.7540631137404155,0.7164816656365004,0.7797914848158949,0.5,45,16,21214,7,7
+MOL7,exact molecule,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,rho,0.5024569760982456,0.43459964845760457,0.5589244705853107,0.0,45,16,21214,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.35497137692877956,0.3102679938219317,0.40100996116224574,0.1,69,26,52257,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.7541375886321317,0.7294307811316607,0.77730710344474,0.5,69,26,52257,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.501474856526346,0.46455570122865336,0.5331446327272092,0.0,69,26,52257,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.35595492436493625,0.31533364156567384,0.40127373762430274,0.1,66,26,52225,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.7539813082256032,0.7311200599691584,0.7744500365939578,0.5,66,26,52225,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.5102533275991386,0.47564282650883977,0.542522282525546,0.0,66,26,52225,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.3547262098078353,0.31643793554762195,0.39499627875779125,0.1,62,24,52129,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.7585183340848416,0.734745543856642,0.7766653866341211,0.5,62,24,52129,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.5202014523631513,0.49059864344011156,0.5509455358712746,0.0,62,24,52129,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.3756086258728501,0.3319471094814906,0.42285970740939766,0.1,57,22,51947,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.7703509673043221,0.7469353125310274,0.7924787470909729,0.5,57,22,51947,7,7
+RAND7,random,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.5277342262865893,0.49630383310510756,0.5639631141845839,0.0,57,22,51947,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.3434644310726583,0.2936802422265256,0.39877620767380484,0.1,54,20,21431,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.749804619344394,0.709408204671335,0.7790481620221384,0.5,54,20,21431,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.511526832706738,0.4646216854231219,0.5569798545988379,0.0,54,20,21431,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.35094158555847094,0.3126094171124151,0.4024713476016645,0.1,50,17,21387,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.7620238373767941,0.741474686528082,0.7891848506955871,0.5,50,17,21387,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.5126589084392469,0.4742264278013042,0.5548513926542149,0.0,50,17,21387,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.3581036587331336,0.31759329104923845,0.4068044219825231,0.1,49,17,21363,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.7670878159173635,0.7450033353357353,0.7918098343405873,0.5,49,17,21363,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.5202109535981667,0.4793730433858837,0.5613081902488635,0.0,49,17,21363,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.37993509506496764,0.3301558479504365,0.4473547649769542,0.1,45,16,21214,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.7753902595273023,0.7500390412198031,0.805387556774175,0.5,45,16,21214,7,7
+RAND7,random,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.5299134221165038,0.4893301199533895,0.5742684042170522,0.0,45,16,21214,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.3309307929221906,0.2789619393551712,0.3769447521952449,0.1,69,26,52257,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.7422868425088316,0.7069866156303508,0.7704314435997746,0.5,69,26,52257,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.49746305923067546,0.44268549087013587,0.5432489493450682,0.0,69,26,52257,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.34597310169138107,0.3011462533498022,0.3894897109616645,0.1,66,26,52225,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.7560547017413267,0.733844204274794,0.7792796810600723,0.5,66,26,52225,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.5195531773900257,0.48538394598197254,0.5526761921605731,0.0,66,26,52225,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.35619717276824436,0.3104330191932142,0.39561713781132,0.1,62,24,52129,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.7595710743745784,0.7325590114161427,0.7834776396863621,0.5,62,24,52129,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.5293039556750058,0.489316665438429,0.5705974365273621,0.0,62,24,52129,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.36872908850814884,0.32355359729085087,0.41520566146875704,0.1,57,22,51947,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.7712942956570575,0.7466726058368265,0.7985714854301487,0.5,57,22,51947,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.5353691478202378,0.4929364146039747,0.5797470860496281,0.0,57,22,51947,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.3641821549206674,0.3199666906534733,0.4216902044776881,0.1,54,20,21431,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.7531820208443889,0.7173939793749853,0.7885099832252495,0.5,54,20,21431,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.517255952616339,0.45766016752383004,0.5763307093295932,0.0,54,20,21431,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.3633167273143208,0.3270425490146374,0.4159905934534495,0.1,50,17,21387,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.7585880976634551,0.7371732088835272,0.7889844590125046,0.5,50,17,21387,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.5204779206671379,0.47725649235362466,0.5710867060248657,0.0,50,17,21387,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.37073135440236815,0.3308919241500512,0.425054139871281,0.1,49,17,21363,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.7647157459150904,0.7402588305035085,0.7954958569854106,0.5,49,17,21363,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.5335843910977894,0.4833198857101738,0.5845442258846432,0.0,49,17,21363,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.37924080812702304,0.3339629928798777,0.44053663487351014,0.1,45,16,21214,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.774413362132608,0.7447191329484397,0.8127733486955229,0.5,45,16,21214,7,7
+RAND7,random,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.5394365371537659,0.48338023217107035,0.5951514445938273,0.0,45,16,21214,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,cap10,0.3194747151380218,0.2718483664561876,0.3620780568467106,0.1,69,26,52257,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,hitpct,0.7225816329413246,0.690338623218095,0.7494127314666116,0.5,69,26,52257,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),8,rho,0.45397565327088957,0.4050376946676326,0.49189193242785123,0.0,69,26,52257,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,cap10,0.3188447779473258,0.2762292927331353,0.36040071612162927,0.1,66,26,52225,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,hitpct,0.7262251506921011,0.6964058267926053,0.7506870329672152,0.5,66,26,52225,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),20,rho,0.4604235824140567,0.4136779861221724,0.4965688900457432,0.0,66,26,52225,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,cap10,0.32328637652457265,0.2804268999292759,0.3592681740996894,0.1,62,24,52129,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,hitpct,0.7322435594583777,0.7048225128905794,0.7549038995463837,0.5,62,24,52129,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),30,rho,0.4715795818038959,0.4265733707532158,0.5103460802634223,0.0,62,24,52129,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,cap10,0.3422881054594767,0.30125040198698555,0.38354779848593623,0.1,57,22,51947,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,hitpct,0.7480139677607611,0.7231127048365227,0.7731604016616576,0.5,57,22,51947,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),row (the ladder's unit),50,rho,0.48428491263608653,0.4406903583923341,0.524556562797309,0.0,57,22,51947,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,cap10,0.305755396241712,0.24724599228633606,0.3464695048182837,0.1,54,20,21431,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,hitpct,0.7244577945910615,0.6881989654941851,0.7506895850466906,0.5,54,20,21431,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,8,rho,0.4697996468965865,0.41436446315090253,0.5149709863996674,0.0,54,20,21431,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,cap10,0.3302158279410489,0.28898947395977037,0.3730275510307318,0.1,50,17,21387,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,hitpct,0.7372780545219828,0.7133857645100719,0.7634528740892618,0.5,50,17,21387,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,20,rho,0.4716633389280338,0.4176330638179027,0.5204497859387344,0.0,50,17,21387,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,cap10,0.3369549264704581,0.2930018009428004,0.38058526077733196,0.1,49,17,21363,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,hitpct,0.7401363368138147,0.7152665986372199,0.7649832282905324,0.5,49,17,21363,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,30,rho,0.4810406741501676,0.42611068182888884,0.5262067028722311,0.0,49,17,21363,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,cap10,0.35690647549005433,0.3053887712652355,0.4005089356759557,0.1,45,16,21214,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,hitpct,0.7542965674164288,0.7248623186323816,0.7808390784682828,0.5,45,16,21214,7,7
+RAND7,random,pub_agile_mordred,AGILE (graph encoder + Mordred),one row per lipid per experiment,50,rho,0.49296938913745236,0.4383031896258976,0.5369067395908951,0.0,45,16,21214,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,cap10,0.33156812734750984,0.27350282695724415,0.38207677258359346,0.1,69,26,52257,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,hitpct,0.7440189440575745,0.7118070785770646,0.7753978070533192,0.5,69,26,52257,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),8,rho,0.48605022208218873,0.435385639665563,0.5296660150411127,0.0,69,26,52257,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,cap10,0.34663940586330577,0.29283898475134834,0.3950271811582267,0.1,66,26,52225,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,hitpct,0.7476726977130842,0.723038472301505,0.7744667196143374,0.5,66,26,52225,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),20,rho,0.49106035270894816,0.44680341387056216,0.5292112228407919,0.0,66,26,52225,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,cap10,0.3488419481770675,0.296864611220499,0.3918810014828938,0.1,62,24,52129,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,hitpct,0.7486799565858518,0.7238322309476083,0.7694121703233008,0.5,62,24,52129,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),30,rho,0.5048068491633043,0.4599554702431683,0.5438911845668778,0.0,62,24,52129,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,cap10,0.3633602477247635,0.3090658776419664,0.4065133922992511,0.1,57,22,51947,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,hitpct,0.7558631152214212,0.7338197851735612,0.7786113122835567,0.5,57,22,51947,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),row (the ladder's unit),50,rho,0.5153877214354194,0.4728934210275546,0.5536217050029179,0.0,57,22,51947,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,cap10,0.36205394145052366,0.3051530815932956,0.42568318399085303,0.1,54,20,21431,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,hitpct,0.7451054395751948,0.7135595363390719,0.7771522239620722,0.5,54,20,21431,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,8,rho,0.5117277969803222,0.4549703088947402,0.5675282458812465,0.0,54,20,21431,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,cap10,0.36101825676656546,0.30317565185560885,0.41918745207380387,0.1,50,17,21387,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,hitpct,0.745471450498786,0.7201128022065287,0.7739655785502578,0.5,50,17,21387,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,20,rho,0.4994865335592608,0.44419218366212115,0.5494645454200491,0.0,50,17,21387,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,cap10,0.3683859762924137,0.3129808211811451,0.42271783955830117,0.1,49,17,21363,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,hitpct,0.7550162193298272,0.7324797222039477,0.7778636360939316,0.5,49,17,21363,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,30,rho,0.5151637210232032,0.46258024467858755,0.5553701928639275,0.0,49,17,21363,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,cap10,0.3837239889998875,0.323855095421106,0.4399018063162806,0.1,45,16,21214,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,hitpct,0.7619612043201173,0.7339096981006618,0.7857203185629056,0.5,45,16,21214,7,7
+RAND7,random,pub_lion,LiON recipe (chemprop),one row per lipid per experiment,50,rho,0.5266467366983241,0.4770359631214051,0.5683795800346603,0.0,45,16,21214,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),8,cap10,0.2107207935935762,0.16340979419319993,0.26000132494588635,0.1,69,26,52257,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),8,hitpct,0.6523489723053194,0.6073416065588337,0.6949053535673361,0.5,69,26,52257,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),8,rho,0.31188152608067976,0.24910889749409273,0.3656184977413813,0.0,69,26,52257,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),20,cap10,0.2202990114841933,0.17427775092741865,0.27224002019829324,0.1,66,26,52225,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),20,hitpct,0.6629240633329716,0.6214803383474146,0.7039431718601108,0.5,66,26,52225,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),20,rho,0.3338731680021736,0.2801458788284349,0.3817672757681241,0.0,66,26,52225,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),30,cap10,0.21435056061220578,0.1668482534856556,0.2593229138943536,0.1,62,24,52129,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),30,hitpct,0.6607351737511084,0.6236056363645203,0.6964453704504822,0.5,62,24,52129,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),30,rho,0.3426067395804843,0.296156494767767,0.38940764434226866,0.0,62,24,52129,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),50,cap10,0.2173637676834519,0.16597168333910195,0.26367797450079883,0.1,57,22,51947,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),50,hitpct,0.6630358753393493,0.6206581497950625,0.701066502846956,0.5,57,22,51947,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),row (the ladder's unit),50,rho,0.34187697932487043,0.283169417271208,0.39537896662265437,0.0,57,22,51947,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,cap10,0.2274556815893797,0.18123868273969632,0.2706759476799749,0.1,54,20,21431,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,hitpct,0.6647406355848785,0.6148263651349741,0.7072353863787055,0.5,54,20,21431,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,8,rho,0.3187425873491024,0.23819023481855073,0.37361638773400346,0.0,54,20,21431,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,cap10,0.23565213611653005,0.18710280398577664,0.2817416748226425,0.1,50,17,21387,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,hitpct,0.6774501894619717,0.6314073405023075,0.7198137816662975,0.5,50,17,21387,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,20,rho,0.3522942066580568,0.3001359871084525,0.404791114927673,0.0,50,17,21387,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,cap10,0.2404613633842143,0.18739879398798695,0.29467988620501,0.1,49,17,21363,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,hitpct,0.6756861343716263,0.6311565941846877,0.7186419724109947,0.5,49,17,21363,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,30,rho,0.3524918701479727,0.2995744980734039,0.40560652877435055,0.0,49,17,21363,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,cap10,0.2429468179072556,0.18554408052091176,0.300154715727352,0.1,45,16,21214,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,hitpct,0.6786964676874955,0.6299928498798006,0.7235274656495276,0.5,45,16,21214,7,7
+TAIL60_7,tail cluster 0.6,mse,pooled MSE (XGBoost),one row per lipid per experiment,50,rho,0.35305462746209554,0.2931549389275977,0.4165152474683899,0.0,45,16,21214,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,cap10,0.23071258901696143,0.18312918808239595,0.27886616967292627,0.1,69,26,52257,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,hitpct,0.6588198017401229,0.6187968868130925,0.7027494239707167,0.5,69,26,52257,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),8,rho,0.31525589031872947,0.25217029210693587,0.37590286068577283,0.0,69,26,52257,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,cap10,0.22604800972985362,0.17821181494407393,0.2738009067172603,0.1,66,26,52225,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,hitpct,0.6600471481002111,0.6189856552054207,0.7042029449923878,0.5,66,26,52225,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),20,rho,0.337633956492966,0.28337556783726287,0.3928227546155991,0.0,66,26,52225,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,cap10,0.2374059458414571,0.18453139874461078,0.2877772727465522,0.1,62,24,52129,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,hitpct,0.6604877645845736,0.6156497060820657,0.7088432941739681,0.5,62,24,52129,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),30,rho,0.3532582151623482,0.29592882288231415,0.4152086917371812,0.0,62,24,52129,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,cap10,0.24799711068135097,0.1869412738879779,0.30755169337067867,0.1,57,22,51947,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,hitpct,0.6684818759946395,0.6205635616699424,0.7148179817937692,0.5,57,22,51947,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",row (the ladder's unit),50,rho,0.35001638710214517,0.27852917867590327,0.41409819381480195,0.0,57,22,51947,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,cap10,0.24822236716554608,0.19694501795877245,0.29473994527121555,0.1,54,20,21431,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,hitpct,0.6616080991066546,0.6083191329372122,0.7085080609433148,0.5,54,20,21431,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,8,rho,0.3340829439320633,0.2519234762587464,0.3947416001455859,0.0,54,20,21431,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,cap10,0.26808015653878975,0.2221618616633346,0.3138490912231822,0.1,50,17,21387,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,hitpct,0.6827185652170052,0.6349925494906208,0.7291929954481507,0.5,50,17,21387,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,20,rho,0.3699890666261155,0.307146777827096,0.43601871320253804,0.0,50,17,21387,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,cap10,0.2735511801416222,0.2221618616633346,0.3287798346278584,0.1,49,17,21363,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,hitpct,0.6858806221035201,0.6350514994497156,0.7340540340709619,0.5,49,17,21363,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,30,rho,0.3791015320497186,0.30948147309944013,0.4492627040157112,0.0,49,17,21363,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,cap10,0.28786684059865525,0.23019778266857385,0.3573804915687417,0.1,45,16,21214,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,hitpct,0.693598032431694,0.6415670925071082,0.7489339345561371,0.5,45,16,21214,7,7
+TAIL60_7,tail cluster 0.6,mse_ew=1,"MSE, experiment-equal training weights (XGBoost)",one row per lipid per experiment,50,rho,0.3785182723352432,0.305222152494193,0.45913898754378146,0.0,45,16,21214,7,7

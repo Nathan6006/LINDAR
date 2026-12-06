@@ -1,0 +1,120 @@
+{
+ "_meta": {
+  "rows": 52543,
+  "benchmarks": [
+   "dlin-mc3-dma",
+   "sm-102",
+   "alc-0315",
+   "ckk-e12",
+   "c12-200",
+   "200c12"
+  ],
+  "question": "of the test rows whose lipid IS in training, what fraction are field benchmarks?"
+ },
+ "benchmark_name_coverage": {
+  "dlin-mc3-dma": 8435,
+  "sm-102": 2771,
+  "alc-0315": 578,
+  "ckk-e12": 464,
+  "c12-200": 1023,
+  "200c12": 1
+ },
+ "benchmark_raw_spellings": {
+  "dlin-mc3-dma": [
+   "DLin-MC3-DMA"
+  ],
+  "sm-102": [
+   "SM-102"
+  ],
+  "alc-0315": [
+   "ALC-0315"
+  ],
+  "ckk-e12": [
+   "CKK-E12"
+  ],
+  "c12-200": [
+   "C12-200"
+  ],
+  "200c12": [
+   "200C12"
+  ]
+ },
+ "random": {
+  "overlap_pct": 64.7,
+  "overlap_pct_fold_mean": 64.7,
+  "benchmark_share_of_overlap_pct": 39.0,
+  "non_benchmark_overlap_pct": 39.4,
+  "folds": 5
+ },
+ "lipid_disjoint": {
+  "overlap_pct": 0.0,
+  "overlap_pct_fold_mean": 0.0,
+  "benchmark_share_of_overlap_pct": null,
+  "non_benchmark_overlap_pct": 0.0,
+  "folds": 5
+ },
+ "LOSO": {
+  "overlap_pct": 29.3,
+  "overlap_pct_fold_mean": 20.4,
+  "benchmark_share_of_overlap_pct": 86.3,
+  "non_benchmark_overlap_pct": 4.0,
+  "folds": 70
+ },
+ "LOLO": {
+  "overlap_pct": 26.0,
+  "overlap_pct_fold_mean": 18.3,
+  "benchmark_share_of_overlap_pct": 97.2,
+  "non_benchmark_overlap_pct": 0.7,
+  "folds": 27
+ },
+ "per_experiment_LOSO_top": [
+  {
+   "experiment": "LC_2024",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 4680
+  },
+  {
+   "experiment": "LC_2024_2",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 432
+  },
+  {
+   "experiment": "LZ_2025",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 96
+  },
+  {
+   "experiment": "MY_2026",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 25
+  },
+  {
+   "experiment": "SL_2025",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 0.0,
+   "n": 465
+  },
+  {
+   "experiment": "SP_2020",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 20
+  },
+  {
+   "experiment": "WT_2026",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 2544
+  },
+  {
+   "experiment": "YZ_2022",
+   "overlap_pct": 100.0,
+   "benchmark_share_pct": 100.0,
+   "n": 1080
+  }
+ ]
+}

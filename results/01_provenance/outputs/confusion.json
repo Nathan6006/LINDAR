@@ -1,0 +1,54 @@
+{
+ "vitro|S+F+GC": {
+  "S": 51,
+  "n_records": 24441,
+  "n_errors": 246,
+  "accuracy": 0.989934945378667,
+  "errors_same_lab": 239,
+  "frac_errors_same_lab": 0.9715447154471545,
+  "expected_if_uniform_same_lab": 0.09341463414634148,
+  "errors_same_publication": 0,
+  "frac_errors_same_publication": 0.0,
+  "expected_if_uniform_same_pub": 0.0,
+  "n_labs": 18
+ },
+ "vitro|S": {
+  "S": 51,
+  "n_records": 24441,
+  "n_errors": 2502,
+  "accuracy": 0.8976310298269301,
+  "errors_same_lab": 2057,
+  "frac_errors_same_lab": 0.8221422861710631,
+  "expected_if_uniform_same_lab": 0.09669864108713029,
+  "errors_same_publication": 351,
+  "frac_errors_same_publication": 0.14028776978417265,
+  "expected_if_uniform_same_pub": 0.004348521183053558,
+  "n_labs": 18
+ },
+ "vivo|S+F+GC": {
+  "S": 28,
+  "n_records": 2179,
+  "n_errors": 78,
+  "accuracy": 0.9642037631941257,
+  "errors_same_lab": 72,
+  "frac_errors_same_lab": 0.9230769230769231,
+  "expected_if_uniform_same_lab": 0.1063627730294397,
+  "errors_same_publication": 0,
+  "frac_errors_same_publication": 0.0,
+  "expected_if_uniform_same_pub": 0.0,
+  "n_labs": 14
+ },
+ "vivo|S": {
+  "S": 28,
+  "n_records": 2179,
+  "n_errors": 223,
+  "accuracy": 0.8976594768242313,
+  "errors_same_lab": 167,
+  "frac_errors_same_lab": 0.7488789237668162,
+  "expected_if_uniform_same_lab": 0.06892542766982229,
+  "errors_same_publication": 88,
+  "frac_errors_same_publication": 0.39461883408071746,
+  "expected_if_uniform_same_pub": 0.014615512373359906,
+  "n_labs": 14
+ }
+}
