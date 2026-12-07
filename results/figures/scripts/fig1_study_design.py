@@ -141,7 +141,6 @@ def strip(xc, yc, scale, z, color, ms=1.7, jit=0.085):
 X1, CW, CHT = 0.24, 1.30, 0.38
 CY = [1.40, 0.90, 0.40]
 A.text(X1, AH - 0.02, "Published screens", **SUB)
-A.text(X1, AH - 0.16, "each lab: own model, own library", **SUBNOTE)
 cards = [("Laboratory A", "HeLa cells, library A"),
          ("Laboratory B", "DC2.4 cells, library B"),
          ("Laboratory C", "Mouse liver, library C")]
@@ -173,7 +172,6 @@ for ang in (30, 150, 270):
 # --- a2: z-scored strips, row-aligned with the cards
 X2, SC = 2.42, 0.16
 A.text(1.80, AH - 0.02, "Within-experiment z-score", **SUB)
-A.text(1.80, AH - 0.16, "mean 0, SD 1 before pooling", **SUBNOTE)
 for cy, c in zip(CY, LABC):
     arrow(X1 + CW + 0.03, cy, 1.84, cy)
     A.plot([X2 - 3 * SC, X2 + 3 * SC], [cy - 0.13, cy - 0.13], color=S.LIGHT, lw=S.LW_AXIS, zorder=1)
@@ -187,7 +185,6 @@ A.text(X2 + 3 * SC + 0.02, CY[2] - 0.185, "z", ha="left", va="top", fontsize=S.F
 # --- a3: same lipid, two libraries
 X3, SC3 = 3.80, 0.15
 A.text(3.24, AH - 0.02, "Library-composition shift", **SUB)
-A.text(3.24, AH - 0.16, "same lipid, different z", **SUBNOTE)
 for xd in (3.12, 4.42):
     A.plot([xd, xd], [0.18, AH - 0.04], color=S.FAINT, lw=S.LW_AXIS, zorder=0)
 for yc, kind, zref, ttl in ((1.32, "right", ILLUSTRATIVE_Z[0], "Exploratory library"),
@@ -382,8 +379,6 @@ for mi, m in enumerate(SIZE.index):                          # neutral key: shad
     yk = 0.97 - mi * 0.105
     B.add_patch(Rectangle((0.70, yk - 0.035), 0.03, 0.06, transform=B.transAxes, fc=S.tint(S.MID, shade[mi]), ec="none", clip_on=False))
     B.text(0.74, yk, m, transform=B.transAxes, ha="left", va="center", fontsize=S.FS_SMALL, color=S.INK)
-B.text(0.995, 0.60, f"Each LNP and lipid is counted once in Total;\n{shared_lnp:,} LNPs and {shared_lip:,} lipids occur in both arms",
-       transform=B.transAxes, ha="right", va="top", fontsize=S.FS_TINY, color=S.MID, linespacing=1.4)
 
 # ================================================================== c: experiments per year
 Cc = axin(5.45, R2T, 1.68, R2H)
@@ -396,10 +391,8 @@ for k, c_ in (("vitro", col["vitro"]), ("vivo", col["vivo"]), ("both", BOTHC)):
     Cc.bar(yrs, cnt[k], width=0.78, bottom=_bot, color=c_); _bot = _bot + cnt[k].values
 recent = int(cnt.loc[2023:].values.sum()); tot_e = int(cnt.values.sum())
 assert tot_e == n_exp
-Cc.text(0.02, 0.98, f"2023\u20132026: {recent} of {tot_e}\nexperiments", transform=Cc.transAxes, ha="left", va="top",
-        fontsize=S.FS_SMALL, color=S.MID, linespacing=1.4)
 for i_, (k, lab) in enumerate((("vitro", "In vitro only"), ("vivo", "In vivo only"), ("both", "Both arms"))):
-    yk = 0.66 - 0.115 * i_
+    yk = 0.90 - 0.115 * i_
     Cc.add_patch(Rectangle((0.03, yk - 0.035), 0.05, 0.075, transform=Cc.transAxes, fc=(col.get(k, BOTHC)), ec="none"))
     Cc.text(0.11, yk, lab, transform=Cc.transAxes, ha="left", va="center", fontsize=S.FS_SMALL, color=S.INK)
 Cc.set_xticks([2010, 2015, 2020, 2025]); Cc.set_ylim(0, (cnt.sum(axis=1)).max() * 1.12); Cc.set_xlim(yrs.min() - 0.8, yrs.max() + 0.8)
@@ -414,17 +407,7 @@ letter(0.02, CT - 0.26, "f", "Experiment sizes")
 for w in ("vitro", "vivo"):
     c = D[w].groupby("Experiment_ID").size().sort_values(ascending=False).values
     C.plot(np.arange(1, len(c) + 1), c, "o", ms=1.9, color=col[w], zorder=3)
-    C.axhline(np.median(c), color=S.tint(col[w], 0.35), lw=S.LW_RULE, ls="--", zorder=1)
-    if w == "vitro":
-        C.text(NXMAX - 1, np.median(c) * 1.2, f"median {int(np.median(c)):,}", fontsize=S.FS_SMALL, color=col[w], ha="right", va="bottom")
-        yv = 0.99
-    else:
-        C.text(1.5, np.median(c) / 1.2, f"median {int(np.median(c)):,}", fontsize=S.FS_SMALL, color=col[w], ha="left", va="top")
-        yv = 0.76
-    C.text(0.99, yv, f"{'In vitro' if w == 'vitro' else 'In vivo'}: n = {len(c)} experiments", transform=C.transAxes,
-           ha="right", va="top", fontsize=S.FS_SMALL, color=col[w])
-    C.text(0.99, yv - 0.095, f"range {c.min():,}\u2013{c.max():,} rows", transform=C.transAxes, ha="right", va="top",
-           fontsize=S.FS_TINY, color=col[w])
+    C.text(0.99, 0.99 if w == "vitro" else 0.88, "In vitro" if w == "vitro" else "In vivo", transform=C.transAxes, ha="right", va="top", fontsize=S.FS_SMALL, color=col[w])
 C.set_yscale("log"); C.set_ylim(5, 2.2e5); C.set_xlim(0, NXMAX)
 C.set_yticks([10, 100, 1000, 10000]); C.yaxis.set_major_formatter(thousands)
 C.yaxis.set_minor_formatter(plt.NullFormatter()); C.yaxis.set_minor_locator(plt.NullLocator())

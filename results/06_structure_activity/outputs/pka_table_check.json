@@ -1,0 +1,8 @@
+{
+ "lipids": 22208,
+ "with_consensus": 22135,
+ "without_consensus": 73,
+ "descriptor_model_only": 300,
+ "max_abs_consensus_minus_median": 1.7763568394002505e-15,
+ "molgpka_rows": 21835
+}

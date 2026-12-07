@@ -3,7 +3,7 @@
 a-c  levels on the four in vivo rungs (random rows, exact molecule, Butina 0.7, whole experiment) for within-experiment Spearman rho (primary), hit percentile and capture;
      the baseline alone has a leave-one-laboratory-out point (LiON and AGILE were not run there), drawn at a separate position and labelled baseline only
 
-Every plotted number is read from generalization_analysis/results/supp_vivo_data.csv (written by code/supp_vivo_cache.py); the script asserts the blocks,
+Every plotted number is read from results/figures/outputs/supp_vivo_data.csv (written by supp_vivo_cache.py); the script asserts the blocks,
 arms, rungs and n it uses. Chance lines are the in vivo values from the block "in vivo chance level". Nothing is typed in except layout.
 Run: python3 -I figures/scripts/fig_supp_vivo.py
 """
@@ -68,7 +68,7 @@ def xt(ax, names=True):
 
 
 # ================================================================== a-c: levels
-TOP, HT = 1.02, 2.28
+TOP, HT = 0.92, 2.28
 PAN = [(0.62, 2.28, "rho", "Within-experiment Spearman \u03c1", "a"), (3.45, 1.75, "hitpct", "Hit percentile", "b"), (5.65, 1.52, "cap10", "Capture, top 10%", "c")]
 TXC = {"chem": "#00785A", "prov": "#9A4C7C"}
 HDR = [(0.5, 2.5, "chem", "chemical overlap\nremoved"), (2.5, 3.5, "prov", "provenance\nremoved")]
@@ -85,7 +85,6 @@ for a in ARMS:
     w = 0.40 + 0.052 * len(ML[a]); pill(LX, 0.04, w, 0.24)
     ov.plot([LX + 0.15], [0.16], MK[a], color=MC[a], ms=4.4, mec="white", mew=0.3, zorder=3); ov.text(LX + 0.27, 0.16, ML[a], fontsize=S.FS_SMALL, color=S.INK, ha="left", va="center", zorder=3)
     LX += w + 0.10
-pill(W - 2.62, 0.04, 2.62, 0.24, fc="#F4F7FB"); ov.text(W - 1.31, 0.16, "in vivo \u00b7 49 experiments \u00b7 25 laboratories", fontsize=S.FS_SMALL, color=S.INK, ha="center", va="center", zorder=3)
 for x0, w0, met, ttl, let in PAN:
     ax = axin(x0, TOP, w0, HT); shade(ax)
     ch = CHANCE[met]; ax.axhline(ch, color=S.LIGHT, lw=S.LW_RULE, ls=(0, (1, 2)), zorder=1)
@@ -100,7 +99,7 @@ for x0, w0, met, ttl, let in PAN:
     ax.plot([XLOLO], [t[0]], MK["mse"], color=MC["mse"], ms=4.4, mec="white", mew=0.5, zorder=3)
     xt(ax, names=(let == "a"))
     ax.text(-0.45, ch, "chance", fontsize=S.FS_TINY, color=S.MID, ha="left", va="bottom")
-    letter(x0 - (0.52 if let == "a" else 0.30), TOP - 0.64, let, ttl)
+    letter(x0 - (0.52 if let == "a" else 0.30), TOP - 0.52, let, ttl)
     tr = ax.get_xaxis_transform()
     for xa, xb, g, lab in HDR:                                                       # group bars above the axes, same hues as the main ladder
         ax.add_patch(plt.Rectangle((xa + 0.04, 1.02), xb - xa - 0.08, 0.03, transform=tr, fc=GC[g], ec="none", clip_on=False, zorder=4))
@@ -109,7 +108,6 @@ for x0, w0, met, ttl, let in PAN:
     if let == "a": ax.text(XLOLO, 1.07, "baseline\nonly", transform=tr, fontsize=S.FS_TINY, color=S.MID, ha="center", va="bottom", fontweight="bold", linespacing=1.15)
     ax.plot([3.88, 4.02], [-0.02, 0.02], transform=ax.transAxes if False else tr, color=S.INK, lw=0) if False else None
     if let == "a": ax.set_ylabel("Spearman \u03c1")
-ov.text(0.62, TOP + HT + 0.64, "Points: macro means over experiments; rules: 95% bootstrap over laboratories. Dotted lines: in vivo chance values (small experiments put hit percentile and capture slightly above 0.50 and 0.10).", fontsize=S.FS_TINY, color=S.MID, ha="left", va="center")
 
 OUT = os.path.join(FIG, "fig_supp_vivo")
 

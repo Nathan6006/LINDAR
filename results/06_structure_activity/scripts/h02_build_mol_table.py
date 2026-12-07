@@ -1,4 +1,4 @@
-"""H02: per-molecule basicity table for ALL live-corpus lipids (21,642 distinct IL_SMILES).
+"""H02: per-molecule basicity table for ALL live-corpus lipids (22,208 distinct IL_SMILES).
   * rule-based (additive) site pKas -> strongest site pKa1, 2nd/3rd, pH50 and mean charge Z(pH) (polyamine ensemble)
   * consensus basicity predictions (inputs/h5_basicity_columns.csv.gz, precomputed with MolGpKa and a QSAR model) joined by exact IL_SMILES (== 'canonical')
   * amine-architecture descriptors of the STRONGEST site (rule model's choice)

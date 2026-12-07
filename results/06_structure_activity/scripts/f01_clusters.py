@@ -1,4 +1,4 @@
-"""F01: global Butina clusters of every IL_SMILES in the corpus (21,642) on COUNT ECFP4 (radius 2, 2048 hashed bits,
+"""F01: global Butina clusters of every IL_SMILES in the corpus (22,208) on COUNT ECFP4 (radius 2, 2048 hashed bits,
 Tanimoto on counts), at Tanimoto SIMILARITY cutoffs 0.5, 0.6, 0.7 (neighbour = Tanimoto >= cutoff, i.e. distance <= 1-cutoff; cluster = centroid + unassigned
 neighbours; columns cl05/cl06/cl07). A first run read the cutoffs as DISTANCES (sim>=0.4/0.3) and gave 148/54 giant clusters (max 12k/17k): discarded.
 Implementation: RDKit's Butina algorithm re-implemented over sparse neighbour lists (rdkit.ML.Cluster.Butina needs a dense

@@ -12,6 +12,8 @@ says what it computes.  The letter in a module name (`b_common`, `e_common`, ...
 
 ```bash
 python3 -I results/06_structure_activity/scripts/run_part3.py --jobs 6      # from the repository root
+python3 -I results/06_structure_activity/scripts/pka_table_check.py         # the predicted-pKa table against the corpus and the raw MolGpKa file
+python3 -I results/06_structure_activity/scripts/h5_04_qsar.py --eval-only  # retrain the pKa descriptor model; cross-validation and held-out errors (about 1 min)
 ```
 
 * Full chain: 75 steps, about 2.9 CPU-hours serially.  At 6 jobs on an idle 8-core machine, roughly 30-40 minutes
@@ -100,16 +102,27 @@ committed in `outputs/cache/`; the rest of that folder (intermediates, logs) is 
 |---|---|---|
 | `inputs/audit_coverage.csv` | per experiment, rows verified correct / wrong against the source paper for the structure and value column groups | row-level audit of 2026-11-24; `p3lib.audited_clean_experiments()` selects experiments with >=90% verified and <=2% wrong rows (the "audit-clean" cohort) |
 | `inputs/audit_confirmed_errors.csv` | experiment id, columns affected, verdict of every confirmed error of that audit (three columns) | same audit; `p3lib.flagged_experiments()` (used by p01 to drop flagged experiments) |
-| `inputs/h5_basicity_columns.csv.gz` | consensus basicity of each lipid, keyed by exact `IL_SMILES`, 13 columns | precomputed with MolGpKa and a QSAR pKa model on the lipids of an earlier corpus freeze (21,218 lipids); not rebuilt here, and lipids added since have no entry (the rule-based pK1 in h02 covers them) |
-| `inputs/pka_training/combined_training_datasets_unique.sdf` | measured amine pKa compilation (Baltruschat and Czodrowski 2020), MIT licence in `LICENSE.md` | third-party; trains the additive pKa estimator in `h02_build_mol_table.py` |
+| `inputs/h5_basicity_columns.csv.gz` | predicted pKa of the strongest basic site of each of the 22,208 lipids, keyed by exact `IL_SMILES`, 14 columns | median of MolGpKa (`molgpka_full_pka_max`, raw predictions in `../shared/inputs/molgpka_pka_2026-12-06.csv`) and the descriptor model of `scripts/h5_04_qsar.py` (`qsar_full_qsar_pka`), built under RDKit 2025.9.6. 22,135 lipids have a value, 73 have none, and 300 hydrazine-containing lipids rest on the descriptor model alone (MolGpKa skips them). Shipped precomputed; `scripts/pka_table_check.py` checks it against the corpus and the raw MolGpKa file |
+| `inputs/pka_training/combined_training_datasets_unique.sdf` | measured amine pKa compilation (Baltruschat and Czodrowski 2020), MIT licence in `LICENSE.md` | third-party; trains the additive pKa estimator in `h02_build_mol_table.py` and the descriptor model in `h5_04_qsar.py` |
+| `inputs/pka_training/novartis_cleaned_mono_unique_notraindata.sdf`, `AvLiLuMoVe_cleaned_mono_unique_notraindata.sdf` | the two sets of the same compilation that the source marks as not in its training data | held out when `h5_04_qsar.py` is evaluated |
+| `outputs/pka_model/` | written by `scripts/h5_04_qsar.py --eval-only`: `h5_04_qsar.json` (cross-validation and held-out errors of the descriptor model) and its predictions on the two held-out sets | `scripts/h5_01_chem.py` supplies the nitrogen classifier the model uses. Cross-validation uses 300 trees; the final model, which gives the held-out errors, uses 400. Predicting the lipids needs a lipid list and site table that are not shipped, so the full `h5_04_qsar.py` run is not reproducible here; the table it produced is `inputs/h5_basicity_columns.csv.gz` |
 | `inputs/n_rules.md` | the table of literature folk rules scored by `n01`/`n04` | rule statements, sources and units, parsed by `n04_build_report.py` |
 
 ## Checks
 
 * All 47 headline values (184 keys) are equal to `inputs/expected_headline_values.csv` (difference 0 on this corpus);
-  `outputs/part3_matrix.csv` is byte-identical to the matrix of the run the expected values come from; the intermediate
-  tables in `outputs/cache/` are identical or numerically equal (<=1e-9) to that run, except wall-clock `seconds`
-  fields in three json summaries and the wording of the `source`, `unit` and `note` text columns of `n04_scorecard.csv`.
+  `outputs/part3_matrix.csv` is byte-identical to the matrix of the run the expected values come from. The expected values
+  were first computed with an earlier pKa table (21,218 lipids). Re-running with the 22,208-lipid table of this release
+  leaves every headline and `part3_matrix.csv` unchanged, and changes only the tables that read predicted pKa (`h02`, `h04`,
+  `h14`, `n_features`, `n01` to `n04`, `p01`, `u01` to `u03`, `v4_h3`, `v4_h4` in `outputs/cache/`). The changes that
+  reach `outputs/part3_numbers.csv` are the morpholine-versus-basicity block (morpholine minus piperidine -0.317 z over 5
+  laboratories, predicted -0.127 z, slope 0.153 z per pKa unit, mean pKa difference -0.83, five R2 values; the earlier table
+  gave -0.424 z over 4 laboratories), two scorecard grade counts (UNSUPPORTED 16 to 17, WEAK_OPPOSITE 1 to 0), two lab-split
+  shares (0.907 to 0.909, 0.724 to 0.741) and the q-value of the stream-U `n_morpholine` row (0.326 to 0.346). The
+  low-pKa estimate quoted in the paper (-0.291 z over 12 laboratories at pKa < 7.5, size-controlled) is in
+  `outputs/cache/h14_threshold.csv`, not in `part3_numbers.csv`. The other intermediate tables are identical or numerically equal (<=1e-9)
+  to that run, except wall-clock `seconds` fields in three json summaries and the wording of the `source`, `unit` and
+  `note` text columns of `n04_scorecard.csv`.
 * `outputs/cache/` is about 55 MB and fully re-creatable; the rest of the folder is about 12 MB.
 * `curation_note` text (the only column that differs between the corpus freeze the expected values were first computed on
   and the corpus in `data/`) is not read by any script here.
@@ -124,7 +137,7 @@ so the comparison against the expected values can fail.
 
 * Paths only: scripts find the repository root from `__file__`; the feature table builder is `p3feat_v2.py` (it uses
   `p3lib.both()` for the lipid list; the lipid set is the same as with the loader it replaces).
-* `v4_h3.py`, `h02`: precomputed basicity read from `inputs/h5_basicity_columns.csv.gz` (identical values, only the used columns).
+* `v4_h3.py`, `h02`: precomputed basicity read from `inputs/h5_basicity_columns.csv.gz` (only the used columns of the table built for the paper).
 * Pools inside scripts take their size from `P3_NPROC` (default as before) so the driver can cap parallelism; this does not
   change any result.
 * Not shipped, because they need data that is not in this repository: the headlines K01 and K02 (the independent

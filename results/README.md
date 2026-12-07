@@ -71,8 +71,8 @@ force a refit.
 | Table 1 | `table1_ladder.csv`, `.xlsx` | `table1_ladder.py` (after `figures/scripts/fig3_ladder_build_cache.py`) |
 
 `ladder7.py` scores cached per-fold predictions in `shared/scores/`; it does not refit. The deep-learning arms (LiON, AGILE)
-exist only as cached predictions: retraining them needs `torch`, `torch_geometric` and `chemprop` (versions in
-`environment/requirements.txt`) and is not part of this repository.
+exist only as cached predictions: they were retrained on a cluster in separate environments (LiON with chemprop 1.7.0, AGILE with
+PyTorch 2.0.1; see `environment/requirements.txt`), and retraining is not part of this repository.
 
 **Matched chemistry (2.5)**
 
@@ -106,6 +106,9 @@ wherever a residual share is quoted: it is 57% for the whole-lipid pool and 49% 
 ## Not reproducible from this repository
 
 - Retraining the deep-learning arms (cached predictions are provided).
-- The pKa predictions themselves (MolGpKa, run once; the predictions are in `shared/inputs/molgpka_pka_2026-12-06.csv`).
+- The pKa predictions of the 22,208 lipids. MolGpKa was run once and its predictions are in `shared/inputs/molgpka_pka_2026-12-06.csv`; the
+  descriptor model's code is `06_structure_activity/scripts/h5_04_qsar.py` (`--eval-only` retrains it and reproduces the cross-validation and held-out
+  errors of Methods 4.7), but the per-lipid table that Part 3 reads, `06_structure_activity/inputs/h5_basicity_columns.csv.gz`, is shipped precomputed
+  and checked by `pka_table_check.py`.
 - Two Part 3 comparisons that need a third-party database that is not redistributed (listed in the Part 3 README).
 - Comparisons against earlier versions of the corpus.

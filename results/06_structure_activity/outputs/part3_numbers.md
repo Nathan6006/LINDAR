@@ -146,7 +146,7 @@ ROBUST-bar checks cover criteria i, ii, iii (amine count only, via b05all), iv, 
 | scorecard N20: Morpholine heads are worse (low pKa) | vitro est [CI] / verdict | -0.061 [-0.109,-0.012] SUPPORTED | K=9 | size-adj -0.056 [-0.109,-0.003] WEAK; grade CONFIRMED |
 | within-series N20 Butina 60 | rho [CI] / verdict | -0.022 [-0.052,+0.007] WEAK | K=9, 2+/7- |  |
 | within-series N20 Butina 70 | rho [CI] / verdict | +0.017 [-0.027,+0.061] UNSUPPORTED | K=9, 6+/3- |  |
-| stream U within-series n_morpholine [headcore, adj=none, beta] | est [CI] | -0.278 [-0.518,-0.038] | 7 labs, 1+/6-, 425 series | q 0.326; I2 0.69 |
+| stream U within-series n_morpholine [headcore, adj=none, beta] | est [CI] | -0.278 [-0.518,-0.038] | 7 labs, 1+/6-, 425 series | q 0.346; I2 0.69 |
 | stream U within-series n_morpholine [bu60, adj=none, rho] | est [CI] | -0.059 [-0.106,-0.011] | 9 labs, 1+/8-, 95 series | q 0.227; I2 0.50 |
 | stream U within-series n_morpholine [bu60, adj=size, rho] | est [CI] | -0.075 [-0.140,-0.009] | 9 labs, 1+/8-, 95 series | q 0.368; I2 0.66 |
 | per-lab swap estimate: Anderson DG | est z | -0.529 | 56 scaffolds, 4 exps |  |
@@ -419,8 +419,8 @@ ROBUST-bar checks cover criteria i, ii, iii (amine count only, via b05all), iv, 
 
 | item | quantity | value | support | note |
 |---|---|---|---|---|
-| vitro raw: of discovery hits, share sign kept / share replicated (p<0.05, same sign) | frac_hits_sign_kept / frac_hits_replicated_p05 | 0.907 / 0.172 | 23 labs, 38 rules | 500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction) |
-| vitro A1: of discovery hits, share sign kept / share replicated (p<0.05, same sign) | frac_hits_sign_kept / frac_hits_replicated_p05 | 0.724 / 0.006 | 25 labs, 36 rules | 500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction) |
+| vitro raw: of discovery hits, share sign kept / share replicated (p<0.05, same sign) | frac_hits_sign_kept / frac_hits_replicated_p05 | 0.909 / 0.172 | 23 labs, 38 rules | 500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction) |
+| vitro A1: of discovery hits, share sign kept / share replicated (p<0.05, same sign) | frac_hits_sign_kept / frac_hits_replicated_p05 | 0.741 / 0.006 | 25 labs, 36 rules | 500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction) |
 | vivo raw: of discovery hits, share sign kept / share replicated (p<0.05, same sign) | frac_hits_sign_kept / frac_hits_replicated_p05 | 0.600 / 0.000 | 18 labs, 36 rules | 500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction) |
 | vivo A1: of discovery hits, share sign kept / share replicated (p<0.05, same sign) | frac_hits_sign_kept / frac_hits_replicated_p05 | 0.447 / 0.000 | 16 labs, 32 rules | 500 random half/half lab splits over the scorecard rules; hit = discovery RE p<0.05 (no multiplicity correction) |
 
@@ -432,23 +432,23 @@ ROBUST-bar checks cover criteria i, ii, iii (amine count only, via b05all), iv, 
 | grade SUPPORTED_NOADJ | rules | 2 | of 42 |  |
 | grade RAW_ONLY | rules | 5 | of 42 |  |
 | grade WEAK | rules | 5 | of 42 |  |
-| grade WEAK_OPPOSITE | rules | 1 | of 42 |  |
-| grade UNSUPPORTED | rules | 16 | of 42 |  |
+| grade WEAK_OPPOSITE | rules | 0 | of 42 |  |
+| grade UNSUPPORTED | rules | 17 | of 42 |  |
 | grade UNTESTABLE | rules | 9 | of 42 |  |
 
 ## 1d morpholine vs basicity (v4_h3.py, v4_h4.py; R2 variants recomputed here from v4_h3_classes.csv)
 
 | item | quantity | value | support | note |
 |---|---|---|---|---|
-| direct morpholine minus piperidine, mean of lab means (same scaffold, same block) | dz (z units) | -0.424 | 4 labs, 1+/3-, 3 head pairs | pKa table inputs/h5_basicity_columns.csv.gz is precomputed and not extended to new structures |
-| mean consensus dpK of those pairs | dpK | -0.62 |  |  |
-| slope of dz on dpK, non-morpholine classes excluding aromatic/aniline changes (through the origin) | z per pK unit | 0.193 | 15573 classes | all non-morpholine classes: 0.234 |
-| predicted morpholine-minus-piperidine dz = slope (excl. aromatic) x mean dpK | dz | -0.119 |  |  |
-| R2 class-level dz~dpK, non-morpholine classes | R2 | 0.161 | 25252 classes |  |
-| R2 same, excluding aromatic/aniline changes | R2 | 0.023 | 15573 classes |  |
-| R2 non-morpholine classes with >=5 pairs | R2 | 0.168 |  |  |
-| R2 same, excluding aromatic changes | R2 | 0.025 |  |  |
-| R2 head-pair means over labs, >=2 labs | R2 | 0.066 | 318 classes |  |
+| direct morpholine minus piperidine, mean of lab means (same scaffold, same block) | dz (z units) | -0.317 | 5 labs, 2+/3-, 4 head pairs | pKa table inputs/h5_basicity_columns.csv.gz is precomputed and not extended to new structures |
+| mean consensus dpK of those pairs | dpK | -0.83 |  |  |
+| slope of dz on dpK, non-morpholine classes excluding aromatic/aniline changes (through the origin) | z per pK unit | 0.153 | 16385 classes | all non-morpholine classes: 0.227 |
+| predicted morpholine-minus-piperidine dz = slope (excl. aromatic) x mean dpK | dz | -0.127 |  |  |
+| R2 class-level dz~dpK, non-morpholine classes | R2 | 0.151 | 26480 classes |  |
+| R2 same, excluding aromatic/aniline changes | R2 | 0.016 | 16385 classes |  |
+| R2 non-morpholine classes with >=5 pairs | R2 | 0.161 |  |  |
+| R2 same, excluding aromatic changes | R2 | 0.018 |  |  |
+| R2 head-pair means over labs, >=2 labs | R2 | 0.023 | 413 classes |  |
 
 ## A2 bar (ROBUST) on the live numbers
 

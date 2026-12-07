@@ -54,6 +54,8 @@ $PY results/figures/scripts/fig2_build_cache.py
 $PY results/figures/scripts/fig2_pca_cache.py
 
 # 06  structure-activity (Part 3); see results/06_structure_activity/README.md for its options
+$PY results/06_structure_activity/scripts/pka_table_check.py
+$PY results/06_structure_activity/scripts/h5_04_qsar.py --eval-only
 $PY results/06_structure_activity/scripts/run_part3.py --jobs 6    # long
 $PY results/figures/scripts/fig4_design_rules_cache.py
 

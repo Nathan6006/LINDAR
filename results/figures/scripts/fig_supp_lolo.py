@@ -4,7 +4,7 @@ a    within-experiment Spearman rho (primary) on ten protocols, from random rows
 b, c hit percentile and capture, secondary
 d    drop from the random protocol (random minus protocol, paired; positive = worse than random), rho, all 69 experiments and the 66 experiments with at least 20 rows
 
-Every plotted number is read from generalization_analysis/results/supp_lolo_data.csv (written by code/supp_lolo_cache.py); the script asserts the blocks, arm,
+Every plotted number is read from results/figures/outputs/supp_lolo_data.csv (written by supp_lolo_cache.py); the script asserts the blocks, arm,
 protocols and n it uses. This figure supports a statement about the XGBoost baseline only. Nothing is typed in except layout.
 Run: python3 -I figures/scripts/fig_supp_lolo.py
 """
@@ -91,12 +91,11 @@ def setx(ax, labels=True):
 
 # top pills
 pill(0.0, 0.04, 2.25, 0.24); ov.plot([0.15], [0.16], "o", color=BLUE, ms=4.4, mec="white", mew=0.3, zorder=3); ov.text(0.27, 0.16, "XGBoost baseline, pooled MSE", fontsize=S.FS_SMALL, color=S.INK, ha="left", va="center", zorder=3)
-pill(W - 3.62, 0.04, 3.62, 0.24, fc="#F4F7FB"); ov.text(W - 1.81, 0.16, "in vitro \u00b7 69 experiments \u00b7 26 laboratories \u00b7 3 model seeds", fontsize=S.FS_SMALL, color=S.INK, ha="center", va="center", zorder=3)
 
 # ================================================================== a: rho levels (primary)
 AX, AW, AH = 0.62, 6.35, 1.15
 A0 = 0.95
-letter(0.0, A0 - 0.60, "a", "Within-experiment Spearman \u03c1 across protocols")
+letter(0.0, A0 - 0.50, "a", "Within-experiment Spearman \u03c1 across protocols")
 a = axin(AX, A0, AW, AH); shade(a); a.axhline(CHANCE["rho"], color=S.LIGHT, lw=S.LW_RULE, ls=(0, (1, 2)), zorder=1)
 v = panel(a, LV, "rho"); a.set_ylim(-0.04, 0.58); a.set_ylabel("Spearman \u03c1"); setx(a); bars(a, True)
 a.text(-0.5, 0.0, "chance", fontsize=S.FS_TINY, color=S.MID, ha="left", va="bottom")
@@ -124,9 +123,6 @@ d.set_ylim(-0.08, max(t[2] for t in v1 + v2) + 0.04); d.set_ylabel("Random minus
 yk = d.get_ylim()[1] - 0.05
 d.plot([0.35], [yk], "o", mfc=BLUE, mec="white", mew=0.5, ms=4.4); d.text(0.52, yk, "all 69 experiments", fontsize=S.FS_TINY, color=S.INK, ha="left", va="center")
 d.plot([2.15], [yk], "o", mfc="white", mec=BLUE, mew=1.0, ms=4.4); d.text(2.32, yk, "66 experiments with at least 20 rows", fontsize=S.FS_TINY, color=S.INK, ha="left", va="center")
-t = v1[-1]; pill(5.30, R3 - 0.36, 1.67, 0.24, fc="#F4F7FB")
-ov.text(6.135, R3 - 0.24, f"leave one laboratory out  {sg(t[0])} [{sg(t[1])}, {sg(t[2])}]", fontsize=S.FS_TINY, color=S.INK, ha="center", va="center", zorder=3)
-ov.text(0.0, R3 + HD + 0.58, "Points: macro means over experiments, each experiment weighted 1; rules: 95% bootstrap over laboratories. XGBoost baseline only: this figure makes no claim about other models.", fontsize=S.FS_TINY, color=S.MID, ha="left", va="center")
 
 OUT = os.path.join(FIG, "fig_supp_lolo")
 

@@ -7,7 +7,7 @@ d  generality: every experiment's hit percentile at the random and the whole-exp
 e  hit-level nearest-training Tanimoto per rung (the confound), share of hits less similar than x, 95% lab-bootstrap bands, axis starting at Tanimoto 1
 f  published models (LiON, AGILE) on the same rungs and folds -- status is read from ladder7_results.csv and printed on the panel
 
-Every plotted number comes from fig3_ladder_cache.npz (fig3_ladder_build_cache.py asserts it against generalization_analysis/results/*.csv).
+Every plotted number comes from fig3_ladder_cache.npz (fig3_ladder_build_cache.py asserts it against results/04_ladder/outputs/*.csv).
 Nothing is typed in except layout and schematic geometry (panel a's block diagram is a drawing, not data).
 Run: python3 -I figures/scripts/fig3_ladder_build_cache.py ; python3 -I figures/scripts/fig3_ladder.py
 """
@@ -78,16 +78,16 @@ def block_icon(x0, y0, w, h, held, ncol=6, nrow=4, color="#4D4D4D"):
                 ov.add_patch(Rectangle((x0 + c_ * cw_, y0 + r_ * ch_ + (0.012 if r_ >= 2 else 0)), cw_ * 0.80, ch_ * 0.74, fc=(color if held(r_, c_) else "#D9D9D9"), ec="none", zorder=2))
 
 
-RY, RH = [0.36, 0.84, 1.32], 0.42
+RY, RH = [0.44, 0.84, 1.24], 0.34
 CARDW = 0.76
 LIPC = CB["orange"]
-ov.text(CARDW / 2, 0.31, "lipid data", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", fontweight="bold")
+ov.text(CARDW / 2, RY[0] - 0.04, "lipid data", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", fontweight="bold")
 for y0 in RY: ov.add_patch(FancyBboxPatch((0.0, y0), CARDW, RH, boxstyle="round,pad=0,rounding_size=0.04", fc="#F3F3F3", ec="none", zorder=1))
 # 1 structure: a lipid, one head and two tails
 yc = RY[0] + RH / 2
-ov.add_patch(plt.Circle((0.15, yc - 0.10), 0.048, fc=LIPC, ec="none", zorder=3))
+ov.add_patch(plt.Circle((0.15, yc - 0.085), 0.045, fc=LIPC, ec="none", zorder=3))
 for sgn_, x_ in ((-1, 0.125), (1, 0.175)):
-    ty = np.linspace(yc - 0.06, yc + 0.17, 7); tx = x_ + sgn_ * 0.012 * np.array([0, 1, -1, 1, -1, 1, 0]) * 0.8 + sgn_ * 0.012
+    ty = np.linspace(yc - 0.05, yc + 0.13, 7); tx = x_ + sgn_ * 0.012 * np.array([0, 1, -1, 1, -1, 1, 0]) * 0.8 + sgn_ * 0.012
     ov.plot(tx, ty, color=S.tint(LIPC, 0.1), lw=1.0, solid_capstyle="round", zorder=3)
 ov.text(0.32, yc, "structure", fontsize=S.FS_TINY, color=S.INK, ha="left", va="center")
 # 2 formulation: component ratios as stacked bars
@@ -114,7 +114,7 @@ ov.annotate("", xy=(mx_ + 0.12, RY[1] + RH / 2), xytext=(mx_, RY[1] + RH / 2), a
 # the three models
 MOD = [("mse", "XGBoost", "tree"), ("pub_lion", "LiON", "graph"), ("pub_agile_mordred", "AGILE", "net")]
 MBX, MBW = mx_ + 0.14, 0.62
-ov.text(MBX + MBW / 2, 0.31, "three models", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", fontweight="bold")
+ov.text(MBX + MBW / 2, RY[0] - 0.04, "three models", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", fontweight="bold")
 for k, (arm, nm, kind) in enumerate(MOD):
     y0 = RY[k]
     ov.add_patch(FancyBboxPatch((MBX, y0), MBW, RH, boxstyle="round,pad=0,rounding_size=0.05", fc=S.tint(MC[arm], 0.90), ec=MC[arm], lw=0.9, zorder=2))
@@ -133,7 +133,7 @@ for k, (arm, nm, kind) in enumerate(MOD):
     ov.annotate("", xy=(MBX + MBW + 0.15, y0 + RH / 2), xytext=(MBX + MBW + 0.02, y0 + RH / 2), arrowprops=dict(arrowstyle="-|>", color=MC[arm], lw=0.9, shrinkA=0, shrinkB=0, mutation_scale=6))
 # skill falls over the five splits
 SPX = MBX + MBW + 0.17; SPW = 2.70 - SPX
-spk = axin(SPX, RY[0], SPW, 0.98)
+spk = axin(SPX, RY[0], SPW, 0.74)
 spk.set_xlim(-0.5, NR - 0.5); spk.set_ylim(-0.03, 0.56); spk.axvspan(0.5, 2.5, color=S.tint(GC["chem"], 0.90), lw=0); spk.axvspan(2.5, 4.5, color=S.tint(GC["prov"], 0.90), lw=0)
 spk.axhline(0.0, color=S.LIGHT, lw=S.LW_RULE, ls=(0, (1, 2)))
 curves = {"mse": L[2, 0, :, 0]}
@@ -143,24 +143,24 @@ for a_ in ("mse", "pub_lion", "pub_agile_mordred"):
     spk.plot(XT, curves[a_], color=MC[a_], lw=1.1, marker=MK[a_], ms=2.6, mec="white", mew=0.2, zorder=3)
 for sp in spk.spines.values(): sp.set_visible(False)
 spk.set_xticks([]); spk.set_yticks([])
-ov.text(SPX + SPW / 2, 0.31, "Spearman \u03c1", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", fontweight="bold")
+ov.text(SPX + SPW / 2, RY[0] - 0.04, "Spearman \u03c1", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", fontweight="bold")
 HELDX = {0: lambda r_, c_: (r_, c_) in ((0, 1), (1, 4), (2, 2), (3, 5), (2, 0)), 1: lambda r_, c_: c_ in (1, 4), 2: lambda r_, c_: c_ in (2, 3), 3: lambda r_, c_: r_ == 3, 4: lambda r_, c_: r_ in (0, 1)}
-SY0 = RY[0] + 0.98 + 0.10
+SY0 = RY[0] + 0.74 + 0.08
 for i in range(NR):
     xc = SPX + (i + 0.5) / NR * SPW
     block_icon(xc - 0.07, SY0, 0.14, 0.13, HELDX[i], 6, 4, GC[GRP[i]])
-    ov.text(xc, SY0 + 0.24, NUM[i], fontsize=S.FS_SMALL, color=TXC[GRP[i]], ha="center", va="center", fontweight="bold")
+    ov.text(xc, SY0 + 0.21, NUM[i], fontsize=S.FS_SMALL, color=TXC[GRP[i]], ha="center", va="center", fontweight="bold")
 for g, i0, i1, glab in (("chem", 1, 2, "chemistry"), ("prov", 3, 4, "provenance")):
     xa, xb = SPX + i0 / NR * SPW + 0.015, SPX + (i1 + 1) / NR * SPW - 0.015
-    ov.add_patch(Rectangle((xa, SY0 + 0.34), xb - xa, 0.03, fc=GC[g], ec="none")); ov.text((xa + xb) / 2, SY0 + 0.39, glab + "\nremoved", fontsize=S.FS_TINY, color=TXC[g], ha="center", va="top", linespacing=1.15)
-A_BOT = SY0 + 0.39 + 0.19
+    ov.add_patch(Rectangle((xa, SY0 + 0.30), xb - xa, 0.03, fc=GC[g], ec="none")); ov.text((xa + xb) / 2 + (-0.02 if g == "chem" else 0.02), SY0 + 0.35, glab, fontsize=S.FS_TINY, color=TXC[g], ha="center", va="top")
+A_BOT = SY0 + 0.46
 
 # ================================================================== b: matrix, what the test rows still share with training
 MX = 2.78
-letter(MX, 0.0, "b", "What the test rows still share with training")
+letter(MX + 0.18, 0.0, "b", "What the test rows still share with training")
 CWB, CHB = 0.62, 0.245
 MX0 = MX + 1.28                      # first cell x
-MY0 = 0.58
+MY0 = 0.44
 COLS_ = ["Experiment\nseen", "Laboratory\nseen", "Same lipid\nseen", "Nearest sim.\n\u2265 0.80", "Median\nnearest sim."]
 from matplotlib.colors import LinearSegmentedColormap
 CMAP = LinearSegmentedColormap.from_list("m", ["#F7FAFC", "#BBD7EA", "#5E9CC9", "#1F5F99"])
@@ -181,8 +181,7 @@ for g, i0, i1 in (("chem", 1, 2), ("prov", 3, 4)):
     ya_ = MY0 + i0 * CHB + (0.035 if i0 >= 3 else 0); yb2 = MY0 + i1 * CHB + (0.035 if i1 >= 3 else 0) + CHB - 0.02
     ov.plot([MX0 - 0.05, MX0 - 0.05], [ya_, yb2], color=GC[g], lw=1.2, solid_capstyle="butt")
 ov.plot([MX0 - 0.05, MX0 - 0.05], [MY0, MY0 + CHB - 0.02], color=GC["none"], lw=1.2, solid_capstyle="butt")
-ov.text(MX + 0.14, yb_ + 0.01, f"share of the {N_TEST:,} test rows of the 69 scored experiments; sim. = count-ECFP4 Tanimoto to the nearest training molecule", fontsize=S.FS_TINY, color=S.MID, ha="left", va="top")
-TOP_END = max(yb_ + 0.14, A_BOT)
+TOP_END = max(yb_ + 0.10, A_BOT + 0.04)
 MN = "\u2212"                              # typographic minus
 
 # ================================================================== c: the baseline ladder, three metrics
@@ -214,10 +213,7 @@ def chg(est, lo, hi):                       # change in rho = minus the (positiv
     return f"{f(-est)} [{f(-hi)}, {f(-lo)}]"
 
 
-b.text(-0.18, 0.13, f"random to whole\nexperiment\n\u0394 {chg(*DROPR[0, 2, :3])}", fontsize=S.FS_TINY, color=S.INK, ha="left", va="center", linespacing=1.35)
-b.plot([3.0, 3.0, 4.0, 4.0], [0.325, 0.345, 0.345, 0.325], color=S.MID, lw=S.LW_RULE, solid_capstyle="butt")
-b.text(3.5, 0.36, f"no further step\n\u0394 {chg(*STEPR[0, :3])}", fontsize=S.FS_TINY, color=S.INK, ha="center", va="bottom", linespacing=1.35)
-ov.text(2.88, R2 + HB_ + 0.38, "  ".join(f"{NUM[i]} {NAME[i]}" for i in range(NR)), fontsize=S.FS_SMALL, color=S.MID, ha="center", va="center")
+ov.text(2.88, R2 + HB_ + 0.30, "  ".join(f"{NUM[i]} {NAME[i]}" for i in range(NR)), fontsize=S.FS_SMALL, color=S.MID, ha="center", va="center")
 
 # ================================================================== d: generality across experiments (all 69 lines drawn alike)
 CX = 5.98
@@ -230,7 +226,6 @@ c1.plot([0, 1], [L[2, 0, 0, 0], L[2, 0, 3, 0]], color=MC["mse"], lw=1.4, marker=
 c1.axhline(0.0, color=S.LIGHT, lw=S.LW_RULE, ls=(0, (1, 2)), zorder=1)
 c1.set_xlim(-0.35, 1.35); c1.set_xticks([0, 1]); c1.set_xticklabels(["1\nrandom", "4\nwhole\nexperiment"], fontsize=S.FS_SMALL, linespacing=1.15)
 c1.set_ylim(-0.7, 1.0); c1.set_yticks([-0.5, 0, 0.5, 1.0]); c1.set_ylabel("Spearman \u03c1")
-c1.text(0.5, 1.03, f"n = {d.shape[1]} experiments; \u03c1 lower\nunder split 4 in {FDR}", fontsize=S.FS_TINY, color=S.MID, ha="center", va="bottom", transform=c1.transAxes, linespacing=1.3)
 
 # ================================================================== e: the confound (axis starts at Tanimoto 1 and goes down)
 R3 = R2 + HB_ + 0.86

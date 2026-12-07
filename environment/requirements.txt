@@ -5,7 +5,7 @@
 # stored descriptors except Hydrogen.Bond.Acceptors, which differs for 552 lipids (the acceptor definition changed
 # between the two releases). Fingerprint-, cluster- and ladder-based results therefore do not depend on which of the
 # two is installed; anything that recomputes Hydrogen.Bond.Acceptors does.
-matplotlib==3.10.7
+matplotlib==3.11.1      # the figures in results/figures/outputs were rendered with it (the PDFs record the backend); 3.10.7 shifts the PNG size by 1-3 px
 numpy==2.3.3
 openpyxl==3.1.5
 pandas==2.3.2
@@ -13,13 +13,17 @@ pyarrow==25.0.0
 rdkit==2025.9.6
 scikit-learn==1.7.2
 scipy==1.16.2
+statsmodels==0.15.0     # v4_h3.py (head-swap regressions)
 tabulate==0.9.0
 umap-learn==0.5.12      # only for Figure 1 panel b, and only if the cached embedding in results/figures/outputs/cache is stale
 xgboost==3.1.2
 
-# Deep-model arms (LiON, AGILE) and the MolGpKa pKa predictor were run with these versions. Nothing in results/ retrains them:
-# their per-fold predictions are cached in results/shared/scores/ and their pKa predictions in results/shared/inputs/.
-# Install them only to regenerate those caches.
-torch==2.8.0
-torch_geometric==2.8.0.post1
-chemprop==2.2.1
+# The MolGpKa pKa predictor was run with these two versions (uncomment to regenerate its predictions). Nothing in results/ runs it:
+# its predictions are in results/shared/inputs/ and results/06_structure_activity/inputs/.
+# torch==2.8.0
+# torch_geometric==2.8.0.post1
+
+# The deep-model arms were retrained on a cluster in separate environments, not this one. Their per-fold predictions are cached in
+# results/shared/scores/ and nothing here retrains them.
+#   LiON recipe: Python 3.8, chemprop==1.7.0 (the version the LiON source repository pins), PyTorch with CUDA 11.8.
+#   AGILE recipe: Python 3.9, PyTorch 2.0.1+cu118, PyTorch Geometric 2.3.1, torch_scatter, RDKit; Mordred descriptors from mordredcommunity.
